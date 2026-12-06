@@ -203,15 +203,28 @@ window.PSY = window.PSY || {};
     bar.innerHTML = html;
     bar.hidden = false;
     var bw = bar.offsetWidth, bh = bar.offsetHeight;
-    var x = rect.left + rect.width / 2 - bw / 2;
-    var y = rect.top - bh - 10;
-    if (y < 64) y = rect.bottom + 10;
+    var x = rect.left + rect.width / 2 - bw / 2, y;
+    if (touchMode) {
+      // phones/tablets: the system copy menu sits above the selection, so our bar goes under it,
+      // below the selection handles; if there is no room, above the system menu
+      var end = opts.end || rect;
+      x = end.left + end.width / 2 - bw / 2;
+      y = end.bottom + 34;
+      if (y + bh > window.innerHeight - 12) y = Math.max(64, rect.top - bh - 72);
+    } else {
+      y = rect.top - bh - 10;
+      if (y < 64) y = rect.bottom + 10;
+    }
     x = Math.max(8, Math.min(window.innerWidth - bw - 8, x));
     bar.style.left = x + "px";
     bar.style.top = y + "px";
     bar.classList.toggle("names-below", y < 110);   // colour names show under the swatches near the top
   }
   function hideBar() { if (bar) bar.hidden = true; pending = null; }
+  /* touch or stylus in use (the last pointer was not a mouse) */
+  var touchMode = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+  document.addEventListener("pointerdown", function (e) { touchMode = e.pointerType !== "mouse"; }, true);
+  PSY.isTouch = function () { return touchMode; };
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   function onSelection() {
@@ -231,7 +244,7 @@ window.PSY = window.PSY || {};
     // short selection: show its meaning right away if we know the word, otherwise offer to look it up
     var short = text.length <= 60 && text.split(/\s+/).length <= 5 && /[A-Za-zА-Яа-яІіЇїЄєҐґ]/.test(text), found = null;
     if (short && PSY.lookup) found = PSY.lookup.find(text);
-    showBar(rect, overlap ? "overlap" : "new", null, { lookup: short && !found });
+    showBar(rect, overlap ? "overlap" : "new", null, { lookup: short && !found, end: rects.length ? rects[rects.length - 1] : box });
     if (found) PSY.lookup.show(found, box, bar.getBoundingClientRect());
     else if (PSY.lookup) PSY.lookup.hide();
   }

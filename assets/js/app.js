@@ -635,7 +635,9 @@ window.PSY = window.PSY || {};
     var w = tip.offsetWidth, h = tip.offsetHeight;
     var x = Math.max(10, Math.min(window.innerWidth - w - 10, r.left + r.width / 2 - w / 2));
     var y = r.top - h - 10, below = false;
-    if (avoid && avoid.bottom <= r.top + 2) y = r.bottom + 10, below = true;   // bar above the words → tooltip below
+    if (avoid && PSY.isTouch && PSY.isTouch() && avoid.top >= r.bottom - 2 && avoid.bottom + h + 12 < window.innerHeight) {
+      y = avoid.bottom + 10; below = true;                                      // touch: system menu is above the words → under our bar
+    } else if (avoid && avoid.bottom <= r.top + 2) y = r.bottom + 10, below = true;   // bar above the words → tooltip below
     else if (avoid && avoid.top >= r.bottom - 2) y = r.top - h - 10;          // bar below → tooltip above
     if (!below && y < 60) { y = (avoid && avoid.top >= r.bottom - 2 ? avoid.bottom : r.bottom) + 10; below = true; }
     tip.style.left = x + "px"; tip.style.top = y + "px";
