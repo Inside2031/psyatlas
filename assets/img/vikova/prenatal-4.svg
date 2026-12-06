@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Три етапи пологів</text>
+
+  <!-- card 1 -->
+  <rect x="24" y="76" width="220" height="310" rx="16" fill="#0d172a"/>
+  <circle cx="60" cy="112" r="18" fill="#b9a4ff"/>
+  <text x="60" y="118" font-size="17" font-weight="700" fill="#0d172a" text-anchor="middle">1</text>
+  <text x="90" y="118" font-size="18" font-weight="700" fill="#e8eef9">Розкриття</text>
+  <circle cx="134" cy="200" r="12" fill="none" stroke="#b9a4ff" stroke-width="3"/>
+  <circle cx="134" cy="200" r="30" fill="none" stroke="#b9a4ff" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="134" cy="200" r="50" fill="none" stroke="#b9a4ff" stroke-width="3" opacity="0.6"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="134" y="290">шийка матки</text>
+    <text x="134" y="312">розкривається</text>
+    <text x="134" y="334">до ~10 см</text>
+  </g>
+  <text x="134" y="366" font-size="15" fill="#9fb0cc" text-anchor="middle">найдовший етап</text>
+
+  <path d="M252 230 L276 230" stroke="#2f4572" stroke-width="4" stroke-linecap="round"/>
+  <path d="M272 222 L284 230 L272 238 Z" fill="#2f4572"/>
+
+  <!-- card 2 -->
+  <rect x="290" y="76" width="220" height="310" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="326" cy="112" r="18" fill="#7fd1c7"/>
+  <text x="326" y="118" font-size="17" font-weight="700" fill="#0d172a" text-anchor="middle">2</text>
+  <text x="354" y="118" font-size="18" font-weight="700" fill="#e8eef9">Народження</text>
+  <circle cx="400" cy="178" r="22" fill="#ffc98b"/>
+  <rect x="374" y="202" width="52" height="40" rx="20" fill="#7fd1c7"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="400" y="290">потуги; дитина</text>
+    <text x="400" y="312">зазвичай рухається</text>
+    <text x="400" y="334">головою вперед</text>
+  </g>
+  <text x="400" y="366" font-size="15" fill="#9fb0cc" text-anchor="middle">перейми до хвилини</text>
+
+  <path d="M518 230 L542 230" stroke="#2f4572" stroke-width="4" stroke-linecap="round"/>
+  <path d="M538 222 L550 230 L538 238 Z" fill="#2f4572"/>
+
+  <!-- card 3 -->
+  <rect x="556" y="76" width="220" height="310" rx="16" fill="#0d172a"/>
+  <circle cx="592" cy="112" r="18" fill="#f5a3b8"/>
+  <text x="592" y="118" font-size="17" font-weight="700" fill="#0d172a" text-anchor="middle">3</text>
+  <text x="620" y="118" font-size="18" font-weight="700" fill="#e8eef9">Плацента</text>
+  <ellipse cx="666" cy="200" rx="46" ry="32" fill="#f5a3b8" opacity="0.85"/>
+  <path d="M666 232 q-10 30 10 50" stroke="#f5a3b8" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="666" y="312">виходить плацента</text>
+    <text x="666" y="334">(«послід»)</text>
+  </g>
+  <text x="666" y="366" font-size="15" fill="#9fb0cc" text-anchor="middle">за 5–30 хвилин</text>
+</svg>

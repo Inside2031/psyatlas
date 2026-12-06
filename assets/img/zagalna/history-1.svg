@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Віхи історії психології</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">від лабораторії Вундта до когнітивної революції</text>
+<line x1="40" y1="245" x2="760" y2="245" stroke="#26395c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="75" cy="245" r="8" fill="#8fb3ff"/>
+<line x1="75" y1="237" x2="75" y2="196" stroke="#8fb3ff" stroke-width="2"/>
+<rect x="13" y="104" width="124" height="92" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="75" y="130" font-size="18" font-weight="700" fill="#8fb3ff" text-anchor="middle">1879</text>
+<text x="75" y="154" font-size="15" fill="#e8eef9" text-anchor="middle">Лабораторія</text>
+<text x="75" y="174" font-size="15" fill="#e8eef9" text-anchor="middle">Вундта</text>
+<circle cx="163" cy="245" r="8" fill="#b9a4ff"/>
+<line x1="163" y1="253" x2="163" y2="294" stroke="#b9a4ff" stroke-width="2"/>
+<rect x="101" y="294" width="124" height="92" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="163" y="320" font-size="18" font-weight="700" fill="#b9a4ff" text-anchor="middle">1890</text>
+<text x="163" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">«Принципи»</text>
+<text x="163" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">Джеймса</text>
+<circle cx="251" cy="245" r="8" fill="#f5a3b8"/>
+<line x1="251" y1="237" x2="251" y2="196" stroke="#f5a3b8" stroke-width="2"/>
+<rect x="189" y="104" width="124" height="92" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="251" y="130" font-size="18" font-weight="700" fill="#f5a3b8" text-anchor="middle">XX ст.</text>
+<text x="251" y="154" font-size="15" fill="#e8eef9" text-anchor="middle">Психоаналіз</text>
+<text x="251" y="174" font-size="15" fill="#e8eef9" text-anchor="middle">Фройда</text>
+<circle cx="339" cy="245" r="8" fill="#7fd1c7"/>
+<line x1="339" y1="253" x2="339" y2="294" stroke="#7fd1c7" stroke-width="2"/>
+<rect x="277" y="294" width="124" height="92" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="339" y="320" font-size="18" font-weight="700" fill="#7fd1c7" text-anchor="middle">1912</text>
+<text x="339" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">Гештальт:</text>
+<text x="339" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">Вертгаймер</text>
+<circle cx="427" cy="245" r="8" fill="#ffc98b"/>
+<line x1="427" y1="237" x2="427" y2="196" stroke="#ffc98b" stroke-width="2"/>
+<rect x="365" y="104" width="124" height="92" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="427" y="130" font-size="18" font-weight="700" fill="#ffc98b" text-anchor="middle">1913</text>
+<text x="427" y="154" font-size="15" fill="#e8eef9" text-anchor="middle">Біхевіоризм:</text>
+<text x="427" y="174" font-size="15" fill="#e8eef9" text-anchor="middle">Вотсон</text>
+<circle cx="515" cy="245" r="8" fill="#f5a3b8"/>
+<line x1="515" y1="253" x2="515" y2="294" stroke="#f5a3b8" stroke-width="2"/>
+<rect x="453" y="294" width="124" height="92" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="515" y="320" font-size="18" font-weight="700" fill="#f5a3b8" text-anchor="middle">1943</text>
+<text x="515" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">Ієрархія</text>
+<text x="515" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">Маслоу</text>
+<circle cx="603" cy="245" r="8" fill="#8fb3ff"/>
+<line x1="603" y1="237" x2="603" y2="196" stroke="#8fb3ff" stroke-width="2"/>
+<rect x="523" y="104" width="160" height="92" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="603" y="130" font-size="18" font-weight="700" fill="#8fb3ff" text-anchor="middle">1959</text>
+<text x="603" y="154" font-size="15" fill="#e8eef9" text-anchor="middle">Хомський</text>
+<text x="603" y="174" font-size="15" fill="#e8eef9" text-anchor="middle">проти Скіннера</text>
+<circle cx="691" cy="245" r="8" fill="#7fd1c7"/>
+<line x1="691" y1="253" x2="691" y2="294" stroke="#7fd1c7" stroke-width="2"/>
+<rect x="611" y="294" width="160" height="92" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="691" y="320" font-size="18" font-weight="700" fill="#7fd1c7" text-anchor="middle">1967</text>
+<text x="691" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">Перший підручник</text>
+<text x="691" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">когн. психології</text>
+<text x="400" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">відстані між подіями на шкалі умовні</text>
+</svg>

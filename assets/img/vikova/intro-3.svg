@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Критичний і сензитивний період</text>
+
+  <!-- left panel: critical -->
+  <rect x="24" y="62" width="368" height="300" rx="18" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="208" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#f5a3b8">Критичний</text>
+  <line x1="60" y1="300" x2="370" y2="300" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="60" y1="300" x2="60" y2="120" stroke="#9fb0cc" stroke-width="2"/>
+  <path d="M60 300 L110 300 L118 150 L190 150 L198 300 L360 300" stroke="#f5a3b8" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <rect x="118" y="150" width="72" height="150" fill="#f5a3b8" fill-opacity="0.18"/>
+  <text x="154" y="140" text-anchor="middle" font-size="15" fill="#e8eef9">вікно</text>
+  <text x="280" y="285" text-anchor="middle" font-size="15" fill="#9fb0cc">потім — нуль</text>
+  <text x="215" y="325" text-anchor="middle" font-size="15" fill="#9fb0cc">вік →</text>
+  <text x="208" y="350" text-anchor="middle" font-size="15" fill="#e8eef9">досвід необхідний саме тоді</text>
+
+  <!-- right panel: sensitive -->
+  <rect x="408" y="62" width="368" height="300" rx="18" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="592" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#7fd1c7">Сензитивний</text>
+  <line x1="444" y1="300" x2="754" y2="300" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="444" y1="300" x2="444" y2="120" stroke="#9fb0cc" stroke-width="2"/>
+  <path d="M444 290 C480 280 500 150 540 150 C590 150 610 240 660 255 C700 265 730 262 750 262" stroke="#7fd1c7" stroke-width="4" fill="none"/>
+  <text x="540" y="140" text-anchor="middle" font-size="15" fill="#e8eef9">пік чутливості</text>
+  <text x="684" y="218" text-anchor="middle" font-size="15" fill="#9fb0cc">важче, але можна</text>
+  <text x="599" y="325" text-anchor="middle" font-size="15" fill="#9fb0cc">вік →</text>
+  <text x="592" y="350" text-anchor="middle" font-size="15" fill="#e8eef9">досвід найкорисніший тоді</text>
+
+  <text x="44" y="210" font-size="15" fill="#9fb0cc" transform="rotate(-90 44 210)" text-anchor="middle">вплив</text>
+  <text x="428" y="210" font-size="15" fill="#9fb0cc" transform="rotate(-90 428 210)" text-anchor="middle">вплив</text>
+
+  <rect x="24" y="378" width="752" height="46" rx="14" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="400" y="407" text-anchor="middle" font-size="15" fill="#e8eef9">Імпринтинг і розвиток зору спершу вважали критичними, а потім — сензитивними</text>
+</svg>

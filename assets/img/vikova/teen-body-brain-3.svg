@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Ризик наодинці і з друзями за віком">
+<rect width="800" height="420" rx="20" fill="#080f1d"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="24" y="40" font-size="22" font-weight="700" fill="#e8eef9">Гра «на жовте світло»: ризик наодинці і з друзями</text>
+<rect x="470" y="58" width="16" height="16" rx="4" fill="#8fb3ff"/><text x="494" y="72" font-size="15" fill="#e8eef9">наодинці</text>
+<rect x="590" y="58" width="16" height="16" rx="4" fill="#ffc98b"/><text x="614" y="72" font-size="15" fill="#e8eef9">з двома друзями</text>
+<text x="60" y="230" text-anchor="middle" font-size="15" fill="#9fb0cc" transform="rotate(-90 60 230)">ризикованість (наодинці = 1)</text>
+<line x1="110" y1="340" x2="770" y2="340" stroke="#2f4572" stroke-width="2"/>
+<line x1="110" y1="235" x2="770" y2="235" stroke="#2f4572" stroke-width="1" stroke-dasharray="4 6"/><text x="100" y="240" text-anchor="end" font-size="15" fill="#9fb0cc">1</text>
+<line x1="110" y1="130" x2="770" y2="130" stroke="#2f4572" stroke-width="1" stroke-dasharray="4 6"/><text x="100" y="135" text-anchor="end" font-size="15" fill="#9fb0cc">2</text>
+<rect x="182" y="235" width="60" height="105" rx="8" fill="#8fb3ff"/>
+<rect x="258" y="130" width="60" height="210" rx="8" fill="#ffc98b"/>
+<text x="288" y="120" text-anchor="middle" font-size="17" font-weight="700" fill="#ffc98b">×2</text>
+<text x="250" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Підлітки</text>
+<text x="250" y="388" text-anchor="middle" font-size="15" fill="#9fb0cc">13–16 років</text>
+<rect x="382" y="235" width="60" height="105" rx="8" fill="#8fb3ff"/>
+<rect x="458" y="182.5" width="60" height="157.5" rx="8" fill="#ffc98b"/>
+<text x="488" y="172.5" text-anchor="middle" font-size="17" font-weight="700" fill="#ffc98b">+50 %</text>
+<text x="450" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Молодь</text>
+<text x="450" y="388" text-anchor="middle" font-size="15" fill="#9fb0cc">18–22 роки</text>
+<rect x="582" y="235" width="60" height="105" rx="8" fill="#8fb3ff"/>
+<rect x="658" y="235" width="60" height="105" rx="8" fill="#ffc98b"/>
+<text x="688" y="225" text-anchor="middle" font-size="17" font-weight="700" fill="#ffc98b">без змін</text>
+<text x="650" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Дорослі</text>
+<text x="650" y="388" text-anchor="middle" font-size="15" fill="#9fb0cc">від 24 років</text>
+<text x="110" y="408" font-size="15" font-style="italic" fill="#9fb0cc">дані: Гарднер і Стейнберг, 2005</text>
+</g></svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Від гри наодинці до гри разом (Партен)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Вік приблизний (за підручником LibreTexts)</text>
+
+  <!-- card 1: solitary -->
+  <rect x="24" y="92" width="176" height="290" rx="16" fill="#0d172a"/>
+  <text x="112" y="124" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Самостійна</text>
+  <text x="112" y="146" font-size="15" fill="#9fb0cc" text-anchor="middle">3 міс. – 2 роки</text>
+  <line x1="44" y1="262" x2="180" y2="262" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="100" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="86" y="229" width="28" height="33" rx="12" fill="#8fb3ff"/>
+  <rect x="126" y="246" width="16" height="16" rx="3" fill="#ffc98b"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="112" y="302">грається сама,</text>
+    <text x="112" y="324">інші діти ще</text>
+    <text x="112" y="346">не цікавлять</text>
+  </g>
+
+  <!-- card 2: parallel -->
+  <rect x="216" y="92" width="176" height="290" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="304" y="124" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Паралельна</text>
+  <text x="304" y="146" font-size="15" fill="#9fb0cc" text-anchor="middle">від 2 років</text>
+  <line x1="236" y1="262" x2="372" y2="262" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="262" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="248" y="229" width="28" height="33" rx="12" fill="#7fd1c7"/>
+  <rect x="282" y="246" width="14" height="16" rx="3" fill="#ffc98b"/>
+  <circle cx="346" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="332" y="229" width="28" height="33" rx="12" fill="#b9a4ff"/>
+  <rect x="312" y="246" width="14" height="16" rx="3" fill="#f5a3b8"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="304" y="302">поруч з іншими,</text>
+    <text x="304" y="324">але кожен</text>
+    <text x="304" y="346">сам по собі</text>
+  </g>
+
+  <!-- card 3: associative -->
+  <rect x="408" y="92" width="176" height="290" rx="16" fill="#0d172a"/>
+  <text x="496" y="124" font-size="17" font-weight="700" fill="#ffc98b" text-anchor="middle">Асоціативна</text>
+  <text x="496" y="146" font-size="15" fill="#9fb0cc" text-anchor="middle">3–4 роки</text>
+  <line x1="428" y1="262" x2="564" y2="262" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="460" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="446" y="229" width="28" height="33" rx="12" fill="#7fd1c7"/>
+  <circle cx="532" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="518" y="229" width="28" height="33" rx="12" fill="#b9a4ff"/>
+  <path d="M478 242 L514 242" stroke="#ffc98b" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/>
+  <rect x="488" y="248" width="16" height="14" rx="3" fill="#ffc98b"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="496" y="302">обмінюються,</text>
+    <text x="496" y="324">розмовляють, але</text>
+    <text x="496" y="346">без спільного плану</text>
+  </g>
+
+  <!-- card 4: cooperative -->
+  <rect x="600" y="92" width="176" height="290" rx="16" fill="#0d172a"/>
+  <text x="688" y="124" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">Співпраця</text>
+  <text x="688" y="146" font-size="15" fill="#9fb0cc" text-anchor="middle">від 4 років</text>
+  <line x1="620" y1="262" x2="756" y2="262" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="650" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="636" y="229" width="28" height="33" rx="12" fill="#7fd1c7"/>
+  <circle cx="726" cy="214" r="13" fill="#ffc98b"/>
+  <rect x="712" y="229" width="28" height="33" rx="12" fill="#b9a4ff"/>
+  <path d="M672 246 L688 226 L704 246 Z" fill="#f5a3b8"/>
+  <rect x="674" y="246" width="28" height="16" rx="3" fill="#f5a3b8" opacity="0.7"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="688" y="302">грають разом,</text>
+    <text x="688" y="324">цікавить і гра,</text>
+    <text x="688" y="346">і партнери</text>
+  </g>
+</svg>

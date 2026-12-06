@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="400" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Будова нейрона</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">сигнал іде зліва направо</text>
+<path d="M130 190 L80 150 L55 120" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M80 150 L60 165" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M132 222 L82 262 L58 290" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M82 262 L60 250" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M150 172 L120 120 L118 100" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M120 120 L95 112" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M160 250 L135 300 L140 322" stroke="#8fb3ff" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="170" cy="210" r="48" fill="#8fb3ff" fill-opacity="0.3" stroke="#8fb3ff" stroke-width="3"/>
+<circle cx="170" cy="210" r="17" fill="#b9a4ff"/>
+<path d="M218 210 H650" stroke="#8fb3ff" stroke-width="6"/>
+<rect x="250" y="194" width="78" height="32" rx="16" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<rect x="340" y="194" width="78" height="32" rx="16" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<rect x="430" y="194" width="78" height="32" rx="16" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<rect x="520" y="194" width="78" height="32" rx="16" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<path d="M650 210 L700 160" stroke="#8fb3ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="705" cy="154" r="10" fill="#7fd1c7"/>
+<path d="M650 210 L715 200" stroke="#8fb3ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="721" cy="198" r="10" fill="#7fd1c7"/>
+<path d="M650 210 L712 240" stroke="#8fb3ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="718" cy="244" r="10" fill="#7fd1c7"/>
+<path d="M650 210 L695 280" stroke="#8fb3ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="699" cy="287" r="10" fill="#7fd1c7"/>
+<path d="M70 135 L70 105" stroke="#26395c" stroke-width="2"/>
+<text x="70" y="98" font-size="15" font-weight="700" fill="#8fb3ff" text-anchor="middle">дендрити</text>
+<text x="36" y="345" font-size="15" fill="#9fb0cc" text-anchor="start">приймають сигнали</text>
+<text x="230" y="128" font-size="15" font-weight="700" fill="#8fb3ff" text-anchor="middle">тіло клітини</text>
+<text x="230" y="148" font-size="15" fill="#9fb0cc" text-anchor="middle">з ядром</text>
+<text x="380" y="170" font-size="15" font-weight="700" fill="#ffc98b" text-anchor="middle">мієлінова оболонка</text>
+<path d="M424 194 L424 178" stroke="#26395c" stroke-width="2"/>
+<path d="M424 226 L424 262" stroke="#26395c" stroke-width="2"/>
+<text x="424" y="282" font-size="15" fill="#9fb0cc" text-anchor="middle">перехоплення Ранв'є</text>
+<path d="M550 226 L550 262" stroke="#26395c" stroke-width="2"/>
+<text x="560" y="300" font-size="15" font-weight="700" fill="#8fb3ff" text-anchor="middle">аксон</text>
+<text x="760" y="128" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="end">кінцеві бутони</text>
+<text x="760" y="320" font-size="15" fill="#9fb0cc" text-anchor="end">з нейромедіаторами</text>
+<path d="M240 360 H600" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="420" y="385" font-size="15" fill="#9fb0cc" text-anchor="middle">напрям нервового імпульсу</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Однакові, але різні</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">в обох ілюзіях жовті відрізки мають однакову довжину</text>
+
+  <!-- Müller-Lyer -->
+  <rect x="40" y="90" width="350" height="300" rx="14" fill="#8fb3ff" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="215" y="120" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Ілюзія Мюллера-Лаєра</text>
+  <line x1="135" y1="185" x2="295" y2="185" stroke="#ffc98b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M155 165 L 135 185 L 155 205 M275 165 L 295 185 L 275 205" fill="none" stroke="#8fb3ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="135" y1="285" x2="295" y2="285" stroke="#ffc98b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M115 265 L 135 285 L 115 305 M315 265 L 295 285 L 315 305" fill="none" stroke="#8fb3ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="135" y1="150" x2="135" y2="320" stroke="#9fb0cc" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <line x1="295" y1="150" x2="295" y2="320" stroke="#9fb0cc" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="215" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">нижній відрізок здається довшим,</text>
+  <text x="215" y="372" font-size="15" fill="#9fb0cc" text-anchor="middle">хоча пунктир показує: вони рівні</text>
+
+  <!-- Ponzo -->
+  <rect x="410" y="90" width="350" height="300" rx="14" fill="#b9a4ff" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="585" y="120" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Ілюзія Понцо</text>
+  <line x1="560" y1="140" x2="450" y2="330" stroke="#b9a4ff" stroke-width="4" stroke-linecap="round"/>
+  <line x1="610" y1="140" x2="720" y2="330" stroke="#b9a4ff" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#26395c" stroke-width="3">
+    <line x1="545" y1="170" x2="625" y2="170"/><line x1="528" y1="200" x2="642" y2="200"/><line x1="511" y1="230" x2="659" y2="230"/><line x1="494" y1="260" x2="676" y2="260"/><line x1="477" y1="290" x2="693" y2="290"/>
+  </g>
+  <line x1="550" y1="185" x2="620" y2="185" stroke="#ffc98b" stroke-width="6" stroke-linecap="round"/>
+  <line x1="550" y1="305" x2="620" y2="305" stroke="#ffc98b" stroke-width="6" stroke-linecap="round"/>
+  <text x="585" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">«рейки» підказують глибину,</text>
+  <text x="585" y="372" font-size="15" fill="#9fb0cc" text-anchor="middle">і мозок «виправляє» розмір</text>
+
+  <text x="400" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">ілюзії показують правила, якими мозок користується щодня</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Від подразника до сприйняття</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">для всіх чуттів шлях однаковий: енергія → рецептор → нерв → мозок</text>
+
+  <!-- column headers -->
+  <text x="215" y="108" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Подразник</text>
+  <text x="367" y="108" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Рецептор</text>
+  <text x="519" y="108" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Ділянка мозку</text>
+  <text x="671" y="108" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Сприйняття</text>
+  <line x1="287" y1="103" x2="300" y2="103" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="439" y1="103" x2="452" y2="103" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="591" y1="103" x2="604" y2="103" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- row: vision -->
+  <text x="48" y="168" font-size="17" font-weight="700" fill="#8fb3ff">Зір</text>
+  <rect x="145" y="128" width="140" height="66" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="215" y="166" font-size="15" fill="#e8eef9" text-anchor="middle">світло</text>
+  <rect x="297" y="128" width="140" height="66" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="367" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">палички</text>
+  <text x="367" y="176" font-size="15" fill="#e8eef9" text-anchor="middle">і колбочки</text>
+  <rect x="449" y="128" width="140" height="66" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="519" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">потилична</text>
+  <text x="519" y="176" font-size="15" fill="#e8eef9" text-anchor="middle">частка</text>
+  <rect x="601" y="128" width="150" height="66" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="676" y="166" font-size="15" fill="#e8eef9" text-anchor="middle">«червоне яблуко»</text>
+
+  <!-- row: hearing -->
+  <text x="48" y="246" font-size="17" font-weight="700" fill="#7fd1c7">Слух</text>
+  <rect x="145" y="206" width="140" height="66" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="234" font-size="15" fill="#e8eef9" text-anchor="middle">коливання</text>
+  <text x="215" y="254" font-size="15" fill="#e8eef9" text-anchor="middle">повітря</text>
+  <rect x="297" y="206" width="140" height="66" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="367" y="234" font-size="15" fill="#e8eef9" text-anchor="middle">волоскові</text>
+  <text x="367" y="254" font-size="15" fill="#e8eef9" text-anchor="middle">клітини</text>
+  <rect x="449" y="206" width="140" height="66" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="519" y="234" font-size="15" fill="#e8eef9" text-anchor="middle">скронева</text>
+  <text x="519" y="254" font-size="15" fill="#e8eef9" text-anchor="middle">частка</text>
+  <rect x="601" y="206" width="150" height="66" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="676" y="244" font-size="15" fill="#e8eef9" text-anchor="middle">«знайома пісня»</text>
+
+  <!-- row: touch -->
+  <text x="48" y="324" font-size="17" font-weight="700" fill="#ffc98b">Дотик</text>
+  <rect x="145" y="284" width="140" height="66" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="215" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">тиск,</text>
+  <text x="215" y="332" font-size="15" fill="#e8eef9" text-anchor="middle">тепло</text>
+  <rect x="297" y="284" width="140" height="66" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="367" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">рецептори</text>
+  <text x="367" y="332" font-size="15" fill="#e8eef9" text-anchor="middle">шкіри</text>
+  <rect x="449" y="284" width="140" height="66" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="519" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">тім'яна</text>
+  <text x="519" y="332" font-size="15" fill="#e8eef9" text-anchor="middle">частка</text>
+  <rect x="601" y="284" width="150" height="66" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="676" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">«м'яка ковдра»</text>
+
+  <!-- transduction marker -->
+  <line x1="291" y1="122" x2="291" y2="356" stroke="#b9a4ff" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="291" y="376" font-size="15" font-weight="700" fill="#b9a4ff" text-anchor="middle">трансдукція:</text>
+  <text x="291" y="395" font-size="15" fill="#b9a4ff" text-anchor="middle">енергія → імпульс</text>
+
+  <!-- brackets -->
+  <path d="M145 405 v10 h292 v-10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <path d="M449 405 v10 h302 v-10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <text x="291" y="438" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">відчуття <tspan font-weight="400" fill="#9fb0cc">(органи чуття)</tspan></text>
+  <text x="600" y="438" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">сприйняття <tspan font-weight="400" fill="#9fb0cc">(мозок)</tspan></text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дві системи мислення</text>
+
+  <rect x="40" y="70" width="300" height="370" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="190" y="104" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Система 1</text>
+  <text x="190" y="128" font-size="15" fill="#ffc98b" text-anchor="middle">«інтуїція»</text>
+
+  <rect x="460" y="70" width="300" height="370" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="610" y="104" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Система 2</text>
+  <text x="610" y="128" font-size="15" fill="#8fb3ff" text-anchor="middle">«контроль»</text>
+
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="190" y="166">швидка, автоматична</text>
+    <text x="190" y="194">майже без зусиль</text>
+    <text x="190" y="222">здебільшого неусвідомлена</text>
+    <text x="190" y="250">працює через асоціації</text>
+    <text x="610" y="166">повільна</text>
+    <text x="610" y="194">потребує зусиль</text>
+    <text x="610" y="222">здебільшого свідома</text>
+    <text x="610" y="250">рахує за правилами</text>
+  </g>
+  <line x1="60" y1="272" x2="320" y2="272" stroke="#26395c" stroke-width="2"/>
+  <line x1="480" y1="272" x2="740" y2="272" stroke="#26395c" stroke-width="2"/>
+  <text x="190" y="298" font-size="15" fill="#9fb0cc" text-anchor="middle">Приклади:</text>
+  <text x="190" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">2 + 2 = ?</text>
+  <text x="190" y="346" font-size="15" fill="#e8eef9" text-anchor="middle">прочитати емоцію на обличчі</text>
+  <text x="610" y="298" font-size="15" fill="#9fb0cc" text-anchor="middle">Приклади:</text>
+  <text x="610" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">17 × 24 = ?</text>
+  <text x="610" y="346" font-size="15" fill="#e8eef9" text-anchor="middle">порівняти два тарифи</text>
+  <text x="190" y="390" font-size="15" fill="#f5a3b8" text-anchor="middle">ризик: якір, доступність,</text>
+  <text x="190" y="412" font-size="15" fill="#f5a3b8" text-anchor="middle">формулювання</text>
+  <text x="610" y="390" font-size="15" fill="#f5a3b8" text-anchor="middle">ризик: втома і поспіх —</text>
+  <text x="610" y="412" font-size="15" fill="#f5a3b8" text-anchor="middle">тоді вона не перевіряє</text>
+
+  <line x1="346" y1="200" x2="452" y2="200" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="400" y="186" font-size="15" fill="#e8eef9" text-anchor="middle">пропонує</text>
+  <line x1="452" y1="250" x2="346" y2="250" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="400" y="276" font-size="15" fill="#e8eef9" text-anchor="middle">перевіряє,</text>
+  <text x="400" y="296" font-size="15" fill="#e8eef9" text-anchor="middle">виправляє</text>
+</svg>

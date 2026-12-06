@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="380" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як світло керує внутрішнім годинником</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">від ока до гормону сну</text>
+  <rect x="40" y="110" width="170" height="130" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="125" y="150" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Світло</text>
+  <text x="125" y="174" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">потрапляє</text>
+  <text x="125" y="204" font-size="15" fill="#9fb0cc" text-anchor="middle">в око (сітківка)</text>
+  <line x1="212" y1="175" x2="228" y2="175" stroke="#9fb0cc" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="230" y="110" width="170" height="130" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="315" y="150" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Супрахіазматичне</text>
+  <text x="315" y="174" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">ядро</text>
+  <text x="315" y="204" font-size="15" fill="#9fb0cc" text-anchor="middle">годинник мозку</text>
+  <line x1="402" y1="175" x2="418" y2="175" stroke="#9fb0cc" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="420" y="110" width="170" height="130" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="505" y="150" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Шишкоподібна</text>
+  <text x="505" y="174" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">залоза</text>
+  <text x="505" y="204" font-size="15" fill="#9fb0cc" text-anchor="middle">(епіфіз)</text>
+  <line x1="592" y1="175" x2="608" y2="175" stroke="#9fb0cc" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="610" y="110" width="170" height="130" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="695" y="150" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Мелатонін</text>
+  <text x="695" y="174" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">у темряві</text>
+  <text x="695" y="204" font-size="15" fill="#9fb0cc" text-anchor="middle">→ сонливість</text>
+  <circle cx="70" cy="295" r="16" fill="#ffc98b"/>
+  <text x="100" y="301" font-size="15" fill="#e8eef9">день, яскраве світло: мелатоніну мало, ми бадьорі</text>
+  <circle cx="70" cy="340" r="16" fill="#8fb3ff"/>
+  <circle cx="78" cy="334" r="14" fill="#0a1222"/>
+  <text x="100" y="346" font-size="15" fill="#e8eef9">вечір, темрява: мелатоніну більше, хочеться спати</text>
+</svg>

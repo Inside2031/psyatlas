@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="470" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Принципи гештальту</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як мозок групує окремі елементи в цілісні образи</text>
+
+  <!-- panel 1: proximity -->
+  <rect x="40" y="90" width="230" height="170" rx="14" fill="#8fb3ff" fill-opacity="0.10" stroke="#8fb3ff" stroke-width="2"/>
+  <g fill="#8fb3ff">
+    <circle cx="80" cy="118" r="7"/><circle cx="100" cy="118" r="7"/><circle cx="150" cy="118" r="7"/><circle cx="170" cy="118" r="7"/><circle cx="220" cy="118" r="7"/><circle cx="240" cy="118" r="7"/>
+    <circle cx="80" cy="140" r="7"/><circle cx="100" cy="140" r="7"/><circle cx="150" cy="140" r="7"/><circle cx="170" cy="140" r="7"/><circle cx="220" cy="140" r="7"/><circle cx="240" cy="140" r="7"/>
+    <circle cx="80" cy="162" r="7"/><circle cx="100" cy="162" r="7"/><circle cx="150" cy="162" r="7"/><circle cx="170" cy="162" r="7"/><circle cx="220" cy="162" r="7"/><circle cx="240" cy="162" r="7"/>
+    <circle cx="80" cy="184" r="7"/><circle cx="100" cy="184" r="7"/><circle cx="150" cy="184" r="7"/><circle cx="170" cy="184" r="7"/><circle cx="220" cy="184" r="7"/><circle cx="240" cy="184" r="7"/>
+  </g>
+  <text x="155" y="226" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Близькість</text>
+  <text x="155" y="247" font-size="15" fill="#9fb0cc" text-anchor="middle">бачимо три пари стовпців</text>
+
+  <!-- panel 2: similarity -->
+  <rect x="285" y="90" width="230" height="170" rx="14" fill="#b9a4ff" fill-opacity="0.10" stroke="#b9a4ff" stroke-width="2"/>
+  <g>
+    <circle cx="335" cy="118" r="7" fill="#b9a4ff"/><circle cx="365" cy="118" r="7" fill="#b9a4ff"/><circle cx="395" cy="118" r="7" fill="#b9a4ff"/><circle cx="425" cy="118" r="7" fill="#b9a4ff"/><circle cx="455" cy="118" r="7" fill="#b9a4ff"/>
+    <circle cx="335" cy="140" r="7" fill="#ffc98b"/><circle cx="365" cy="140" r="7" fill="#ffc98b"/><circle cx="395" cy="140" r="7" fill="#ffc98b"/><circle cx="425" cy="140" r="7" fill="#ffc98b"/><circle cx="455" cy="140" r="7" fill="#ffc98b"/>
+    <circle cx="335" cy="162" r="7" fill="#b9a4ff"/><circle cx="365" cy="162" r="7" fill="#b9a4ff"/><circle cx="395" cy="162" r="7" fill="#b9a4ff"/><circle cx="425" cy="162" r="7" fill="#b9a4ff"/><circle cx="455" cy="162" r="7" fill="#b9a4ff"/>
+    <circle cx="335" cy="184" r="7" fill="#ffc98b"/><circle cx="365" cy="184" r="7" fill="#ffc98b"/><circle cx="395" cy="184" r="7" fill="#ffc98b"/><circle cx="425" cy="184" r="7" fill="#ffc98b"/><circle cx="455" cy="184" r="7" fill="#ffc98b"/>
+  </g>
+  <text x="400" y="226" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Подібність</text>
+  <text x="400" y="247" font-size="15" fill="#9fb0cc" text-anchor="middle">бачимо рядки за кольором</text>
+
+  <!-- panel 3: continuity -->
+  <rect x="530" y="90" width="230" height="170" rx="14" fill="#7fd1c7" fill-opacity="0.10" stroke="#7fd1c7" stroke-width="2"/>
+  <g fill="#7fd1c7">
+    <circle cx="595" cy="110" r="5"/><circle cx="610" cy="123" r="5"/><circle cx="625" cy="136" r="5"/><circle cx="640" cy="149" r="5"/><circle cx="655" cy="162" r="5"/><circle cx="670" cy="175" r="5"/><circle cx="685" cy="188" r="5"/>
+    <circle cx="685" cy="110" r="5"/><circle cx="670" cy="123" r="5"/><circle cx="655" cy="136" r="5"/><circle cx="625" cy="162" r="5"/><circle cx="610" cy="175" r="5"/><circle cx="595" cy="188" r="5"/>
+  </g>
+  <text x="645" y="226" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Неперервність</text>
+  <text x="645" y="247" font-size="15" fill="#9fb0cc" text-anchor="middle">дві лінії, а не чотири</text>
+
+  <!-- panel 4: closure -->
+  <rect x="40" y="276" width="230" height="170" rx="14" fill="#ffc98b" fill-opacity="0.10" stroke="#ffc98b" stroke-width="2"/>
+  <path d="M110 300 A 38 38 0 0 1 148 338" fill="none" stroke="#ffc98b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M141 362 A 38 38 0 0 1 90 371" fill="none" stroke="#ffc98b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M74 344 A 38 38 0 0 1 96 303" fill="none" stroke="#ffc98b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M180 304 h28 M226 304 h12 v22 M238 346 v24 h-20 M196 370 h-16 v-22 M180 330 v-10" fill="none" stroke="#ffc98b" stroke-width="5" stroke-linecap="round"/>
+  <text x="155" y="412" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Замикання</text>
+  <text x="155" y="433" font-size="15" fill="#9fb0cc" text-anchor="middle">мозок домальовує контур</text>
+
+  <!-- panel 5: figure-ground -->
+  <rect x="285" y="276" width="230" height="170" rx="14" fill="#f5a3b8" fill-opacity="0.10" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="330" y="292" width="140" height="94" rx="6" fill="#e8eef9" fill-opacity="0.9"/>
+  <path d="M362 292 C 382 300, 382 312, 372 322 C 366 330, 378 336, 380 344 C 384 356, 368 362, 374 374 L 378 386 L 422 386 L 426 374 C 432 362, 416 356, 420 344 C 422 336, 434 330, 428 322 C 418 312, 418 300, 438 292 Z" fill="#f5a3b8"/>
+  <text x="400" y="412" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Фігура і фон</text>
+  <text x="400" y="433" font-size="15" fill="#9fb0cc" text-anchor="middle">ваза чи два профілі?</text>
+
+  <!-- panel 6: summary -->
+  <rect x="530" y="276" width="230" height="170" rx="14" fill="#26395c" fill-opacity="0.35" stroke="#26395c" stroke-width="2"/>
+  <text x="645" y="322" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Ціле ≠ сума</text>
+  <text x="645" y="345" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">частин</text>
+  <text x="645" y="378" font-size="15" fill="#9fb0cc" text-anchor="middle">Вертгеймер, Келер,</text>
+  <text x="645" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">Коффка — початок</text>
+  <text x="645" y="418" font-size="15" fill="#9fb0cc" text-anchor="middle">XX століття</text>
+</svg>

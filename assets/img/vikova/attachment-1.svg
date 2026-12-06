@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="52" font-size="22" font-weight="700" fill="#e8eef9">Як розвивається прихильність (за Боулбі)</text>
+  <text x="40" y="78" font-size="15" fill="#9fb0cc">Межі між фазами приблизні</text>
+
+  <!-- vertical connector -->
+  <line x1="105" y1="125" x2="105" y2="350" stroke="#2f4572" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- row 1 -->
+  <rect x="40" y="105" width="130" height="38" rx="19" fill="#8fb3ff"/>
+  <text x="105" y="130" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">0–2 міс.</text>
+  <text x="200" y="120" font-size="18" font-weight="700" fill="#e8eef9">Передприхильність</text>
+  <text x="200" y="143" font-size="15" fill="#9fb0cc">Плач, погляд і хапання кличуть будь-кого з дорослих</text>
+  <path d="M700 118 c-4 -7 -14 -5 -14 3 c0 7 14 13 14 13 c0 0 14 -6 14 -13 c0 -8 -10 -10 -14 -3 z" fill="#f5a3b8" opacity="0.45"/>
+
+  <!-- row 2 -->
+  <rect x="40" y="180" width="130" height="38" rx="19" fill="#b9a4ff"/>
+  <text x="105" y="205" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">2–7 міс.</text>
+  <text x="200" y="195" font-size="18" font-weight="700" fill="#e8eef9">Прихильність формується</text>
+  <text x="200" y="218" font-size="15" fill="#9fb0cc">Своїх уже вирізняє: їм більше усміхається і гулить</text>
+  <path d="M700 189 c-6 -10 -20 -7 -20 4 c0 10 20 19 20 19 c0 0 20 -9 20 -19 c0 -11 -14 -14 -20 -4 z" fill="#f5a3b8" opacity="0.65"/>
+
+  <!-- row 3 -->
+  <rect x="40" y="255" width="130" height="38" rx="19" fill="#7fd1c7"/>
+  <text x="105" y="280" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">7–24 міс.</text>
+  <text x="200" y="270" font-size="18" font-weight="700" fill="#e8eef9">Чітка прихильність</text>
+  <text x="200" y="293" font-size="15" fill="#9fb0cc">Тягнеться до своїх, протестує проти розлуки</text>
+  <path d="M700 260 c-8 -13 -26 -9 -26 5 c0 13 26 25 26 25 c0 0 26 -12 26 -25 c0 -14 -18 -18 -26 -5 z" fill="#f5a3b8" opacity="0.85"/>
+
+  <!-- row 4 -->
+  <rect x="40" y="330" width="130" height="38" rx="19" fill="#ffc98b"/>
+  <text x="105" y="355" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">від 24 міс.</text>
+  <text x="200" y="345" font-size="18" font-weight="700" fill="#e8eef9">Взаємні стосунки</text>
+  <text x="200" y="368" font-size="15" fill="#9fb0cc">Розуміє, що дорослий повернеться, і домовляється</text>
+  <path d="M700 332 c-10 -16 -32 -11 -32 6 c0 16 32 30 32 30 c0 0 32 -14 32 -30 c0 -17 -22 -22 -32 -6 z" fill="#f5a3b8"/>
+</svg>

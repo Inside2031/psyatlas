@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="700" fill="#e8eef9">Шкала Апгар</text>
+  <text x="40" y="74" font-size="15" fill="#9fb0cc">Оцінка на 1-й і 5-й хвилинах після народження</text>
+
+  <!-- five signs -->
+  <g font-size="16" fill="#e8eef9">
+    <rect x="40" y="96" width="340" height="44" rx="12" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+    <circle cx="64" cy="118" r="9" fill="#f5a3b8"/>
+    <text x="84" y="124">Серцебиття</text>
+    <rect x="40" y="148" width="340" height="44" rx="12" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+    <circle cx="64" cy="170" r="9" fill="#8fb3ff"/>
+    <text x="84" y="176">Дихання</text>
+    <rect x="40" y="200" width="340" height="44" rx="12" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+    <circle cx="64" cy="222" r="9" fill="#7fd1c7"/>
+    <text x="84" y="228">М'язовий тонус</text>
+    <rect x="40" y="252" width="340" height="44" rx="12" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+    <circle cx="64" cy="274" r="9" fill="#b9a4ff"/>
+    <text x="84" y="280">Рефлекси</text>
+    <rect x="40" y="304" width="340" height="44" rx="12" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+    <circle cx="64" cy="326" r="9" fill="#ffc98b"/>
+    <text x="84" y="332">Колір шкіри</text>
+  </g>
+  <g font-size="15" fill="#9fb0cc" text-anchor="middle">
+    <text x="300" y="124">0 · 1 · 2</text>
+    <text x="300" y="176">0 · 1 · 2</text>
+    <text x="300" y="228">0 · 1 · 2</text>
+    <text x="300" y="280">0 · 1 · 2</text>
+    <text x="300" y="332">0 · 1 · 2</text>
+  </g>
+  <text x="210" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">кожна ознака — від 0 до 2 балів</text>
+
+  <!-- right side: sum -->
+  <text x="590" y="122" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Сума: від 0 до 10</text>
+  <!-- baby -->
+  <circle cx="590" cy="170" r="22" fill="#ffc98b"/>
+  <rect x="560" y="194" width="60" height="34" rx="17" fill="#b9a4ff"/>
+  <!-- bar -->
+  <rect x="430" y="256" width="120" height="30" rx="8" fill="#f5a3b8"/>
+  <rect x="552" y="256" width="94" height="30" rx="0" fill="#ffc98b"/>
+  <rect x="648" y="256" width="112" height="30" rx="8" fill="#7fd1c7"/>
+  <g font-size="15" font-weight="700" fill="#080f1d" text-anchor="middle">
+    <text x="490" y="277">0–3</text>
+    <text x="599" y="277">4–6</text>
+    <text x="704" y="277">7–10</text>
+  </g>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="490" y="312">термінова</text>
+    <text x="490" y="332">допомога</text>
+    <text x="599" y="312">може</text>
+    <text x="599" y="332">знадобитися</text>
+    <text x="599" y="352">допомога</text>
+    <text x="704" y="312">добрий стан;</text>
+    <text x="704" y="332">у більшості</text>
+    <text x="704" y="352">дітей 7–9</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="Зміни статусів ідентичності за метааналізом">
+<rect width="800" height="440" rx="20" fill="#080f1d"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="24" y="38" font-size="22" font-weight="700" fill="#e8eef9">Як змінюються статуси ідентичності</text>
+<text x="24" y="64" font-size="15" fill="#9fb0cc">лонгітюдні дані, 124 дослідження (1966–2005)</text>
+<rect x="60.0" y="80" width="240.8" height="56" rx="12" fill="#7fd1c7"/>
+<text x="180.4" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#080f1d">36 %</text>
+<text x="180.4" y="164" text-anchor="middle" font-size="15" fill="#e8eef9">до зрілішого статусу</text>
+<rect x="304.8" y="80" width="329.2" height="56" rx="12" fill="#8fb3ff"/>
+<text x="469.4" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#080f1d">49 %</text>
+<text x="469.4" y="164" text-anchor="middle" font-size="15" fill="#e8eef9">той самий статус</text>
+<rect x="638.0" y="80" width="98.0" height="56" rx="12" fill="#f5a3b8"/>
+<text x="687.0" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#080f1d">15 %</text>
+<text x="687.0" y="164" text-anchor="middle" font-size="15" fill="#e8eef9">до менш зрілого</text>
+<line x1="24" y1="196" x2="776" y2="196" stroke="#2f4572" stroke-width="1.5"/>
+<text x="24" y="226" font-size="15" fill="#9fb0cc">поперечні дані (схема): частки статусів за віком</text>
+<line x1="90" y1="380" x2="752" y2="380" stroke="#2f4572" stroke-width="2"/>
+<line x1="90" y1="374" x2="90" y2="386" stroke="#9fb0cc" stroke-width="2"/><text x="90" y="406" text-anchor="middle" font-size="15" fill="#9fb0cc">13</text>
+<line x1="253" y1="374" x2="253" y2="386" stroke="#9fb0cc" stroke-width="2"/><text x="253" y="406" text-anchor="middle" font-size="15" fill="#9fb0cc">16</text>
+<line x1="415" y1="374" x2="415" y2="386" stroke="#9fb0cc" stroke-width="2"/><text x="415" y="406" text-anchor="middle" font-size="15" fill="#9fb0cc">19</text>
+<line x1="578" y1="374" x2="578" y2="386" stroke="#9fb0cc" stroke-width="2"/><text x="578" y="406" text-anchor="middle" font-size="15" fill="#9fb0cc">22</text>
+<line x1="740" y1="374" x2="740" y2="386" stroke="#9fb0cc" stroke-width="2"/><text x="740" y="406" text-anchor="middle" font-size="15" fill="#9fb0cc">25</text>
+<text x="776" y="372" text-anchor="end" font-size="15" fill="#9fb0cc">вік</text>
+<line x1="415" y1="244" x2="415" y2="378" stroke="#b9a4ff" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.7"/>
+<path d="M90 350 C200 330 330 262 415 260 C500 258 620 320 740 336" fill="none" stroke="#b9a4ff" stroke-width="4" stroke-linecap="round"/>
+<path d="M90 372 C300 364 520 312 740 262" fill="none" stroke="#7fd1c7" stroke-width="4" stroke-linecap="round"/>
+<text x="430" y="252" font-size="16" font-weight="700" fill="#b9a4ff">мораторій: пік ≈ 19 років</text>
+<text x="740" y="250" text-anchor="end" font-size="16" font-weight="700" fill="#7fd1c7">досягнута</text>
+<text x="24" y="430" font-size="15" font-style="italic" fill="#9fb0cc">Крогер, Мартінуссен і Марсія, 2010</text>
+</g></svg>

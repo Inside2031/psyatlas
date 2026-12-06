@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чотири кроки моделювання</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">якщо «випадає» хоч один, наслідування не буде</text>
+
+  <rect x="30" y="100" width="170" height="150" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="115" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Увага</text>
+  <circle cx="115" cy="172" r="16" fill="none" stroke="#8fb3ff" stroke-width="3"/>
+  <circle cx="115" cy="172" r="6" fill="#8fb3ff"/>
+  <text x="115" y="214" font-size="15" fill="#9fb0cc" text-anchor="middle">помітити, що</text>
+  <text x="115" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">робить модель</text>
+
+  <rect x="222" y="100" width="170" height="150" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="307" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Пам'ять</text>
+  <rect x="291" y="156" width="32" height="34" rx="5" fill="none" stroke="#b9a4ff" stroke-width="3"/>
+  <line x1="297" y1="168" x2="317" y2="168" stroke="#b9a4ff" stroke-width="3"/>
+  <line x1="297" y1="178" x2="317" y2="178" stroke="#b9a4ff" stroke-width="3"/>
+  <text x="307" y="214" font-size="15" fill="#9fb0cc" text-anchor="middle">запам'ятати</text>
+  <text x="307" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">побачене</text>
+
+  <rect x="414" y="100" width="170" height="150" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="499" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Відтворення</text>
+  <circle cx="499" cy="160" r="9" fill="#7fd1c7"/>
+  <line x1="499" y1="170" x2="499" y2="186" stroke="#7fd1c7" stroke-width="4"/>
+  <line x1="485" y1="174" x2="513" y2="168" stroke="#7fd1c7" stroke-width="4"/>
+  <text x="499" y="214" font-size="15" fill="#9fb0cc" text-anchor="middle">бути здатним</text>
+  <text x="499" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">це зробити</text>
+
+  <rect x="606" y="100" width="170" height="150" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="691" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">4. Мотивація</text>
+  <path d="M691,186 l-14,-14 a9,9 0 0 1 14,-11 a9,9 0 0 1 14,11 z" fill="#ffc98b"/>
+  <text x="691" y="214" font-size="15" fill="#9fb0cc" text-anchor="middle">хотіти</text>
+  <text x="691" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">повторити</text>
+
+  <line x1="200" y1="175" x2="220" y2="175" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="392" y1="175" x2="412" y2="175" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="584" y1="175" x2="604" y2="175" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- vicarious -->
+  <line x1="691" y1="252" x2="691" y2="276" stroke="#26395c" stroke-width="2"/>
+  <line x1="420" y1="276" x2="760" y2="276" stroke="#26395c" stroke-width="2"/>
+  <line x1="420" y1="276" x2="420" y2="292" stroke="#26395c" stroke-width="2"/>
+  <line x1="610" y1="276" x2="610" y2="292" stroke="#26395c" stroke-width="2"/>
+  <rect x="320" y="292" width="200" height="84" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="420" y="320" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">модель похвалили</text>
+  <text x="420" y="344" font-size="15" fill="#9fb0cc" text-anchor="middle">непряме підкріплення:</text>
+  <text x="420" y="364" font-size="15" fill="#7fd1c7" text-anchor="middle">хочеться повторити</text>
+  <rect x="540" y="292" width="220" height="84" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="650" y="320" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">модель покарали</text>
+  <text x="650" y="344" font-size="15" fill="#9fb0cc" text-anchor="middle">непряме покарання:</text>
+  <text x="650" y="364" font-size="15" fill="#f5a3b8" text-anchor="middle">бажання слабшає</text>
+  <text x="40" y="320" font-size="15" fill="#9fb0cc">мотивація залежить</text>
+  <text x="40" y="342" font-size="15" fill="#9fb0cc">від того, що сталося</text>
+  <text x="40" y="364" font-size="15" fill="#9fb0cc">з моделлю →</text>
+</svg>

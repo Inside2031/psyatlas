@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="400" y="40" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Мовлення «йде всередину»</text>
+
+  <rect x="30" y="60" width="220" height="130" rx="16" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="140" y="90" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Соціальне</text>
+  <text x="140" y="112" font-size="15" fill="#9fb0cc" text-anchor="middle">приблизно до 3 років</text>
+  <text x="140" y="146" font-size="15" fill="#e8eef9" text-anchor="middle">«Дай!», «Мамо, дивись!»</text>
+  <text x="140" y="170" font-size="15" fill="#e8eef9" text-anchor="middle">впливати на інших</text>
+
+  <path d="M256 125 h24" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M274 117 l10 8 l-10 8" fill="none" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="290" y="60" width="220" height="130" rx="16" fill="#0d172a" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="90" font-size="17" font-weight="700" fill="#b9a4ff" text-anchor="middle">Для себе вголос</text>
+  <text x="400" y="112" font-size="15" fill="#9fb0cc" text-anchor="middle">приблизно 3–7 років</text>
+  <text x="400" y="146" font-size="15" fill="#e8eef9" text-anchor="middle">«Цей сюди... ні, сюди»</text>
+  <text x="400" y="170" font-size="15" fill="#e8eef9" text-anchor="middle">керувати собою</text>
+
+  <path d="M516 125 h24" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M534 117 l10 8 l-10 8" fill="none" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="550" y="60" width="220" height="130" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="660" y="90" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Внутрішнє</text>
+  <text x="660" y="112" font-size="15" fill="#9fb0cc" text-anchor="middle">помітне з ~7 років</text>
+  <text x="660" y="146" font-size="15" fill="#e8eef9" text-anchor="middle">беззвучне, скорочене</text>
+  <text x="660" y="170" font-size="15" fill="#e8eef9" text-anchor="middle">думати словами</text>
+
+  <rect x="30" y="210" width="740" height="206" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="50" y="238" font-size="15" fill="#9fb0cc">як часто дитина говорить до себе вголос (схематично)</text>
+  <path d="M90 376 h640" stroke="#2f4572" stroke-width="2"/>
+  <path d="M90 376 v-120" stroke="#2f4572" stroke-width="2"/>
+  <path d="M90 372 C 160 366, 220 330, 280 296 C 320 272, 345 262, 364 262 C 395 262, 440 290, 500 324 C 570 354, 650 363, 730 366" fill="none" stroke="#b9a4ff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="364" cy="262" r="7" fill="#ffc98b"/>
+  <text x="378" y="256" font-size="15" fill="#ffc98b">пік близько 5 років</text>
+  <text x="90" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">2</text>
+  <text x="273" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">4</text>
+  <text x="364" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">5</text>
+  <text x="547" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">7</text>
+  <text x="730" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">9 років</text>
+</svg>

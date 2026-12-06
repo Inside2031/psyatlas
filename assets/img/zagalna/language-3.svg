@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Чи впливає мова на мислення?</text>
+  <text x="40" y="68" font-size="15" fill="#9fb0cc">дві версії гіпотези Сепіра–Ворфа</text>
+
+  <rect x="40" y="88" width="340" height="300" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="210" y="120" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Сильна версія</text>
+  <text x="210" y="146" font-size="15" fill="#f5a3b8" text-anchor="middle">мова ВИЗНАЧАЄ мислення</text>
+  <rect x="120" y="164" width="180" height="34" rx="17" fill="#f5a3b8" fill-opacity="0.30"/>
+  <text x="210" y="187" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">не підтверджена</text>
+  <text x="60" y="232" font-size="15" fill="#e8eef9">Народ дані (Нова Гвінея):</text>
+  <text x="60" y="254" font-size="15" fill="#e8eef9">лише 2 назви кольорів,</text>
+  <text x="60" y="276" font-size="15" fill="#e8eef9">але розрізняють кольори</text>
+  <text x="60" y="298" font-size="15" fill="#e8eef9">не гірше за англомовних</text>
+  <text x="60" y="340" font-size="15" fill="#9fb0cc">без слова — не означає</text>
+  <text x="60" y="362" font-size="15" fill="#9fb0cc">без сприйняття</text>
+
+  <rect x="420" y="88" width="340" height="300" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="590" y="120" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">М'яка версія</text>
+  <text x="590" y="146" font-size="15" fill="#7fd1c7" text-anchor="middle">мова ВПЛИВАЄ на мислення</text>
+  <rect x="500" y="164" width="180" height="34" rx="17" fill="#7fd1c7" fill-opacity="0.30"/>
+  <text x="590" y="187" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">є докази</text>
+  <rect x="440" y="214" width="24" height="24" rx="5" fill="#a8d8ff"/>
+  <rect x="468" y="214" width="24" height="24" rx="5" fill="#3a5fd0"/>
+  <text x="504" y="232" font-size="15" fill="#e8eef9">росіяни: «голубой»/«синий»</text>
+  <text x="504" y="252" font-size="15" fill="#9fb0cc">розрізняють швидше</text>
+  <text x="440" y="290" font-size="15" fill="#e8eef9">греки: мозок сильніше реагує</text>
+  <text x="440" y="310" font-size="15" fill="#9fb0cc">на зміну відтінку синього</text>
+  <text x="440" y="346" font-size="15" fill="#e8eef9">китайська: минуле «вгорі»,</text>
+  <text x="440" y="366" font-size="15" fill="#9fb0cc">майбутнє «внизу»</text>
+
+  <text x="400" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">Але: вибірки малі, ефекти помірні й найпомітніші в тонких розрізненнях.</text>
+</svg>

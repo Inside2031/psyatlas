@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fd1c7"/>
+      <stop offset="0.5" stop-color="#ffc98b"/>
+      <stop offset="1" stop-color="#f5a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="40" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Від норми до деменції</text>
+
+  <!-- card 1 -->
+  <rect x="30" y="64" width="236" height="252" rx="18" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="148" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#7fd1c7">Нормальне</text>
+  <text x="148" y="122" text-anchor="middle" font-size="17" font-weight="700" fill="#7fd1c7">старіння</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="148" y="170">іноді не згадає слово,</text>
+    <text x="148" y="192">але згадає пізніше</text>
+    <text x="148" y="232">час від часу губить</text>
+    <text x="148" y="254">речі</text>
+    <text x="148" y="294" fill="#7fd1c7">сам веде свої справи</text>
+  </g>
+
+  <!-- card 2 -->
+  <rect x="282" y="64" width="236" height="252" rx="18" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#ffc98b">Легкі когнітивні</text>
+  <text x="400" y="122" text-anchor="middle" font-size="17" font-weight="700" fill="#ffc98b">порушення</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="400" y="170">проблем більше,</text>
+    <text x="400" y="192">ніж у ровесників</text>
+    <text x="400" y="232">часто губить речі,</text>
+    <text x="400" y="254">забуває про зустрічі</text>
+    <text x="400" y="294" fill="#ffc98b">повсякдення збережене</text>
+  </g>
+
+  <!-- card 3 -->
+  <rect x="534" y="64" width="236" height="252" rx="18" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="652" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#f5a3b8">Деменція</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="652" y="170">плутає дати і пору року</text>
+    <text x="652" y="210">губиться в знайомих</text>
+    <text x="652" y="232">місцях</text>
+    <text x="652" y="272">важко вести розмову</text>
+    <text x="652" y="294" fill="#f5a3b8">потрібна допомога</text>
+  </g>
+
+  <!-- progression arrow -->
+  <rect x="60" y="340" width="660" height="8" rx="4" fill="url(#arrow)"/>
+  <path d="M716 332 L736 344 L716 356 Z" fill="#f5a3b8"/>
+  <text x="400" y="388" text-anchor="middle" font-size="15" fill="#9fb0cc">За рік деменція розвивається у ≈10–20 % людей 65+ з легкими порушеннями</text>
+</svg>

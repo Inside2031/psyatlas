@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="400" y="42" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Ще три завдання на збереження</text>
+
+  <!-- number -->
+  <rect x="30" y="64" width="236" height="300" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="148" y="94" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Кількість</text>
+  <text x="48" y="128" font-size="15" fill="#9fb0cc">до</text>
+  <g fill="#8fb3ff"><circle cx="100" cy="124" r="8"/><circle cx="128" cy="124" r="8"/><circle cx="156" cy="124" r="8"/><circle cx="184" cy="124" r="8"/><circle cx="212" cy="124" r="8"/></g>
+  <g fill="#ffc98b"><circle cx="100" cy="152" r="8"/><circle cx="128" cy="152" r="8"/><circle cx="156" cy="152" r="8"/><circle cx="184" cy="152" r="8"/><circle cx="212" cy="152" r="8"/></g>
+  <path d="M48 180 h200" stroke="#2f4572" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="48" y="214" font-size="15" fill="#9fb0cc">після</text>
+  <g fill="#8fb3ff"><circle cx="128" cy="232" r="8"/><circle cx="148" cy="232" r="8"/><circle cx="168" cy="232" r="8"/><circle cx="188" cy="232" r="8"/><circle cx="208" cy="232" r="8"/></g>
+  <g fill="#ffc98b"><circle cx="56" cy="262" r="8"/><circle cx="102" cy="262" r="8"/><circle cx="148" cy="262" r="8"/><circle cx="194" cy="262" r="8"/><circle cx="240" cy="262" r="8"/></g>
+  <text x="148" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">ряд розсунули</text>
+  <text x="148" y="342" font-size="15" fill="#f5a3b8" text-anchor="middle">«Тут більше!»</text>
+
+  <!-- mass -->
+  <rect x="282" y="64" width="236" height="300" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="400" y="94" font-size="17" font-weight="700" fill="#b9a4ff" text-anchor="middle">Маса</text>
+  <text x="300" y="144" font-size="15" fill="#9fb0cc">до</text>
+  <circle cx="380" cy="138" r="24" fill="#b9a4ff"/>
+  <circle cx="450" cy="138" r="24" fill="#b9a4ff"/>
+  <path d="M300 180 h200" stroke="#2f4572" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="300" y="214" font-size="15" fill="#9fb0cc">після</text>
+  <circle cx="380" cy="240" r="24" fill="#b9a4ff"/>
+  <rect x="418" y="230" width="88" height="22" rx="11" fill="#b9a4ff"/>
+  <text x="400" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">кульку розкачали</text>
+  <text x="400" y="342" font-size="15" fill="#f5a3b8" text-anchor="middle">«Ковбаска більша!»</text>
+
+  <!-- length -->
+  <rect x="534" y="64" width="236" height="300" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="652" y="94" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Довжина</text>
+  <text x="552" y="128" font-size="15" fill="#9fb0cc">до</text>
+  <rect x="600" y="118" width="120" height="12" rx="6" fill="#7fd1c7"/>
+  <rect x="600" y="146" width="120" height="12" rx="6" fill="#ffc98b"/>
+  <path d="M552 180 h200" stroke="#2f4572" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="552" y="214" font-size="15" fill="#9fb0cc">після</text>
+  <rect x="600" y="226" width="120" height="12" rx="6" fill="#7fd1c7"/>
+  <rect x="636" y="256" width="120" height="12" rx="6" fill="#ffc98b"/>
+  <text x="652" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">паличку зсунули</text>
+  <text x="652" y="342" font-size="15" fill="#f5a3b8" text-anchor="middle">«Ця довша!»</text>
+
+  <text x="400" y="398" font-size="16" fill="#9fb0cc" text-anchor="middle">Нічого не додали й не забрали — змінився лише вигляд.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="476" rx="20" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#e8eef9">Процесна модель регуляції емоцій</text>
+  <text x="40" y="74" font-size="15" fill="#9fb0cc">на якому етапі діє стратегія (за Гроссом)</text>
+
+  <g transform="translate(0,16)">
+  <!-- brackets -->
+  <path d="M40 108 v-8 h540 v8" fill="none" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="310" y="94" font-size="15" fill="#7fd1c7" text-anchor="middle">на випередження — емоція ще не розгорнулася</text>
+  <path d="M610 108 v-8 h160 v8" fill="none" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="690" y="94" font-size="15" fill="#f5a3b8" text-anchor="middle">емоція вже є</text>
+
+  <!-- stages -->
+  <rect x="40" y="118" width="160" height="56" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="120" y="152" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">ситуація</text>
+  <rect x="230" y="118" width="160" height="56" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="310" y="152" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">увага</text>
+  <rect x="420" y="118" width="160" height="56" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="500" y="152" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">оцінка</text>
+  <rect x="610" y="118" width="160" height="56" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="690" y="152" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">реакція</text>
+  <line x1="201" y1="146" x2="226" y2="146" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+  <line x1="391" y1="146" x2="416" y2="146" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+  <line x1="581" y1="146" x2="606" y2="146" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- strategies -->
+  <rect x="40" y="196" width="160" height="72" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="120" y="226" font-size="15" fill="#e8eef9" text-anchor="middle">вибір і зміна</text>
+  <text x="120" y="247" font-size="15" fill="#e8eef9" text-anchor="middle">ситуації</text>
+  <rect x="230" y="196" width="160" height="72" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="310" y="226" font-size="15" fill="#e8eef9" text-anchor="middle">розподіл уваги,</text>
+  <text x="310" y="247" font-size="15" fill="#e8eef9" text-anchor="middle">відволікання</text>
+  <rect x="420" y="196" width="160" height="72" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="500" y="226" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">переоцінка</text>
+  <text x="500" y="247" font-size="15" fill="#9fb0cc" text-anchor="middle">інше тлумачення</text>
+  <rect x="610" y="196" width="160" height="72" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="690" y="226" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">придушення</text>
+  <text x="690" y="247" font-size="15" fill="#9fb0cc" text-anchor="middle">сховати прояв</text>
+
+  <!-- comparison -->
+  <line x1="40" y1="292" x2="770" y2="292" stroke="#26395c" stroke-width="2"/>
+  <rect x="40" y="310" width="355" height="124" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="58" y="338" font-size="16" font-weight="700" fill="#e8eef9">Переоцінка зазвичай:</text>
+  <text x="58" y="362" font-size="15" fill="#e8eef9">• слабшають негативні емоції</text>
+  <text x="58" y="385" font-size="15" fill="#e8eef9">• спокійніше мигдалеподібне тіло</text>
+  <text x="58" y="408" font-size="15" fill="#e8eef9">• краще самопочуття і здоров'я</text>
+  <rect x="415" y="310" width="355" height="124" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="433" y="338" font-size="16" font-weight="700" fill="#e8eef9">Придушення як звичка:</text>
+  <text x="433" y="362" font-size="15" fill="#e8eef9">• слабшають позитивні емоції</text>
+  <text x="433" y="385" font-size="15" fill="#e8eef9">• гірші стосунки з людьми</text>
+  <text x="433" y="408" font-size="15" fill="#e8eef9">• гірше самопочуття згодом</text>
+  </g>
+</svg>

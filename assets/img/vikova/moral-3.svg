@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="400" y="40" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Дослід «помічник і той, хто заважає»</text>
+
+  <!-- helper panel -->
+  <rect x="30" y="60" width="360" height="210" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="210" y="90" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Помічник штовхає вгору</text>
+  <path d="M60 250 L300 130 L360 130 L360 250 Z" fill="#2f4572"/>
+  <circle cx="200" cy="168" r="15" fill="#ffc98b"/>
+  <path d="M164 206 l18 -30 l18 30 z" fill="#7fd1c7"/>
+  <path d="M222 150 L262 130" stroke="#e8eef9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M270 126 L252 126 L260 140 Z" fill="#e8eef9"/>
+
+  <!-- hinderer panel -->
+  <rect x="410" y="60" width="360" height="210" rx="16" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="590" y="90" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">Той, хто заважає, штовхає вниз</text>
+  <path d="M440 250 L680 130 L740 130 L740 250 Z" fill="#2f4572"/>
+  <circle cx="580" cy="168" r="15" fill="#ffc98b"/>
+  <rect x="598" y="128" width="28" height="28" rx="4" fill="#f5a3b8"/>
+  <path d="M560 184 L520 204" stroke="#e8eef9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M512 208 L530 208 L522 194 Z" fill="#e8eef9"/>
+
+  <!-- results -->
+  <rect x="30" y="286" width="360" height="130" rx="16" fill="#8fb3ff" fill-opacity="0.12"/>
+  <text x="210" y="316" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">2007, Гемлін і колеги</text>
+  <text x="210" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">немовлята 6 і 10 місяців</text>
+  <text x="210" y="366" font-size="15" fill="#e8eef9" text-anchor="middle">частіше обирали помічника</text>
+  <text x="210" y="396" font-size="15" fill="#9fb0cc" text-anchor="middle">ідея «вродженої моралі»</text>
+
+  <rect x="410" y="286" width="360" height="130" rx="16" fill="#b9a4ff" fill-opacity="0.12"/>
+  <text x="590" y="316" font-size="17" font-weight="700" fill="#b9a4ff" text-anchor="middle">2025, перевірка в 37 лабораторіях</text>
+  <text x="590" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">567 немовлят 5,5–10,5 місяця</text>
+  <text x="590" y="366" font-size="15" fill="#e8eef9" text-anchor="middle">помічника обрали 49% — як навмання</text>
+  <text x="590" y="396" font-size="15" fill="#9fb0cc" text-anchor="middle">питання залишається відкритим</text>
+</svg>

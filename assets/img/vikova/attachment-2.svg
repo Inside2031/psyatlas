@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="400" y="48" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Як дитина зустрічає маму після розлуки</text>
+
+  <!-- card 1: secure -->
+  <rect x="24" y="74" width="176" height="320" rx="16" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+  <rect x="24" y="74" width="176" height="10" rx="5" fill="#7fd1c7"/>
+  <text x="112" y="114" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Надійна</text>
+  <line x1="44" y1="250" x2="180" y2="250" stroke="#2f4572" stroke-width="2"/>
+  <!-- mom -->
+  <circle cx="95" cy="158" r="15" fill="#ffc98b"/>
+  <rect x="77" y="176" width="36" height="74" rx="16" fill="#8fb3ff"/>
+  <!-- child hugging -->
+  <circle cx="128" cy="204" r="11" fill="#ffc98b"/>
+  <rect x="116" y="218" width="24" height="32" rx="11" fill="#7fd1c7"/>
+  <path d="M117 226 q-10 -2 -10 -10" stroke="#7fd1c7" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M155 196 c-3 -5 -10 -4 -10 2 c0 5 10 9 10 9 c0 0 10 -4 10 -9 c0 -6 -7 -7 -10 -2 z" fill="#f5a3b8"/>
+  <text x="112" y="292" font-size="15" fill="#e8eef9" text-anchor="middle">Біжить до мами,</text>
+  <text x="112" y="314" font-size="15" fill="#e8eef9" text-anchor="middle">швидко втішається</text>
+  <text x="112" y="336" font-size="15" fill="#e8eef9" text-anchor="middle">і грається далі</text>
+
+  <!-- card 2: avoidant -->
+  <rect x="216" y="74" width="176" height="320" rx="16" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+  <rect x="216" y="74" width="176" height="10" rx="5" fill="#8fb3ff"/>
+  <text x="304" y="114" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Уникаюча</text>
+  <line x1="236" y1="250" x2="372" y2="250" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="258" cy="158" r="15" fill="#ffc98b"/>
+  <rect x="240" y="176" width="36" height="74" rx="16" fill="#8fb3ff"/>
+  <!-- child away with toy -->
+  <circle cx="345" cy="214" r="11" fill="#ffc98b"/>
+  <rect x="333" y="228" width="24" height="22" rx="10" fill="#7fd1c7"/>
+  <rect x="312" y="236" width="16" height="14" rx="3" fill="#ffc98b"/>
+  <rect x="318" y="226" width="12" height="10" rx="3" fill="#b9a4ff"/>
+  <text x="304" y="292" font-size="15" fill="#e8eef9" text-anchor="middle">Ніби не помічає</text>
+  <text x="304" y="314" font-size="15" fill="#e8eef9" text-anchor="middle">мами, грається</text>
+  <text x="304" y="336" font-size="15" fill="#e8eef9" text-anchor="middle">сам</text>
+
+  <!-- card 3: ambivalent -->
+  <rect x="408" y="74" width="176" height="320" rx="16" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+  <rect x="408" y="74" width="176" height="10" rx="5" fill="#ffc98b"/>
+  <text x="496" y="114" font-size="17" font-weight="700" fill="#ffc98b" text-anchor="middle">Амбівалентна</text>
+  <line x1="428" y1="250" x2="564" y2="250" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="470" cy="158" r="15" fill="#ffc98b"/>
+  <rect x="452" y="176" width="36" height="74" rx="16" fill="#8fb3ff"/>
+  <circle cx="512" cy="204" r="11" fill="#ffc98b"/>
+  <rect x="500" y="218" width="24" height="32" rx="11" fill="#7fd1c7"/>
+  <path d="M500 226 l-10 -4" stroke="#7fd1c7" stroke-width="6" stroke-linecap="round"/>
+  <path d="M524 226 l12 -8" stroke="#7fd1c7" stroke-width="6" stroke-linecap="round"/>
+  <path d="M540 180 l6 8 l-6 4 l8 8" stroke="#f5a3b8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="496" y="292" font-size="15" fill="#e8eef9" text-anchor="middle">Чіпляється</text>
+  <text x="496" y="314" font-size="15" fill="#e8eef9" text-anchor="middle">і водночас сердито</text>
+  <text x="496" y="336" font-size="15" fill="#e8eef9" text-anchor="middle">відштовхує</text>
+
+  <!-- card 4: disorganized -->
+  <rect x="600" y="74" width="176" height="320" rx="16" fill="#080f1d" stroke="#2f4572" stroke-width="2"/>
+  <rect x="600" y="74" width="176" height="10" rx="5" fill="#f5a3b8"/>
+  <text x="688" y="114" font-size="16" font-weight="700" fill="#f5a3b8" text-anchor="middle">Дезорганізована</text>
+  <line x1="620" y1="250" x2="756" y2="250" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="642" cy="158" r="15" fill="#ffc98b"/>
+  <rect x="624" y="176" width="36" height="74" rx="16" fill="#8fb3ff"/>
+  <circle cx="722" cy="204" r="11" fill="#ffc98b"/>
+  <rect x="710" y="218" width="24" height="32" rx="11" fill="#7fd1c7"/>
+  <text x="722" y="182" font-size="18" font-weight="700" fill="#f5a3b8" text-anchor="middle">?</text>
+  <line x1="680" y1="232" x2="700" y2="232" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="688" y="292" font-size="15" fill="#e8eef9" text-anchor="middle">Завмирає,</text>
+  <text x="688" y="314" font-size="15" fill="#e8eef9" text-anchor="middle">поводиться</text>
+  <text x="688" y="336" font-size="15" fill="#e8eef9" text-anchor="middle">суперечливо</text>
+</svg>

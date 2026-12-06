@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Чотири види наслідків за Скіннером</text>
+
+  <!-- column headers -->
+  <text x="370" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#8fb3ff">+ щось додають</text>
+  <text x="625" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#b9a4ff">− щось забирають</text>
+
+  <!-- row headers -->
+  <rect x="24" y="100" width="210" height="150" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="129" y="164" text-anchor="middle" font-size="17" font-weight="700" fill="#7fd1c7">Підкріплення</text>
+  <text x="129" y="190" text-anchor="middle" font-size="15" fill="#e8eef9">поведінка частішає</text>
+  <rect x="24" y="266" width="210" height="150" rx="16" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="129" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#f5a3b8">Покарання</text>
+  <text x="129" y="356" text-anchor="middle" font-size="15" fill="#e8eef9">поведінка рідшає</text>
+
+  <!-- cells -->
+  <rect x="250" y="100" width="240" height="150" rx="16" fill="#7fd1c7" fill-opacity="0.14" stroke="#7fd1c7" stroke-width="1.5"/>
+  <text x="370" y="136" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Позитивне</text>
+  <text x="370" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">підкріплення</text>
+  <text x="370" y="190" text-anchor="middle" font-size="15" fill="#e8eef9">прибрав кімнату —</text>
+  <text x="370" y="211" text-anchor="middle" font-size="15" fill="#e8eef9">отримав фарби</text>
+
+  <rect x="505" y="100" width="240" height="150" rx="16" fill="#7fd1c7" fill-opacity="0.08" stroke="#7fd1c7" stroke-width="1.5"/>
+  <text x="625" y="136" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Негативне</text>
+  <text x="625" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">підкріплення</text>
+  <text x="625" y="190" text-anchor="middle" font-size="15" fill="#e8eef9">пристебнувся —</text>
+  <text x="625" y="211" text-anchor="middle" font-size="15" fill="#e8eef9">пищання зникло</text>
+
+  <rect x="250" y="266" width="240" height="150" rx="16" fill="#f5a3b8" fill-opacity="0.14" stroke="#f5a3b8" stroke-width="1.5"/>
+  <text x="370" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Позитивне</text>
+  <text x="370" y="322" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">покарання</text>
+  <text x="370" y="356" text-anchor="middle" font-size="15" fill="#e8eef9">вибіг на дорогу —</text>
+  <text x="370" y="377" text-anchor="middle" font-size="15" fill="#e8eef9">додаткове завдання</text>
+
+  <rect x="505" y="266" width="240" height="150" rx="16" fill="#f5a3b8" fill-opacity="0.08" stroke="#f5a3b8" stroke-width="1.5"/>
+  <text x="625" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Негативне</text>
+  <text x="625" y="322" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">покарання</text>
+  <text x="625" y="356" text-anchor="middle" font-size="15" fill="#e8eef9">бився —</text>
+  <text x="625" y="377" text-anchor="middle" font-size="15" fill="#e8eef9">тайм-аут без гри</text>
+
+  <text x="400" y="440" text-anchor="middle" font-size="15" fill="#9fb0cc">«Позитивне» і «негативне» тут означають «додати» і «забрати», а не «добре» і «погано»</text>
+</svg>

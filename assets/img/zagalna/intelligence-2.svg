@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чотири погляди на будову інтелекту</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">від одного загального фактора до кількох окремих здібностей</text>
+  <rect x="40" y="96" width="170" height="340" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="125" y="126" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Спірмен</text>
+  <text x="125" y="150" font-size="15" fill="#8fb3ff" text-anchor="middle">фактор g</text>
+  <rect x="223" y="96" width="170" height="340" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="308" y="126" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Кеттелл</text>
+  <text x="308" y="150" font-size="15" fill="#b9a4ff" text-anchor="middle">два види</text>
+  <rect x="406" y="96" width="170" height="340" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="491" y="126" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Гарднер</text>
+  <text x="491" y="150" font-size="15" fill="#7fd1c7" text-anchor="middle">вісім інтелектів</text>
+  <rect x="589" y="96" width="170" height="340" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="674" y="126" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Стернберг</text>
+  <text x="674" y="150" font-size="15" fill="#ffc98b" text-anchor="middle">три складові</text>
+  <circle cx="125" cy="240" r="36" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="125" y="248" font-size="26" font-weight="700" fill="#e8eef9" text-anchor="middle">g</text>
+  <line x1="125" y1="276" x2="75" y2="304" stroke="#26395c" stroke-width="2"/>
+  <circle cx="75" cy="320" r="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="75" y="326" font-size="15" fill="#e8eef9" text-anchor="middle">s</text>
+  <line x1="125" y1="276" x2="125" y2="319" stroke="#26395c" stroke-width="2"/>
+  <circle cx="125" cy="335" r="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="125" y="341" font-size="15" fill="#e8eef9" text-anchor="middle">s</text>
+  <line x1="125" y1="276" x2="175" y2="304" stroke="#26395c" stroke-width="2"/>
+  <circle cx="175" cy="320" r="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="175" y="326" font-size="15" fill="#e8eef9" text-anchor="middle">s</text>
+  <text x="125" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">одна спільна</text>
+  <text x="125" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">здатність +</text>
+  <text x="125" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">вузькі вміння</text>
+  <rect x="238" y="178" width="140" height="74" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="308" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">плинний</text>
+  <text x="308" y="230" font-size="15" fill="#e8eef9" text-anchor="middle">нові задачі ↘</text>
+  <rect x="238" y="270" width="140" height="74" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="308" y="298" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">кристалізований</text>
+  <text x="308" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">знання ↗</text>
+  <text x="308" y="388" font-size="15" fill="#9fb0cc" text-anchor="middle">стрілки — як</text>
+  <text x="308" y="408" font-size="15" fill="#9fb0cc" text-anchor="middle">змінюються з віком</text>
+  <text x="491" y="186" font-size="15" fill="#e8eef9" text-anchor="middle">лінгвістичний</text>
+  <text x="491" y="210" font-size="15" fill="#e8eef9" text-anchor="middle">логіко-матем.</text>
+  <text x="491" y="234" font-size="15" fill="#e8eef9" text-anchor="middle">музичний</text>
+  <text x="491" y="258" font-size="15" fill="#e8eef9" text-anchor="middle">тілесний</text>
+  <text x="491" y="282" font-size="15" fill="#e8eef9" text-anchor="middle">просторовий</text>
+  <text x="491" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">міжособистісний</text>
+  <text x="491" y="330" font-size="15" fill="#e8eef9" text-anchor="middle">внутрішньоособ.</text>
+  <text x="491" y="354" font-size="15" fill="#e8eef9" text-anchor="middle">природничий</text>
+  <text x="491" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">мало доказів,</text>
+  <text x="491" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">корелюють між собою</text>
+  <polygon points="674,200 612,304 736,304" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="674" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">аналітичний</text>
+  <text x="634" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">творчий</text>
+  <text x="716" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">практичний</text>
+  <text x="674" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">тести бачать</text>
+  <text x="674" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">переважно</text>
+  <text x="674" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">аналітичний</text>
+</svg>

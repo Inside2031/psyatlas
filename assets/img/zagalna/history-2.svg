@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="460" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Що саме вивчає психологія?</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">як змінювався головний предмет уваги психологів</text>
+<rect x="40" y="100" width="220" height="120" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="150" y="134" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Свідомість</text>
+<text x="150" y="162" font-size="15" fill="#8fb3ff" text-anchor="middle">Вундт, Джеймс</text>
+<text x="150" y="190" font-size="15" fill="#9fb0cc" text-anchor="middle">метод: інтроспекція</text>
+<rect x="290" y="100" width="220" height="120" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="400" y="134" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Несвідоме</text>
+<text x="400" y="162" font-size="15" fill="#f5a3b8" text-anchor="middle">Фройд</text>
+<text x="400" y="190" font-size="15" fill="#9fb0cc" text-anchor="middle">метод: аналіз снів</text>
+<rect x="540" y="100" width="220" height="120" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="650" y="134" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Поведінка</text>
+<text x="650" y="162" font-size="15" fill="#ffc98b" text-anchor="middle">Вотсон, Скіннер</text>
+<text x="650" y="190" font-size="15" fill="#9fb0cc" text-anchor="middle">метод: експеримент</text>
+<rect x="540" y="290" width="220" height="120" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="650" y="324" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Особистість</text>
+<text x="650" y="352" font-size="15" fill="#7fd1c7" text-anchor="middle">Маслоу, Роджерс</text>
+<text x="650" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">метод: потенціал</text>
+<rect x="290" y="290" width="220" height="120" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400" y="324" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Розум як обробка</text>
+<text x="400" y="352" font-size="15" fill="#b9a4ff" text-anchor="middle">Хомський, Найссер</text>
+<text x="400" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">метод: моделі, досліди</text>
+<path d="M262 160 H286" stroke="#9fb0cc" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<path d="M512 160 H536" stroke="#9fb0cc" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<path d="M650 222 V286" stroke="#9fb0cc" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<path d="M536 350 H514" stroke="#9fb0cc" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<rect x="40" y="290" width="220" height="120" rx="16" fill="#26395c" fill-opacity="0.35" stroke="#26395c" stroke-width="2"/>
+<text x="150" y="322" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Сьогодні</text>
+<text x="150" y="348" font-size="15" fill="#9fb0cc" text-anchor="middle">психіка і поведінка,</text>
+<text x="150" y="370" font-size="15" fill="#9fb0cc" text-anchor="middle">кілька перспектив</text>
+<text x="150" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">разом</text>
+<path d="M286 350 H264" stroke="#9fb0cc" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="400" y="440" font-size="15" fill="#9fb0cc" text-anchor="middle">стрілки показують приблизний порядок, у якому школи виходили на перший план</text>
+</svg>

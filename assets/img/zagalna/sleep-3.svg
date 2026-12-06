@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Скільки сну потрібно в різному віці</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">рекомендації CDC, години на добу (для малюків — разом із денним сном)</text>
+  <line x1="170" y1="92" x2="170" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="170" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">0</text>
+  <line x1="229" y1="92" x2="229" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="229" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">2</text>
+  <line x1="288" y1="92" x2="288" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="288" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">4</text>
+  <line x1="347" y1="92" x2="347" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="347" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">6</text>
+  <line x1="406" y1="92" x2="406" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="406" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">8</text>
+  <line x1="464" y1="92" x2="464" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="464" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">10</text>
+  <line x1="523" y1="92" x2="523" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="523" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">12</text>
+  <line x1="582" y1="92" x2="582" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="582" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">14</text>
+  <line x1="641" y1="92" x2="641" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="641" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">16</text>
+  <line x1="700" y1="92" x2="700" y2="414" stroke="#26395c" stroke-width="1"/>
+  <text x="700" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">18</text>
+  <text x="156" y="119" font-size="15" fill="#e8eef9" text-anchor="end">0–3 міс.</text>
+  <rect x="582" y="103" width="88" height="22" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="681" y="119" font-size="15" font-weight="700" fill="#b9a4ff">14–17</text>
+  <text x="156" y="154" font-size="15" fill="#e8eef9" text-anchor="end">4–12 міс.</text>
+  <rect x="523" y="138" width="118" height="22" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="651" y="154" font-size="15" font-weight="700" fill="#b9a4ff">12–16</text>
+  <text x="156" y="189" font-size="15" fill="#e8eef9" text-anchor="end">1–2 роки</text>
+  <rect x="494" y="173" width="88" height="22" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="592" y="189" font-size="15" font-weight="700" fill="#b9a4ff">11–14</text>
+  <text x="156" y="224" font-size="15" fill="#e8eef9" text-anchor="end">3–5 років</text>
+  <rect x="464" y="208" width="88" height="22" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="563" y="224" font-size="15" font-weight="700" fill="#b9a4ff">10–13</text>
+  <text x="156" y="259" font-size="15" fill="#e8eef9" text-anchor="end">6–12 років</text>
+  <rect x="435" y="243" width="88" height="22" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="533" y="259" font-size="15" font-weight="700" fill="#7fd1c7">9–12</text>
+  <text x="156" y="294" font-size="15" fill="#e8eef9" text-anchor="end">13–17 років</text>
+  <rect x="406" y="278" width="59" height="22" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="474" y="294" font-size="15" font-weight="700" fill="#7fd1c7">8–10</text>
+  <text x="156" y="329" font-size="15" fill="#e8eef9" text-anchor="end">18–60 років</text>
+  <rect x="376" y="313" width="59" height="22" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="445" y="329" font-size="15" font-weight="700" fill="#8fb3ff">7 і більше</text>
+  <text x="156" y="364" font-size="15" fill="#e8eef9" text-anchor="end">61–64 роки</text>
+  <rect x="376" y="348" width="59" height="22" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="445" y="364" font-size="15" font-weight="700" fill="#8fb3ff">7–9</text>
+  <text x="156" y="399" font-size="15" fill="#e8eef9" text-anchor="end">65+ років</text>
+  <rect x="376" y="383" width="29" height="22" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="416" y="399" font-size="15" font-weight="700" fill="#8fb3ff">7–8</text>
+  <text x="435" y="456" font-size="15" fill="#9fb0cc" text-anchor="middle">години сну на добу</text>
+</svg>

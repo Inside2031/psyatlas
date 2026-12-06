@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="800" height="420" rx="20" fill="#080f1d"/>
+  <text x="400" y="44" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Чи мав Гайнц украсти ліки?</text>
+
+  <!-- justice card -->
+  <rect x="30" y="68" width="360" height="326" rx="18" fill="#8fb3ff" fill-opacity="0.12" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="210" y="102" font-size="19" font-weight="700" fill="#8fb3ff" text-anchor="middle">Етика справедливості</text>
+  <text x="210" y="124" font-size="15" fill="#9fb0cc" text-anchor="middle">Колберг</text>
+  <!-- scales -->
+  <path d="M210 146 v70" stroke="#e8eef9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M160 160 h100" stroke="#e8eef9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M160 160 l-18 34 h36 z" fill="none" stroke="#e8eef9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M260 160 l-18 34 h36 z" fill="none" stroke="#e8eef9" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="190" y="214" width="40" height="8" rx="4" fill="#e8eef9"/>
+  <text x="210" y="256" font-size="16" fill="#e8eef9" text-anchor="middle">права, правила, рівність</text>
+  <rect x="54" y="276" width="312" height="94" rx="14" fill="#080f1d" fill-opacity="0.7"/>
+  <text x="210" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">«Так: право на життя</text>
+  <text x="210" y="327" font-size="15" fill="#e8eef9" text-anchor="middle">важливіше за право</text>
+  <text x="210" y="348" font-size="15" fill="#e8eef9" text-anchor="middle">на власність»</text>
+
+  <!-- care card -->
+  <rect x="410" y="68" width="360" height="326" rx="18" fill="#f5a3b8" fill-opacity="0.12" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="590" y="102" font-size="19" font-weight="700" fill="#f5a3b8" text-anchor="middle">Етика турботи</text>
+  <text x="590" y="124" font-size="15" fill="#9fb0cc" text-anchor="middle">Гілліган</text>
+  <!-- heart -->
+  <path d="M590 222 C 548 192, 552 150, 578 152 C 586 153, 590 160, 590 166 C 590 160, 594 153, 602 152 C 628 150, 632 192, 590 222 Z" fill="#f5a3b8"/>
+  <text x="590" y="256" font-size="16" fill="#e8eef9" text-anchor="middle">стосунки, відповідальність</text>
+  <rect x="434" y="276" width="312" height="94" rx="14" fill="#080f1d" fill-opacity="0.7"/>
+  <text x="590" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">«Краще ні: якщо його посадять,</text>
+  <text x="590" y="327" font-size="15" fill="#e8eef9" text-anchor="middle">хто буде поруч із дружиною?</text>
+  <text x="590" y="348" font-size="15" fill="#e8eef9" text-anchor="middle">Треба шукати інший шлях»</text>
+</svg>

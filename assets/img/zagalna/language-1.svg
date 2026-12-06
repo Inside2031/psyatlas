@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="470" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Рівні мови</text>
+  <text x="40" y="68" font-size="15" fill="#9fb0cc">від окремих звуків до того, що мовець має на увазі</text>
+
+  <rect x="40" y="86" width="190" height="64" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="135" y="113" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Фонеми</text>
+  <text x="135" y="136" font-size="15" fill="#8fb3ff" text-anchor="middle">звуки</text>
+  <g font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">
+    <rect x="260" y="98" width="40" height="40" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/><text x="280" y="125">к</text>
+    <rect x="310" y="98" width="40" height="40" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/><text x="330" y="125">о</text>
+    <rect x="360" y="98" width="40" height="40" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/><text x="380" y="125">т</text>
+    <rect x="410" y="98" width="40" height="40" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/><text x="430" y="125">и</text>
+    <rect x="460" y="98" width="40" height="40" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/><text x="480" y="125">к</text>
+    <rect x="510" y="98" width="40" height="40" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/><text x="530" y="125">и</text>
+  </g>
+  <text x="580" y="124" font-size="15" fill="#9fb0cc">самі по собі без значення</text>
+
+  <rect x="40" y="160" width="190" height="64" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="135" y="187" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Морфеми</text>
+  <text x="135" y="210" font-size="15" fill="#b9a4ff" text-anchor="middle">частини зі значенням</text>
+  <rect x="260" y="172" width="80" height="40" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="300" y="199" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">кот</text>
+  <rect x="350" y="172" width="70" height="40" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="385" y="199" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">ик</text>
+  <rect x="430" y="172" width="50" height="40" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="455" y="199" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">и</text>
+  <text x="500" y="190" font-size="15" fill="#9fb0cc">корінь + пестливий суфікс</text>
+  <text x="500" y="210" font-size="15" fill="#9fb0cc">+ закінчення множини</text>
+
+  <rect x="40" y="234" width="190" height="64" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="135" y="261" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Синтаксис</text>
+  <text x="135" y="284" font-size="15" fill="#7fd1c7" text-anchor="middle">порядок слів</text>
+  <text x="260" y="263" font-size="18" font-weight="700" fill="#e8eef9">«Котики сплять на дивані»</text>
+  <text x="260" y="286" font-size="15" fill="#9fb0cc">хто? (підмет) → що роблять? (присудок) → де?</text>
+
+  <rect x="40" y="308" width="190" height="64" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="135" y="335" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Семантика</text>
+  <text x="135" y="358" font-size="15" fill="#ffc98b" text-anchor="middle">значення</text>
+  <text x="260" y="337" font-size="18" font-weight="700" fill="#e8eef9">кілька маленьких котів відпочивають</text>
+  <text x="260" y="360" font-size="15" fill="#9fb0cc">що означають слова і речення</text>
+
+  <rect x="40" y="382" width="190" height="64" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="135" y="409" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Прагматика</text>
+  <text x="135" y="432" font-size="15" fill="#f5a3b8" text-anchor="middle">вживання</text>
+  <text x="260" y="411" font-size="18" font-weight="700" fill="#e8eef9">«Тут трохи холодно» = «Зачиніть вікно»</text>
+  <text x="260" y="434" font-size="15" fill="#9fb0cc">зміст залежить від ситуації і наміру мовця</text>
+</svg>

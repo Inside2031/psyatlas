@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#e8eef9">Загальний адаптаційний синдром</text>
+  <text x="40" y="74" font-size="15" fill="#9fb0cc">як організм реагує на стресор, що не зникає (Сельє)</text>
+
+  <!-- zones -->
+  <rect x="92" y="96" width="166" height="262" fill="#f5a3b8" fill-opacity="0.10"/>
+  <rect x="258" y="96" width="300" height="262" fill="#ffc98b" fill-opacity="0.10"/>
+  <rect x="558" y="96" width="190" height="262" fill="#b9a4ff" fill-opacity="0.10"/>
+  <text x="175" y="120" font-size="16" font-weight="700" fill="#f5a3b8" text-anchor="middle">1. Тривога</text>
+  <text x="408" y="120" font-size="16" font-weight="700" fill="#ffc98b" text-anchor="middle">2. Опір</text>
+  <text x="653" y="120" font-size="16" font-weight="700" fill="#b9a4ff" text-anchor="middle">3. Виснаження</text>
+
+  <!-- axes -->
+  <line x1="90" y1="358" x2="752" y2="358" stroke="#26395c" stroke-width="2"/>
+  <line x1="90" y1="358" x2="90" y2="96" stroke="#26395c" stroke-width="2"/>
+  <path d="M752 358 l-10 -6 v12 z" fill="#26395c"/>
+  <text x="60" y="228" font-size="15" fill="#9fb0cc" text-anchor="middle" transform="rotate(-90 60 228)">опір стресору</text>
+  <text x="420" y="382" font-size="15" fill="#9fb0cc" text-anchor="middle">час дії стресора →</text>
+
+  <!-- normal level -->
+  <line x1="92" y1="268" x2="748" y2="268" stroke="#9fb0cc" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="100" y="290" font-size="15" fill="#9fb0cc">звичайний рівень</text>
+
+  <!-- curve -->
+  <path d="M95 268 C 150 268, 190 160, 258 150 C 320 142, 500 142, 558 152 C 620 165, 680 260, 742 336" fill="none" stroke="#e8eef9" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- descriptions -->
+  <text x="175" y="408" font-size="15" fill="#e8eef9" text-anchor="middle">мобілізація,</text>
+  <text x="175" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">«бий або тікай»</text>
+  <text x="408" y="408" font-size="15" fill="#e8eef9" text-anchor="middle">пристосування,</text>
+  <text x="408" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">напоготові, але тихіше</text>
+  <text x="653" y="408" font-size="15" fill="#e8eef9" text-anchor="middle">ресурси вичерпано,</text>
+  <text x="653" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">ризик хвороб</text>
+</svg>

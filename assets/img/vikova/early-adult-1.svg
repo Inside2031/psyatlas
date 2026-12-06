@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Дорослість, що настає</text>
+  <text x="400" y="66" text-anchor="middle" font-size="15" fill="#9fb0cc">приблизно 18–29 років</text>
+
+  <!-- road forking -->
+  <path d="M370 420 C380 360 392 330 400 300 C408 330 420 360 430 420 Z" fill="#2f4572"/>
+  <path d="M400 300 C385 275 355 255 318 246" stroke="#2f4572" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M400 300 C415 275 445 255 482 246" stroke="#2f4572" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M400 300 L400 250" stroke="#2f4572" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- person -->
+  <circle cx="400" cy="300" r="15" fill="#ffc98b"/>
+  <rect x="384" y="318" width="32" height="50" rx="14" fill="#8fb3ff"/>
+
+  <!-- question marks -->
+  <text x="318" y="230" text-anchor="middle" font-size="22" font-weight="700" fill="#7fd1c7">?</text>
+  <text x="400" y="234" text-anchor="middle" font-size="22" font-weight="700" fill="#b9a4ff">?</text>
+  <text x="482" y="230" text-anchor="middle" font-size="22" font-weight="700" fill="#f5a3b8">?</text>
+
+  <!-- left cards -->
+  <g>
+    <rect x="24" y="96" width="266" height="58" rx="14" fill="#080f1d" stroke="#7fd1c7" stroke-width="2"/>
+    <circle cx="50" cy="125" r="14" fill="#7fd1c7"/>
+    <text x="50" y="131" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">1</text>
+    <text x="72" y="131" font-size="16" fill="#e8eef9">Пошук ідентичності</text>
+  </g>
+  <g>
+    <rect x="24" y="180" width="266" height="58" rx="14" fill="#080f1d" stroke="#ffc98b" stroke-width="2"/>
+    <circle cx="50" cy="209" r="14" fill="#ffc98b"/>
+    <text x="50" y="215" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">2</text>
+    <text x="72" y="215" font-size="16" fill="#e8eef9">Нестабільність</text>
+  </g>
+  <g>
+    <rect x="24" y="264" width="266" height="58" rx="14" fill="#080f1d" stroke="#8fb3ff" stroke-width="2"/>
+    <circle cx="50" cy="293" r="14" fill="#8fb3ff"/>
+    <text x="50" y="299" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">3</text>
+    <text x="72" y="299" font-size="16" fill="#e8eef9">Зосередженість на собі</text>
+  </g>
+
+  <!-- right cards -->
+  <g>
+    <rect x="510" y="96" width="266" height="58" rx="14" fill="#080f1d" stroke="#f5a3b8" stroke-width="2"/>
+    <circle cx="536" cy="125" r="14" fill="#f5a3b8"/>
+    <text x="536" y="131" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">4</text>
+    <text x="558" y="131" font-size="16" fill="#e8eef9">Відчуття «між»</text>
+  </g>
+  <g>
+    <rect x="510" y="180" width="266" height="58" rx="14" fill="#080f1d" stroke="#b9a4ff" stroke-width="2"/>
+    <circle cx="536" cy="209" r="14" fill="#b9a4ff"/>
+    <text x="536" y="215" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">5</text>
+    <text x="558" y="215" font-size="16" fill="#e8eef9">Вік можливостей</text>
+  </g>
+  <g>
+    <rect x="510" y="264" width="266" height="58" rx="14" fill="none" stroke="#2f4572" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="643" y="289" text-anchor="middle" font-size="15" fill="#9fb0cc">уже не підліток,</text>
+    <text x="643" y="309" text-anchor="middle" font-size="15" fill="#9fb0cc">ще не «повний» дорослий</text>
+  </g>
+</svg>

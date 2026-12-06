@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#e8eef9">Від оцінки до подолання</text>
+  <text x="40" y="74" font-size="15" fill="#9fb0cc">модель Лазаруса і Фолкман</text>
+
+  <!-- row of appraisal -->
+  <rect x="40" y="100" width="150" height="80" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="115" y="136" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">стресор</text>
+  <text x="115" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">напр., іспит</text>
+
+  <rect x="225" y="100" width="250" height="80" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="350" y="130" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">первинна оцінка</text>
+  <text x="350" y="155" font-size="15" fill="#9fb0cc" text-anchor="middle">загроза чи виклик?</text>
+
+  <rect x="510" y="100" width="250" height="80" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="635" y="130" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">вторинна оцінка</text>
+  <text x="635" y="155" font-size="15" fill="#9fb0cc" text-anchor="middle">чи вистачить ресурсів?</text>
+
+  <line x1="191" y1="140" x2="221" y2="140" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+  <line x1="476" y1="140" x2="506" y2="140" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- branch -->
+  <path d="M635 181 V205 H215 V236" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+  <path d="M590 205 V236" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="400" y="225" font-size="15" fill="#9fb0cc" text-anchor="middle">як упоратися?</text>
+
+  <!-- coping -->
+  <rect x="40" y="240" width="350" height="140" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="58" y="268" font-size="17" font-weight="700" fill="#e8eef9">Проблемно-орієнтоване</text>
+  <text x="58" y="294" font-size="15" fill="#e8eef9">змінити сам стресор:</text>
+  <text x="58" y="316" font-size="15" fill="#e8eef9">план, дії, пошук допомоги</text>
+  <text x="58" y="352" font-size="15" fill="#7fd1c7">коли ситуацію можна</text>
+  <text x="58" y="372" font-size="15" fill="#7fd1c7">контролювати</text>
+
+  <rect x="410" y="240" width="350" height="140" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="428" y="268" font-size="17" font-weight="700" fill="#e8eef9">Емоційно-орієнтоване</text>
+  <text x="428" y="294" font-size="15" fill="#e8eef9">зменшити неприємні емоції:</text>
+  <text x="428" y="316" font-size="15" fill="#e8eef9">відволіктися, переоцінити</text>
+  <text x="428" y="352" font-size="15" fill="#b9a4ff">коли ситуацію змінити</text>
+  <text x="428" y="372" font-size="15" fill="#b9a4ff">неможливо</text>
+
+  <!-- note -->
+  <rect x="40" y="396" width="720" height="40" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="422" font-size="15" fill="#e8eef9" text-anchor="middle">Найсильніший стрес: велика загроза + мало способів упоратися</text>
+</svg>

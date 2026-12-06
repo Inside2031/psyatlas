@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Види довготривалої пам'яті</text>
+
+  <rect x="290" y="66" width="220" height="44" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="94" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Довготривала пам'ять</text>
+
+  <path d="M400 110 L400 128 M176 128 L556 128 M176 128 L176 146 M556 128 L556 146" stroke="#26395c" stroke-width="2" fill="none"/>
+
+  <rect x="66" y="146" width="220" height="62" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="176" y="172" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Явна (декларативна)</text>
+  <text x="176" y="195" font-size="15" fill="#8fb3ff" text-anchor="middle">можна розповісти</text>
+
+  <rect x="446" y="146" width="220" height="62" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="556" y="172" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Неявна</text>
+  <text x="556" y="195" font-size="15" fill="#7fd1c7" text-anchor="middle">видно лише в діях</text>
+
+  <path d="M176 208 L176 226 M100 226 L252 226 M100 226 L100 246 M252 226 L252 246" stroke="#26395c" stroke-width="2" fill="none"/>
+  <path d="M556 208 L556 226 M404 226 L708 226 M404 226 L404 246 M556 226 L556 246 M708 226 L708 246" stroke="#26395c" stroke-width="2" fill="none"/>
+
+  <rect x="30" y="246" width="140" height="160" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="100" y="274" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Епізодична</text>
+  <text x="100" y="302" font-size="15" fill="#9fb0cc" text-anchor="middle">події: що, де</text>
+  <text x="100" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle">і коли</text>
+  <text x="100" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">«мій минулий</text>
+  <text x="100" y="376" font-size="15" fill="#e8eef9" text-anchor="middle">день народження»</text>
+
+  <rect x="182" y="246" width="140" height="160" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="252" y="274" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Семантична</text>
+  <text x="252" y="302" font-size="15" fill="#9fb0cc" text-anchor="middle">факти, поняття,</text>
+  <text x="252" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle">значення слів</text>
+  <text x="252" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">«Париж —</text>
+  <text x="252" y="376" font-size="15" fill="#e8eef9" text-anchor="middle">столиця Франції»</text>
+
+  <rect x="334" y="246" width="140" height="160" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="404" y="274" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Процедурна</text>
+  <text x="404" y="302" font-size="15" fill="#9fb0cc" text-anchor="middle">навички</text>
+  <text x="404" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle">і звички</text>
+  <text x="404" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">їзда на</text>
+  <text x="404" y="376" font-size="15" fill="#e8eef9" text-anchor="middle">велосипеді</text>
+
+  <rect x="486" y="246" width="140" height="160" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="556" y="274" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Праймінг</text>
+  <text x="556" y="302" font-size="15" fill="#9fb0cc" text-anchor="middle">один стимул</text>
+  <text x="556" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle">готує інший</text>
+  <text x="556" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">«пікнік» →</text>
+  <text x="556" y="376" font-size="15" fill="#e8eef9" text-anchor="middle">«тарілка»</text>
+
+  <rect x="638" y="246" width="140" height="160" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="708" y="274" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Емоційне</text>
+  <text x="708" y="294" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">обумовлення</text>
+  <text x="708" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle">почуття без</text>
+  <text x="708" y="342" font-size="15" fill="#9fb0cc" text-anchor="middle">причини</text>
+  <text x="708" y="372" font-size="15" fill="#e8eef9" text-anchor="middle">пісня →</text>
+  <text x="708" y="392" font-size="15" fill="#e8eef9" text-anchor="middle">сум чи радість</text>
+</svg>

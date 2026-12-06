@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">«Застигле обличчя» (Тронік, 1978)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Три епізоди по 2 хвилини</text>
+
+  <!-- panel 1 -->
+  <rect x="24" y="92" width="240" height="300" rx="16" fill="#0d172a"/>
+  <text x="144" y="124" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">1. Гра</text>
+  <circle cx="96" cy="190" r="30" fill="#ffc98b"/>
+  <circle cx="86" cy="184" r="3" fill="#0d172a"/><circle cx="106" cy="184" r="3" fill="#0d172a"/>
+  <path d="M84 198 Q96 210 108 198" stroke="#0d172a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="196" cy="206" r="20" fill="#ffc98b"/>
+  <circle cx="189" cy="202" r="2.5" fill="#0d172a"/><circle cx="203" cy="202" r="2.5" fill="#0d172a"/>
+  <path d="M188 212 Q196 220 204 212" stroke="#0d172a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <rect x="70" y="224" width="52" height="40" rx="18" fill="#8fb3ff"/>
+  <rect x="180" y="230" width="32" height="34" rx="14" fill="#7fd1c7"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="144" y="306">дорослий грається,</text>
+    <text x="144" y="328">немовля усміхається</text>
+    <text x="144" y="350">і дивиться на нього</text>
+  </g>
+
+  <!-- panel 2 -->
+  <rect x="280" y="92" width="240" height="300" rx="16" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="124" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">2. Застигле обличчя</text>
+  <circle cx="352" cy="190" r="30" fill="#ffc98b"/>
+  <circle cx="342" cy="184" r="3" fill="#0d172a"/><circle cx="362" cy="184" r="3" fill="#0d172a"/>
+  <line x1="340" y1="202" x2="364" y2="202" stroke="#0d172a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="452" cy="206" r="20" fill="#ffc98b"/>
+  <circle cx="445" cy="202" r="2.5" fill="#0d172a"/><circle cx="459" cy="202" r="2.5" fill="#0d172a"/>
+  <path d="M444 216 Q452 208 460 216" stroke="#0d172a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M470 196 q4 6 0 10" stroke="#8fb3ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <rect x="326" y="224" width="52" height="40" rx="18" fill="#8fb3ff"/>
+  <rect x="436" y="230" width="32" height="34" rx="14" fill="#7fd1c7"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="400" y="306">нерухоме обличчя,</text>
+    <text x="400" y="328">немовля менше дивиться</text>
+    <text x="400" y="350">і більше засмучується</text>
+  </g>
+
+  <!-- panel 3 -->
+  <rect x="536" y="92" width="240" height="300" rx="16" fill="#0d172a"/>
+  <text x="656" y="124" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">3. Знову гра</text>
+  <circle cx="608" cy="190" r="30" fill="#ffc98b"/>
+  <circle cx="598" cy="184" r="3" fill="#0d172a"/><circle cx="618" cy="184" r="3" fill="#0d172a"/>
+  <path d="M596 198 Q608 210 620 198" stroke="#0d172a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="708" cy="206" r="20" fill="#ffc98b"/>
+  <circle cx="701" cy="202" r="2.5" fill="#0d172a"/><circle cx="715" cy="202" r="2.5" fill="#0d172a"/>
+  <line x1="701" y1="213" x2="715" y2="213" stroke="#0d172a" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="582" y="224" width="52" height="40" rx="18" fill="#8fb3ff"/>
+  <rect x="692" y="230" width="32" height="34" rx="14" fill="#7fd1c7"/>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="656" y="306">контакт повертається,</text>
+    <text x="656" y="328">але засмучення</text>
+    <text x="656" y="350">частково лишається</text>
+  </g>
+</svg>

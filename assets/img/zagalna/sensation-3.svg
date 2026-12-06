@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <linearGradient id="pitch" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5a3b8"/><stop offset="1" stop-color="#8fb3ff"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як звук стає сигналом</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">шлях коливань від вушної раковини до слухового нерва</text>
+
+  <!-- path boxes -->
+  <rect x="40" y="96" width="128" height="104" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="104" y="124" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Зовнішнє</text>
+  <text x="104" y="144" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">вухо</text>
+  <text x="104" y="168" font-size="15" fill="#9fb0cc" text-anchor="middle">раковина,</text>
+  <text x="104" y="187" font-size="15" fill="#9fb0cc" text-anchor="middle">прохід</text>
+
+  <rect x="192" y="96" width="128" height="104" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="256" y="124" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Барабанна</text>
+  <text x="256" y="144" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">перетинка</text>
+  <text x="256" y="168" font-size="15" fill="#9fb0cc" text-anchor="middle">коливається</text>
+
+  <rect x="344" y="96" width="128" height="104" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="408" y="124" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Кісточки</text>
+  <text x="408" y="148" font-size="15" fill="#9fb0cc" text-anchor="middle">молоточок,</text>
+  <text x="408" y="167" font-size="15" fill="#9fb0cc" text-anchor="middle">ковадло,</text>
+  <text x="408" y="186" font-size="15" fill="#9fb0cc" text-anchor="middle">стремінце</text>
+
+  <rect x="496" y="96" width="128" height="104" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="560" y="124" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Завитка</text>
+  <text x="560" y="148" font-size="15" fill="#9fb0cc" text-anchor="middle">рідина,</text>
+  <text x="560" y="167" font-size="15" fill="#9fb0cc" text-anchor="middle">волоскові</text>
+  <text x="560" y="186" font-size="15" fill="#9fb0cc" text-anchor="middle">клітини</text>
+
+  <rect x="648" y="96" width="114" height="104" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="705" y="124" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Слуховий</text>
+  <text x="705" y="144" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">нерв</text>
+  <text x="705" y="168" font-size="15" fill="#9fb0cc" text-anchor="middle">→ скронева</text>
+  <text x="705" y="187" font-size="15" fill="#9fb0cc" text-anchor="middle">частка</text>
+
+  <line x1="170" y1="148" x2="188" y2="148" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="322" y1="148" x2="340" y2="148" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="474" y1="148" x2="492" y2="148" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="626" y1="148" x2="644" y2="148" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- place theory -->
+  <text x="40" y="250" font-size="18" font-weight="700" fill="#e8eef9">Теорія місця: завитка «розгорнута»</text>
+  <text x="40" y="274" font-size="15" fill="#9fb0cc">різні ділянки основної мембрани реагують на різні частоти</text>
+  <rect x="60" y="300" width="680" height="34" rx="17" fill="url(#pitch)" fill-opacity="0.45" stroke="#26395c" stroke-width="2"/>
+  <text x="70" y="358" font-size="15" font-weight="700" fill="#f5a3b8">основа (широкий початок)</text>
+  <text x="70" y="380" font-size="15" fill="#e8eef9">високі звуки</text>
+  <text x="70" y="400" font-size="15" fill="#9fb0cc">плач немовляти</text>
+  <text x="730" y="358" font-size="15" font-weight="700" fill="#8fb3ff" text-anchor="end">вершина</text>
+  <text x="730" y="380" font-size="15" fill="#e8eef9" text-anchor="end">низькі звуки</text>
+  <text x="730" y="400" font-size="15" fill="#9fb0cc" text-anchor="end">гавкіт великого пса</text>
+  <!-- wave -->
+  <path d="M80 317 q 20 -14 40 0 t 40 0 t 40 0 t 40 0" fill="none" stroke="#e8eef9" stroke-width="2"/>
+  <path d="M520 317 q 50 -14 100 0 t 100 0" fill="none" stroke="#e8eef9" stroke-width="2"/>
+  <text x="400" y="436" font-size="15" fill="#9fb0cc" text-anchor="middle">до ≈ 4000 Гц висоту кодують і місце, і частота розрядів нейронів; вище — лише місце</text>
+</svg>

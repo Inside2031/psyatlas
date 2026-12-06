@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дихотичне слухання</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">у кожне вухо — своє повідомлення; людина повторює одне з них уголос</text>
+
+  <!-- person -->
+  <circle cx="400" cy="190" r="44" fill="#b9a4ff" fill-opacity="0.85"/>
+  <rect x="352" y="242" width="96" height="110" rx="40" fill="#b9a4ff" fill-opacity="0.85"/>
+  <!-- headphones -->
+  <path d="M350 186 A 50 50 0 0 1 450 186" fill="none" stroke="#e8eef9" stroke-width="5"/>
+  <rect x="340" y="176" width="16" height="34" rx="7" fill="#7fd1c7"/>
+  <rect x="444" y="176" width="16" height="34" rx="7" fill="#f5a3b8"/>
+
+  <!-- left ear card -->
+  <rect x="40" y="100" width="270" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="58" y="128" font-size="17" font-weight="700" fill="#e8eef9">Ліве вухо</text>
+  <text x="58" y="152" font-size="15" fill="#e8eef9">історія про похід</text>
+  <text x="58" y="180" font-size="15" fill="#7fd1c7">повторює вголос</text>
+  <text x="58" y="202" font-size="15" fill="#7fd1c7">(відтінювання)</text>
+  <text x="58" y="228" font-size="15" fill="#9fb0cc">зміст переказує добре</text>
+  <path d="M312 175 C 325 180, 330 188, 338 192" fill="none" stroke="#7fd1c7" stroke-width="2"/>
+
+  <!-- right ear card -->
+  <rect x="490" y="100" width="270" height="250" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="508" y="128" font-size="17" font-weight="700" fill="#e8eef9">Праве вухо</text>
+  <text x="508" y="152" font-size="15" fill="#e8eef9">інша історія</text>
+  <text x="508" y="182" font-size="15" font-weight="700" fill="#e8eef9">Помічає:</text>
+  <text x="508" y="204" font-size="15" fill="#7fd1c7">+ чоловічий чи жіночий голос</text>
+  <text x="508" y="226" font-size="15" fill="#7fd1c7">+ часто — власне ім'я</text>
+  <text x="508" y="256" font-size="15" font-weight="700" fill="#e8eef9">Не помічає:</text>
+  <text x="508" y="278" font-size="15" fill="#f5a3b8">− про що йдеться</text>
+  <text x="508" y="300" font-size="15" fill="#f5a3b8">− зміну мови (Черрі, 1953)</text>
+  <text x="508" y="322" font-size="15" fill="#f5a3b8">− слово, повторене 35 разів</text>
+  <path d="M488 192 C 476 192, 470 192, 462 193" fill="none" stroke="#f5a3b8" stroke-width="2"/>
+
+  <!-- bottom note -->
+  <rect x="40" y="370" width="720" height="40" rx="12" fill="#26395c" fill-opacity="0.35"/>
+  <text x="400" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">Висновок: за змістом ми опрацьовуємо небагато, тому відбір такий важливий</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="476" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Неспання і усвідомлення — не одне й те саме</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">дві складові свідомості в різних станах</text>
+  <text x="375" y="100" font-size="16" font-weight="700" fill="#8fb3ff" text-anchor="middle">неспання</text>
+  <text x="595" y="100" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="middle">усвідомлення</text>
+  <rect x="40" y="112" width="720" height="46" rx="12" fill="#b9a4ff" fill-opacity="0.10" stroke="#26395c" stroke-width="1.5"/>
+  <text x="58" y="133" font-size="16" font-weight="700" fill="#e8eef9">Ясне неспання</text>
+  <text x="58" y="152" font-size="15" fill="#9fb0cc">робота, розмова</text>
+  <rect x="320" y="126" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="320" y="126" width="110" height="20" rx="10" fill="#8fb3ff" fill-opacity="0.55"/>
+  <text x="440" y="142" font-size="15" fill="#e8eef9">повне</text>
+  <rect x="540" y="126" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="540" y="126" width="110" height="20" rx="10" fill="#7fd1c7" fill-opacity="0.55"/>
+  <text x="660" y="142" font-size="15" fill="#e8eef9">повне</text>
+  <rect x="40" y="166" width="720" height="46" rx="12" fill="#b9a4ff" fill-opacity="0.10" stroke="#26395c" stroke-width="1.5"/>
+  <text x="58" y="187" font-size="16" font-weight="700" fill="#e8eef9">Мрійливість, «автопілот»</text>
+  <text x="58" y="206" font-size="15" fill="#9fb0cc">думки деінде</text>
+  <rect x="320" y="180" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="320" y="180" width="110" height="20" rx="10" fill="#8fb3ff" fill-opacity="0.55"/>
+  <text x="440" y="196" font-size="15" fill="#e8eef9">повне</text>
+  <rect x="540" y="180" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="540" y="180" width="61" height="20" rx="10" fill="#7fd1c7" fill-opacity="0.55"/>
+  <text x="660" y="196" font-size="15" fill="#e8eef9">часткове</text>
+  <rect x="40" y="220" width="720" height="46" rx="12" fill="#b9a4ff" fill-opacity="0.10" stroke="#26395c" stroke-width="1.5"/>
+  <text x="58" y="241" font-size="16" font-weight="700" fill="#e8eef9">Сон</text>
+  <text x="58" y="260" font-size="15" fill="#9fb0cc">повторюється щоночі</text>
+  <rect x="320" y="234" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="320" y="234" width="28" height="20" rx="10" fill="#8fb3ff" fill-opacity="0.55"/>
+  <text x="440" y="250" font-size="15" fill="#e8eef9">низьке</text>
+  <rect x="540" y="234" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="540" y="234" width="28" height="20" rx="10" fill="#7fd1c7" fill-opacity="0.55"/>
+  <text x="660" y="250" font-size="15" fill="#e8eef9">знижене</text>
+  <rect x="40" y="274" width="720" height="46" rx="12" fill="#f5a3b8" fill-opacity="0.10" stroke="#26395c" stroke-width="1.5"/>
+  <text x="58" y="295" font-size="16" font-weight="700" fill="#e8eef9">Мінімальна свідомість</text>
+  <text x="58" y="314" font-size="15" fill="#9fb0cc">після травми мозку</text>
+  <rect x="320" y="288" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="320" y="288" width="88" height="20" rx="10" fill="#8fb3ff" fill-opacity="0.55"/>
+  <text x="440" y="304" font-size="15" fill="#e8eef9">є</text>
+  <rect x="540" y="288" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="540" y="288" width="38" height="20" rx="10" fill="#7fd1c7" fill-opacity="0.55"/>
+  <text x="660" y="304" font-size="15" fill="#e8eef9">непостійне</text>
+  <rect x="40" y="328" width="720" height="46" rx="12" fill="#f5a3b8" fill-opacity="0.10" stroke="#26395c" stroke-width="1.5"/>
+  <text x="58" y="349" font-size="16" font-weight="700" fill="#e8eef9">Вегетативний стан</text>
+  <text x="58" y="368" font-size="15" fill="#9fb0cc">очі відкриті</text>
+  <rect x="320" y="342" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <rect x="320" y="342" width="88" height="20" rx="10" fill="#8fb3ff" fill-opacity="0.55"/>
+  <text x="440" y="358" font-size="15" fill="#e8eef9">є</text>
+  <rect x="540" y="342" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <text x="660" y="358" font-size="15" fill="#e8eef9">немає</text>
+  <rect x="40" y="382" width="720" height="46" rx="12" fill="#f5a3b8" fill-opacity="0.10" stroke="#26395c" stroke-width="1.5"/>
+  <text x="58" y="403" font-size="16" font-weight="700" fill="#e8eef9">Кома</text>
+  <text x="58" y="422" font-size="15" fill="#9fb0cc">не прокидається</text>
+  <rect x="320" y="396" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <text x="440" y="412" font-size="15" fill="#e8eef9">немає</text>
+  <rect x="540" y="396" width="110" height="20" rx="10" fill="none" stroke="#26395c" stroke-width="2"/>
+  <text x="660" y="412" font-size="15" fill="#e8eef9">немає</text>
+  <text x="40" y="462" font-size="15" fill="#9fb0cc">три нижні рядки — розлади свідомості після тяжкого ушкодження мозку</text>
+</svg>

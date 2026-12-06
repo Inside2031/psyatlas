@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Бухарестський проєкт: що змінює сім'я</text>
+
+  <!-- left card -->
+  <rect x="24" y="66" width="368" height="330" rx="16" fill="#0d172a"/>
+  <text x="208" y="96" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">До втручання (~22 міс.)</text>
+  <text x="208" y="118" font-size="15" fill="#9fb0cc" text-anchor="middle">повністю сформована прихильність</text>
+  <line x1="56" y1="330" x2="360" y2="330" stroke="#2f4572" stroke-width="2"/>
+  <!-- scale 180px = 100% -->
+  <rect x="90" y="150" width="80" height="180" rx="8" fill="#7fd1c7"/>
+  <text x="130" y="142" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">100%</text>
+  <rect x="246" y="325" width="80" height="5" rx="2" fill="#f5a3b8"/>
+  <text x="286" y="315" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">3%</text>
+  <text x="130" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">діти з родин</text>
+  <text x="286" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">діти в закладах</text>
+
+  <!-- right card -->
+  <rect x="408" y="66" width="368" height="330" rx="16" fill="#0d172a"/>
+  <text x="592" y="96" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">У 42 місяці</text>
+  <text x="592" y="118" font-size="15" fill="#9fb0cc" text-anchor="middle">надійна прихильність</text>
+  <line x1="440" y1="330" x2="744" y2="330" stroke="#2f4572" stroke-width="2"/>
+  <rect x="474" y="241" width="80" height="89" rx="8" fill="#8fb3ff"/>
+  <text x="514" y="233" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">49,2%</text>
+  <rect x="630" y="298" width="80" height="32" rx="8" fill="#ffc98b"/>
+  <text x="670" y="290" font-size="17" font-weight="700" fill="#ffc98b" text-anchor="middle">17,5%</text>
+  <text x="514" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">прийомні сім'ї</text>
+  <text x="670" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">лишилися в закладах</text>
+  <text x="592" y="382" font-size="15" fill="#9fb0cc" text-anchor="middle">у сім'ї до 24 міс. — ще краще</text>
+</svg>

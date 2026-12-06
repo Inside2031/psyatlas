@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дослід із лялькою Бобо (1961)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">72 дитини, 3 групи по 24; що діти робили потім (схема)</text>
+
+  <!-- group cards -->
+  <rect x="40" y="94" width="230" height="330" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="285" y="94" width="230" height="330" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <rect x="530" y="94" width="230" height="330" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+
+  <text x="155" y="124" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Агресивна модель</text>
+  <text x="400" y="124" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спокійна модель</text>
+  <text x="645" y="124" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Без моделі</text>
+
+  <!-- scene 1: adult hits Bobo -->
+  <circle cx="110" cy="160" r="13" fill="#f5a3b8"/>
+  <rect x="97" y="175" width="26" height="40" rx="10" fill="#f5a3b8"/>
+  <line x1="122" y1="185" x2="150" y2="172" stroke="#f5a3b8" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="195" cy="196" rx="20" ry="24" fill="#ffc98b"/>
+  <circle cx="195" cy="162" r="12" fill="#ffc98b"/>
+  <text x="155" y="246" font-size="15" fill="#9fb0cc" text-anchor="middle">б'є, копає, кричить</text>
+
+  <!-- scene 2: adult builds toys -->
+  <circle cx="370" cy="160" r="13" fill="#7fd1c7"/>
+  <rect x="357" y="175" width="26" height="40" rx="10" fill="#7fd1c7"/>
+  <rect x="400" y="196" width="18" height="18" rx="3" fill="#b9a4ff"/>
+  <rect x="418" y="196" width="18" height="18" rx="3" fill="#8fb3ff"/>
+  <rect x="409" y="178" width="18" height="18" rx="3" fill="#ffc98b"/>
+  <text x="400" y="246" font-size="15" fill="#9fb0cc" text-anchor="middle">тихо збирає</text>
+  <text x="400" y="266" font-size="15" fill="#9fb0cc" text-anchor="middle">конструктор</text>
+
+  <!-- scene 3: nothing -->
+  <ellipse cx="645" cy="196" rx="20" ry="24" fill="#ffc98b"/>
+  <circle cx="645" cy="162" r="12" fill="#ffc98b"/>
+  <text x="645" y="246" font-size="15" fill="#9fb0cc" text-anchor="middle">дорослого немає</text>
+
+  <!-- results bars -->
+  <text x="155" y="310" font-size="15" fill="#e8eef9" text-anchor="middle">агресія потім:</text>
+  <text x="400" y="310" font-size="15" fill="#e8eef9" text-anchor="middle">агресія потім:</text>
+  <text x="645" y="310" font-size="15" fill="#e8eef9" text-anchor="middle">агресія потім:</text>
+  <rect x="80" y="324" width="150" height="26" rx="8" fill="#f5a3b8"/>
+  <rect x="325" y="324" width="12" height="26" rx="4" fill="#7fd1c7"/>
+  <rect x="570" y="324" width="12" height="26" rx="4" fill="#8fb3ff"/>
+  <text x="155" y="378" font-size="16" font-weight="700" fill="#f5a3b8" text-anchor="middle">багато</text>
+  <text x="155" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">дії та слова моделі</text>
+  <text x="400" y="378" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="middle">майже немає</text>
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">більше сидять спокійно</text>
+  <text x="645" y="378" font-size="16" font-weight="700" fill="#8fb3ff" text-anchor="middle">майже немає</text>
+  <text x="645" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">порівняльна група</text>
+</svg>

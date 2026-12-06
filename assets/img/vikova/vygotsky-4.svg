@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="400" y="40" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Що рухає розвиток?</text>
+
+  <rect x="30" y="60" width="360" height="336" rx="18" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="210" y="92" font-size="19" font-weight="700" fill="#8fb3ff" text-anchor="middle">Піаже</text>
+  <text x="210" y="114" font-size="15" fill="#9fb0cc" text-anchor="middle">«маленький науковець»</text>
+  <circle cx="170" cy="160" r="16" fill="#f5a3b8"/>
+  <rect x="155" y="178" width="30" height="46" rx="12" fill="#f5a3b8"/>
+  <rect x="210" y="204" width="30" height="20" rx="4" fill="#7fd1c7"/>
+  <rect x="214" y="184" width="22" height="20" rx="4" fill="#ffc98b"/>
+  <circle cx="262" cy="160" r="13" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <path d="M271 170 l12 12" stroke="#e8eef9" stroke-width="4" stroke-linecap="round"/>
+  <text x="210" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">дитина сама досліджує світ</text>
+  <text x="210" y="294" font-size="15" fill="#e8eef9" text-anchor="middle">розвиток → навчання</text>
+  <text x="210" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">мова відображає думку</text>
+  <text x="210" y="350" font-size="15" fill="#e8eef9" text-anchor="middle">вчити: дати відкривати</text>
+
+  <rect x="410" y="60" width="360" height="336" rx="18" fill="#0d172a" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="590" y="92" font-size="19" font-weight="700" fill="#b9a4ff" text-anchor="middle">Виготський</text>
+  <text x="590" y="114" font-size="15" fill="#9fb0cc" text-anchor="middle">«учень поруч із майстром»</text>
+  <circle cx="540" cy="150" r="18" fill="#8fb3ff"/>
+  <rect x="522" y="170" width="36" height="58" rx="14" fill="#8fb3ff"/>
+  <circle cx="630" cy="166" r="14" fill="#f5a3b8"/>
+  <rect x="616" y="182" width="28" height="46" rx="12" fill="#f5a3b8"/>
+  <path d="M556 190 L606 200" stroke="#8fb3ff" stroke-width="8" stroke-linecap="round"/>
+  <rect x="578" y="208" width="26" height="20" rx="4" fill="#ffc98b"/>
+  <text x="590" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">вчиться з тим, хто знає більше</text>
+  <text x="590" y="294" font-size="15" fill="#e8eef9" text-anchor="middle">навчання → розвиток</text>
+  <text x="590" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">мова — знаряддя думки</text>
+  <text x="590" y="350" font-size="15" fill="#e8eef9" text-anchor="middle">вчити: працювати в ЗНР</text>
+</svg>

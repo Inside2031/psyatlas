@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="460" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Першопрохідці психології</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">долали відмови і дискримінацію</text>
+<rect x="40" y="96" width="220" height="156" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="76" cy="130" r="12" fill="#b9a4ff"/><rect x="64" y="144" width="24" height="20" rx="9" fill="#b9a4ff"/>
+<text x="104" y="144" font-size="20" font-weight="700" fill="#b9a4ff">1894</text>
+<text x="150" y="190" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Маргарет Вошберн</text>
+<text x="150" y="214" font-size="15" fill="#e8eef9" text-anchor="middle">перша жінка</text>
+<text x="150" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">з докторським ступенем</text>
+<rect x="290" y="96" width="220" height="156" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="326" cy="130" r="12" fill="#8fb3ff"/><rect x="314" y="144" width="24" height="20" rx="9" fill="#8fb3ff"/>
+<text x="354" y="144" font-size="20" font-weight="700" fill="#8fb3ff">1905</text>
+<text x="400" y="190" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Мері Калкінс</text>
+<text x="400" y="214" font-size="15" fill="#e8eef9" text-anchor="middle">перша жінка —</text>
+<text x="400" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">президентка APA</text>
+<rect x="540" y="96" width="220" height="156" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="576" cy="130" r="12" fill="#7fd1c7"/><rect x="564" y="144" width="24" height="20" rx="9" fill="#7fd1c7"/>
+<text x="604" y="144" font-size="20" font-weight="700" fill="#7fd1c7">1920</text>
+<text x="650" y="190" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Френсіс Самнер</text>
+<text x="650" y="214" font-size="15" fill="#e8eef9" text-anchor="middle">перший афроамериканець</text>
+<text x="650" y="234" font-size="15" fill="#9fb0cc" text-anchor="middle">з доктор. ступенем</text>
+<rect x="165" y="276" width="220" height="156" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<circle cx="201" cy="310" r="12" fill="#ffc98b"/><rect x="189" y="324" width="24" height="20" rx="9" fill="#ffc98b"/>
+<text x="229" y="324" font-size="20" font-weight="700" fill="#ffc98b">1933</text>
+<text x="275" y="370" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Інез Проссер</text>
+<text x="275" y="394" font-size="15" fill="#e8eef9" text-anchor="middle">перша афроамериканка</text>
+<text x="275" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">з доктор. ступенем</text>
+<rect x="415" y="276" width="220" height="156" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<circle cx="451" cy="310" r="12" fill="#f5a3b8"/><rect x="439" y="324" width="24" height="20" rx="9" fill="#f5a3b8"/>
+<text x="479" y="324" font-size="20" font-weight="700" fill="#f5a3b8">1946</text>
+<text x="525" y="370" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Мемі і Кеннет Кларк</text>
+<text x="525" y="394" font-size="15" fill="#e8eef9" text-anchor="middle">центр у Гарлемі;</text>
+<text x="525" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">справа Брауна 1954</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+    <linearGradient id="tri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9a4ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8fb3ff" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+
+  <!-- triangle -->
+  <path d="M400 100 L630 360 L170 360 Z" fill="url(#tri)" stroke="#8fb3ff" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- vertices -->
+  <circle cx="400" cy="100" r="12" fill="#7fd1c7"/>
+  <circle cx="170" cy="360" r="12" fill="#f5a3b8"/>
+  <circle cx="630" cy="360" r="12" fill="#ffc98b"/>
+
+  <text x="400" y="56" text-anchor="middle" font-size="20" font-weight="700" fill="#7fd1c7">Інтимність</text>
+  <text x="400" y="79" text-anchor="middle" font-size="15" fill="#9fb0cc">лише вона: симпатія</text>
+
+  <text x="170" y="396" text-anchor="middle" font-size="20" font-weight="700" fill="#f5a3b8">Пристрасть</text>
+  <text x="170" y="418" text-anchor="middle" font-size="15" fill="#9fb0cc">лише вона: закоханість</text>
+
+  <text x="630" y="396" text-anchor="middle" font-size="20" font-weight="700" fill="#ffc98b">Зобов'язання</text>
+  <text x="630" y="418" text-anchor="middle" font-size="15" fill="#9fb0cc">лише воно: порожнє</text>
+
+  <!-- side labels -->
+  <text x="262" y="214" text-anchor="end" font-size="17" font-weight="700" fill="#e8eef9">Романтичне</text>
+  <text x="262" y="236" text-anchor="end" font-size="15" fill="#9fb0cc">інтимність + пристрасть</text>
+
+  <text x="538" y="214" text-anchor="start" font-size="17" font-weight="700" fill="#e8eef9">Дружнє</text>
+  <text x="538" y="236" text-anchor="start" font-size="15" fill="#9fb0cc">інтимність + зобов'язання</text>
+
+  <text x="400" y="342" text-anchor="middle" font-size="15" fill="#9fb0cc"><tspan font-weight="700" fill="#e8eef9">Безглузде:</tspan> пристрасть + зобов'язання</text>
+
+  <!-- centre -->
+  <circle cx="400" cy="262" r="58" fill="#080f1d" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="260" text-anchor="middle" font-size="18" font-weight="700" fill="#b9a4ff">Довершене</text>
+  <text x="400" y="282" text-anchor="middle" font-size="15" fill="#e8eef9">усі три</text>
+</svg>

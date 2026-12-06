@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="400" y="46" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">«Незнайома ситуація»: головні кроки</text>
+
+  <!-- panel 1 -->
+  <rect x="24" y="70" width="176" height="270" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <line x1="40" y1="230" x2="184" y2="230" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="80" cy="140" r="14" fill="#ffc98b"/>
+  <rect x="63" y="157" width="34" height="73" rx="15" fill="#8fb3ff"/>
+  <circle cx="140" cy="196" r="10" fill="#ffc98b"/>
+  <rect x="129" y="209" width="22" height="21" rx="9" fill="#7fd1c7"/>
+  <rect x="160" y="216" width="14" height="14" rx="3" fill="#ffc98b"/>
+  <rect x="164" y="204" width="10" height="11" rx="3" fill="#b9a4ff"/>
+  <text x="112" y="276" font-size="16" font-weight="700" fill="#8fb3ff" text-anchor="middle">1. Гра з мамою</text>
+  <text x="112" y="300" font-size="15" fill="#9fb0cc" text-anchor="middle">дитина досліджує</text>
+  <text x="112" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">кімнату</text>
+
+  <!-- panel 2 -->
+  <rect x="216" y="70" width="176" height="270" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <line x1="232" y1="230" x2="376" y2="230" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="254" cy="140" r="14" fill="#ffc98b"/>
+  <rect x="237" y="157" width="34" height="73" rx="15" fill="#8fb3ff"/>
+  <circle cx="352" cy="140" r="14" fill="#e8eef9"/>
+  <rect x="335" y="157" width="34" height="73" rx="15" fill="#9fb0cc"/>
+  <circle cx="303" cy="196" r="10" fill="#ffc98b"/>
+  <rect x="292" y="209" width="22" height="21" rx="9" fill="#7fd1c7"/>
+  <text x="304" y="276" font-size="16" font-weight="700" fill="#b9a4ff" text-anchor="middle">2. Незнайомка</text>
+  <text x="304" y="300" font-size="15" fill="#9fb0cc" text-anchor="middle">заходить і говорить</text>
+  <text x="304" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">із мамою</text>
+
+  <!-- panel 3 -->
+  <rect x="408" y="70" width="176" height="270" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <line x1="424" y1="230" x2="568" y2="230" stroke="#2f4572" stroke-width="2"/>
+  <rect x="428" y="110" width="40" height="120" rx="6" fill="none" stroke="#9fb0cc" stroke-width="3"/>
+  <circle cx="460" cy="172" r="3" fill="#9fb0cc"/>
+  <circle cx="544" cy="140" r="14" fill="#e8eef9"/>
+  <rect x="527" y="157" width="34" height="73" rx="15" fill="#9fb0cc"/>
+  <circle cx="498" cy="196" r="10" fill="#ffc98b"/>
+  <rect x="487" y="209" width="22" height="21" rx="9" fill="#7fd1c7"/>
+  <path d="M486 176 q-6 -10 2 -16" stroke="#f5a3b8" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="496" y="276" font-size="16" font-weight="700" fill="#f5a3b8" text-anchor="middle">3. Мама виходить</text>
+  <text x="496" y="300" font-size="15" fill="#9fb0cc" text-anchor="middle">дитина лишається</text>
+  <text x="496" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">з незнайомкою</text>
+
+  <!-- panel 4 -->
+  <rect x="600" y="70" width="176" height="270" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <line x1="616" y1="230" x2="760" y2="230" stroke="#2f4572" stroke-width="2"/>
+  <circle cx="668" cy="140" r="14" fill="#ffc98b"/>
+  <rect x="651" y="157" width="34" height="73" rx="15" fill="#8fb3ff"/>
+  <circle cx="703" cy="196" r="10" fill="#ffc98b"/>
+  <rect x="692" y="209" width="22" height="21" rx="9" fill="#7fd1c7"/>
+  <path d="M693 216 q-9 -2 -10 -10" stroke="#7fd1c7" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M736 176 l4 9 l10 1 l-7 7 l2 10 l-9 -5 l-9 5 l2 -10 l-7 -7 l10 -1 z" fill="#ffc98b"/>
+  <text x="688" y="276" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="middle">4. Повернення</text>
+  <text x="688" y="300" font-size="15" fill="#e8eef9" text-anchor="middle">головне: як дитина</text>
+  <text x="688" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">зустрічає маму</text>
+
+  <text x="400" y="378" font-size="15" fill="#9fb0cc" text-anchor="middle">Далі — друга розлука і друге повернення. Загалом близько 20 хвилин, запис на відео.</text>
+</svg>

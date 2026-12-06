@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7fd1c7"/></marker>
+    <marker id="al" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b9a4ff"/></marker>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Два напрямки обробки</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">образ народжується там, де сигнали зустрічаються зі знаннями</text>
+
+  <!-- top: knowledge -->
+  <rect x="60" y="92" width="300" height="70" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="210" y="120" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Знання, мета, очікування</text>
+  <text x="210" y="144" font-size="15" fill="#9fb0cc" text-anchor="middle">досвід, установка, культура</text>
+
+  <!-- middle: percept -->
+  <rect x="110" y="200" width="200" height="60" rx="30" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="210" y="237" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Образ</text>
+
+  <!-- bottom: senses -->
+  <rect x="60" y="300" width="300" height="70" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="210" y="328" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Сигнали органів чуття</text>
+  <text x="210" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">лінії, кольори, звуки</text>
+
+  <!-- arrows -->
+  <line x1="150" y1="298" x2="150" y2="266" stroke="#7fd1c7" stroke-width="3" marker-end="url(#am)"/>
+  <line x1="270" y1="164" x2="270" y2="194" stroke="#b9a4ff" stroke-width="3" marker-end="url(#al)"/>
+  <text x="166" y="288" font-size="15" font-weight="700" fill="#7fd1c7">↑ знизу вгору</text>
+  <text x="40" y="404" font-size="15" fill="#9fb0cc">У житті обидва напрямки працюють одночасно.</text>
+  <text x="300" y="190" font-size="15" font-weight="700" fill="#b9a4ff">↓ згори вниз</text>
+
+  <!-- examples -->
+  <rect x="420" y="100" width="340" height="120" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="440" y="128" font-size="16" font-weight="700" fill="#e8eef9">Згори вниз</text>
+  <text x="440" y="154" font-size="15" fill="#e8eef9">Шукаєте жовті ключі: мета</text>
+  <text x="440" y="176" font-size="15" fill="#e8eef9">підказує, де і що шукати.</text>
+  <text x="440" y="200" font-size="15" fill="#9fb0cc">повільно, з зусиллям, під контролем</text>
+
+  <rect x="420" y="240" width="340" height="120" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="440" y="268" font-size="16" font-weight="700" fill="#e8eef9">Знизу вгору</text>
+  <text x="440" y="294" font-size="15" fill="#e8eef9">З гуркотом падає таця: звук</text>
+  <text x="440" y="316" font-size="15" fill="#e8eef9">сам захоплює увагу.</text>
+  <text x="440" y="340" font-size="15" fill="#9fb0cc">запускає подразник</text>
+</svg>

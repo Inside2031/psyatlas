@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Схема Перрі: як змінюється мислення студентів</text>
+  <text x="400" y="66" text-anchor="middle" font-size="15" fill="#9fb0cc">Вільям Перрі, студенти Гарварду (1970)</text>
+
+  <!-- steps -->
+  <rect x="40" y="300" width="190" height="90" rx="12" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="234" y="240" width="190" height="150" rx="12" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+  <rect x="428" y="180" width="190" height="210" rx="12" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+  <rect x="622" y="120" width="150" height="270" rx="12" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+
+  <text x="135" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#f5a3b8">Дуалізм</text>
+  <text x="135" y="353" text-anchor="middle" font-size="15" fill="#e8eef9">є одна правильна</text>
+  <text x="135" y="373" text-anchor="middle" font-size="15" fill="#e8eef9">відповідь</text>
+
+  <text x="329" y="270" text-anchor="middle" font-size="17" font-weight="700" fill="#ffc98b">Множинність</text>
+  <text x="329" y="293" text-anchor="middle" font-size="15" fill="#e8eef9">різні думки</text>
+  <text x="329" y="313" text-anchor="middle" font-size="15" fill="#e8eef9">мають право бути</text>
+
+  <text x="523" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#8fb3ff">Релятивізм</text>
+  <text x="523" y="233" text-anchor="middle" font-size="15" fill="#e8eef9">знання залежить</text>
+  <text x="523" y="253" text-anchor="middle" font-size="15" fill="#e8eef9">від контексту</text>
+
+  <text x="697" y="150" text-anchor="middle" font-size="17" font-weight="700" fill="#7fd1c7">Зобов'язання</text>
+  <text x="697" y="173" text-anchor="middle" font-size="15" fill="#e8eef9">власний вибір,</text>
+  <text x="697" y="193" text-anchor="middle" font-size="15" fill="#e8eef9">повага до інших</text>
+
+  <!-- person on first step -->
+  <circle cx="84" cy="262" r="13" fill="#ffc98b"/>
+  <rect x="73" y="278" width="22" height="22" rx="9" fill="#b9a4ff"/>
+
+  <!-- progress arrow -->
+  <path d="M120 250 L640 104" stroke="#b9a4ff" stroke-width="3" stroke-dasharray="8 7" fill="none" stroke-linecap="round"/>
+  <path d="M624 100 L642 104 L630 118" stroke="#b9a4ff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Шість підстадій сенсомоторної стадії</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">від рефлексів до перших символів, 0–2 роки</text>
+<rect x="40" y="300" width="114" height="70" rx="12" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="97" cy="278" r="15" fill="#8fb3ff"/>
+<text x="97" y="284" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">1</text>
+<text x="97" y="324" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Прості</text>
+<text x="97" y="343" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">рефлекси</text>
+<text x="97" y="364" font-size="15" fill="#8fb3ff" text-anchor="middle">0–1 міс.</text>
+<rect x="162" y="264" width="114" height="106" rx="12" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="219" cy="242" r="15" fill="#8fb3ff"/>
+<text x="219" y="248" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">2</text>
+<text x="219" y="288" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Первинні</text>
+<text x="219" y="307" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">кругові</text>
+<text x="219" y="328" font-size="15" fill="#8fb3ff" text-anchor="middle">1–4 міс.</text>
+<text x="219" y="350" font-size="15" fill="#9fb0cc" text-anchor="middle">смокче палець</text>
+<rect x="284" y="228" width="114" height="142" rx="12" fill="#0d172a" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="341" cy="206" r="15" fill="#b9a4ff"/>
+<text x="341" y="212" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">3</text>
+<text x="341" y="252" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Вторинні</text>
+<text x="341" y="271" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">кругові</text>
+<text x="341" y="292" font-size="15" fill="#b9a4ff" text-anchor="middle">4–8 міс.</text>
+<text x="341" y="314" font-size="15" fill="#9fb0cc" text-anchor="middle">брязкальце</text>
+<rect x="406" y="192" width="114" height="178" rx="12" fill="#0d172a" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="463" cy="170" r="15" fill="#b9a4ff"/>
+<text x="463" y="176" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">4</text>
+<text x="463" y="216" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Координація</text>
+<text x="463" y="235" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">реакцій</text>
+<text x="463" y="256" font-size="15" fill="#b9a4ff" text-anchor="middle">8–12 міс.</text>
+<text x="463" y="278" font-size="15" fill="#9fb0cc" text-anchor="middle">шукає річ</text>
+<rect x="528" y="156" width="114" height="214" rx="12" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="585" cy="134" r="15" fill="#7fd1c7"/>
+<text x="585" y="140" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">5</text>
+<text x="585" y="180" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Третинні</text>
+<text x="585" y="199" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">кругові</text>
+<text x="585" y="220" font-size="15" fill="#7fd1c7" text-anchor="middle">12–18 міс.</text>
+<text x="585" y="242" font-size="15" fill="#9fb0cc" text-anchor="middle">«досліди»</text>
+<rect x="650" y="120" width="114" height="250" rx="12" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+<circle cx="707" cy="98" r="15" fill="#ffc98b"/>
+<text x="707" y="104" font-size="16" font-weight="700" fill="#080f1d" text-anchor="middle">6</text>
+<text x="707" y="144" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Початок</text>
+<text x="707" y="163" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">мислення</text>
+<text x="707" y="184" font-size="15" fill="#ffc98b" text-anchor="middle">18–24 міс.</text>
+<text x="707" y="206" font-size="15" fill="#9fb0cc" text-anchor="middle">символи</text>
+<path d="M40 388 h716" stroke="#2f4572" stroke-width="2"/>
+<text x="40" y="408" font-size="15" fill="#9fb0cc">народження</text>
+<text x="756" y="408" font-size="15" fill="#9fb0cc" text-anchor="end">2 роки</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чотири графіки підкріплення</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">схема: що крутіша лінія, то частіше реагують</text>
+
+  <!-- axes -->
+  <line x1="80" y1="390" x2="540" y2="390" stroke="#26395c" stroke-width="2"/>
+  <line x1="80" y1="96" x2="80" y2="390" stroke="#26395c" stroke-width="2"/>
+  <text x="310" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">час →</text>
+  <text x="36" y="245" font-size="15" fill="#9fb0cc" text-anchor="middle" transform="rotate(-90 36 245)">усього реакцій</text>
+
+  <!-- VR: steep straight -->
+  <path d="M80,390 L370,110" stroke="#f5a3b8" stroke-width="4" fill="none"/>
+  <!-- FR: steep with short pauses (steps) -->
+  <path d="M80,390 L140,330 L160,330 L220,270 L240,270 L300,210 L320,210 L380,150 L400,150 L440,112" stroke="#ffc98b" stroke-width="4" fill="none"/>
+  <!-- VI: moderate straight -->
+  <path d="M80,390 L530,230" stroke="#7fd1c7" stroke-width="4" fill="none"/>
+  <!-- FI: scallops -->
+  <path d="M80,390 C130,388 145,372 160,350 C200,349 215,333 240,310 C280,309 295,293 320,270 C360,269 375,253 400,230 C440,229 455,213 480,190 C500,189 515,180 530,170" stroke="#8fb3ff" stroke-width="4" fill="none"/>
+
+  <!-- legend cards -->
+  <rect x="560" y="96" width="210" height="70" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="574" y="122" font-size="16" font-weight="700" fill="#e8eef9">Змінна пропорція</text>
+  <text x="574" y="146" font-size="15" fill="#9fb0cc">швидко й рівно</text>
+  <rect x="560" y="176" width="210" height="70" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="574" y="202" font-size="16" font-weight="700" fill="#e8eef9">Фіксована пропорція</text>
+  <text x="574" y="226" font-size="15" fill="#9fb0cc">швидко, паузи</text>
+  <rect x="560" y="256" width="210" height="70" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="574" y="282" font-size="16" font-weight="700" fill="#e8eef9">Змінний інтервал</text>
+  <text x="574" y="306" font-size="15" fill="#9fb0cc">помірно й рівно</text>
+  <rect x="560" y="336" width="210" height="70" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="574" y="362" font-size="16" font-weight="700" fill="#e8eef9">Фіксований інтервал</text>
+  <text x="574" y="386" font-size="15" fill="#9fb0cc">паузи після нагороди</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#e8eef9">Що допомагає при стресі</text>
+  <text x="40" y="74" font-size="15" fill="#9fb0cc">п'ять способів з науковим підґрунтям</text>
+
+  <!-- card 1: movement -->
+  <rect x="40" y="100" width="136" height="270" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="108" cy="140" r="12" fill="#7fd1c7"/>
+  <path d="M108 154 L100 182 L86 200 M100 182 L116 198 M104 166 L88 172 M104 166 L122 160" stroke="#7fd1c7" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <text x="108" y="236" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Рух</text>
+  <text x="108" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">2,5 години</text>
+  <text x="108" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">на тиждень</text>
+  <text x="108" y="314" font-size="15" fill="#9fb0cc" text-anchor="middle">навіть</text>
+  <text x="108" y="334" font-size="15" fill="#9fb0cc" text-anchor="middle">ходьба</text>
+
+  <!-- card 2: sleep -->
+  <rect x="186" y="100" width="136" height="270" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <path d="M266 148 A 28 28 0 1 1 238 124 A 22 22 0 1 0 266 148 z" fill="#8fb3ff"/>
+  <text x="254" y="236" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Сон</text>
+  <text x="254" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">7 і більше</text>
+  <text x="254" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">годин</text>
+  <text x="254" y="314" font-size="15" fill="#9fb0cc" text-anchor="middle">сталий</text>
+  <text x="254" y="334" font-size="15" fill="#9fb0cc" text-anchor="middle">графік</text>
+
+  <!-- card 3: people -->
+  <rect x="332" y="100" width="136" height="270" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="382" cy="140" r="11" fill="#ffc98b"/>
+  <rect x="370" y="155" width="24" height="34" rx="10" fill="#ffc98b"/>
+  <circle cx="418" cy="140" r="11" fill="#ffc98b"/>
+  <rect x="406" y="155" width="24" height="34" rx="10" fill="#ffc98b"/>
+  <text x="400" y="236" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Люди</text>
+  <text x="400" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">розмова,</text>
+  <text x="400" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">підтримка</text>
+  <text x="400" y="314" font-size="15" fill="#9fb0cc" text-anchor="middle">з тими, кому</text>
+  <text x="400" y="334" font-size="15" fill="#9fb0cc" text-anchor="middle">довіряєте</text>
+
+  <!-- card 4: relaxation -->
+  <rect x="478" y="100" width="136" height="270" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <path d="M506 140 q 20 -16 40 0 t 40 0" stroke="#b9a4ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M506 162 q 20 -16 40 0 t 40 0" stroke="#b9a4ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M506 184 q 20 -16 40 0 t 40 0" stroke="#b9a4ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="546" y="236" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Розслаблення</text>
+  <text x="546" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">глибоке</text>
+  <text x="546" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">дихання</text>
+  <text x="546" y="314" font-size="15" fill="#9fb0cc" text-anchor="middle">реакція</text>
+  <text x="546" y="334" font-size="15" fill="#9fb0cc" text-anchor="middle">релаксації</text>
+
+  <!-- card 5: mindfulness -->
+  <rect x="624" y="100" width="136" height="270" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="692" cy="160" r="30" fill="none" stroke="#f5a3b8" stroke-width="4"/>
+  <circle cx="692" cy="160" r="8" fill="#f5a3b8"/>
+  <text x="692" y="236" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Усвідомленість</text>
+  <text x="692" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">увага до</text>
+  <text x="692" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">«тут і зараз»</text>
+  <text x="692" y="314" font-size="15" fill="#9fb0cc" text-anchor="middle">без</text>
+  <text x="692" y="334" font-size="15" fill="#9fb0cc" text-anchor="middle">оцінювання</text>
+</svg>

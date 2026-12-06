@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="800" height="420" rx="20" fill="#080f1d"/>
+  <text x="400" y="44" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Завдання на збереження рідини</text>
+
+  <!-- panel 1 -->
+  <rect x="30" y="70" width="230" height="250" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="145" y="100" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">1. Однаково?</text>
+  <path d="M80 160 h50 v120 a6 6 0 0 1 -6 6 h-38 a6 6 0 0 1 -6 -6 z" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <rect x="83" y="215" width="44" height="68" rx="4" fill="#7fd1c7"/>
+  <path d="M160 160 h50 v120 a6 6 0 0 1 -6 6 h-38 a6 6 0 0 1 -6 -6 z" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <rect x="163" y="215" width="44" height="68" rx="4" fill="#7fd1c7"/>
+  <text x="145" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">«Так, однаково»</text>
+
+  <!-- arrow -->
+  <path d="M266 195 h24" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M284 187 l10 8 l-10 8" fill="none" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- panel 2 -->
+  <rect x="300" y="70" width="200" height="250" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="400" y="100" font-size="17" font-weight="700" fill="#b9a4ff" text-anchor="middle">2. Переливаємо</text>
+  <path d="M330 175 h50 v105 a6 6 0 0 1 -6 6 h-38 a6 6 0 0 1 -6 -6 z" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <rect x="333" y="215" width="44" height="68" rx="4" fill="#7fd1c7"/>
+  <path d="M430 120 h26 v160 a6 6 0 0 1 -6 6 h-14 a6 6 0 0 1 -6 -6 z" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <rect x="433" y="152" width="20" height="131" rx="3" fill="#7fd1c7"/>
+  <text x="400" y="306" font-size="15" fill="#9fb0cc" text-anchor="middle">у вузьку склянку</text>
+
+  <!-- arrow -->
+  <path d="M506 195 h24" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M524 187 l10 8 l-10 8" fill="none" stroke="#9fb0cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- panel 3 -->
+  <rect x="540" y="70" width="230" height="250" rx="16" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="655" y="100" font-size="17" font-weight="700" fill="#ffc98b" text-anchor="middle">3. Де більше?</text>
+  <path d="M570 175 h50 v105 a6 6 0 0 1 -6 6 h-38 a6 6 0 0 1 -6 -6 z" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <rect x="573" y="215" width="44" height="68" rx="4" fill="#7fd1c7"/>
+  <path d="M650 120 h26 v160 a6 6 0 0 1 -6 6 h-14 a6 6 0 0 1 -6 -6 z" fill="none" stroke="#e8eef9" stroke-width="3"/>
+  <rect x="653" y="152" width="20" height="131" rx="3" fill="#7fd1c7"/>
+  <!-- child -->
+  <circle cx="732" cy="196" r="15" fill="#f5a3b8"/>
+  <rect x="716" y="214" width="32" height="56" rx="13" fill="#f5a3b8"/>
+  <path d="M718 228 L686 210" stroke="#f5a3b8" stroke-width="8" stroke-linecap="round"/>
+  <text x="655" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">«Тут більше!»</text>
+
+  <!-- explanation -->
+  <rect x="30" y="338" width="740" height="62" rx="14" fill="#8fb3ff" fill-opacity="0.12"/>
+  <text x="400" y="364" font-size="16" fill="#e8eef9" text-anchor="middle">Дошкільник дивиться лише на висоту рідини (центрація).</text>
+  <text x="400" y="387" font-size="16" fill="#9fb0cc" text-anchor="middle">Приблизно з 7 років дитина розуміє: води стільки ж.</text>
+</svg>

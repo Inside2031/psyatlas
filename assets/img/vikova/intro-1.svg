@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="400" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Три сфери розвитку</text>
+
+  <circle cx="318" cy="200" r="118" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2.5"/>
+  <circle cx="482" cy="200" r="118" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2.5"/>
+  <circle cx="400" cy="330" r="118" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2.5"/>
+
+  <text x="282" y="150" text-anchor="middle" font-size="19" font-weight="700" fill="#8fb3ff">Фізичний</text>
+  <text x="282" y="176" text-anchor="middle" font-size="15" fill="#e8eef9">тіло і мозок,</text>
+  <text x="282" y="196" text-anchor="middle" font-size="15" fill="#e8eef9">рухи, здоров'я</text>
+
+  <text x="518" y="150" text-anchor="middle" font-size="19" font-weight="700" fill="#7fd1c7">Когнітивний</text>
+  <text x="518" y="176" text-anchor="middle" font-size="15" fill="#e8eef9">пам'ять, мова,</text>
+  <text x="518" y="196" text-anchor="middle" font-size="15" fill="#e8eef9">мислення</text>
+
+  <text x="400" y="382" text-anchor="middle" font-size="19" font-weight="700" fill="#ffc98b">Психосоціальний</text>
+  <text x="400" y="408" text-anchor="middle" font-size="15" fill="#e8eef9">емоції, особистість,</text>
+  <text x="400" y="428" text-anchor="middle" font-size="15" fill="#e8eef9">стосунки</text>
+
+  <!-- person in the centre -->
+  <circle cx="400" cy="232" r="13" fill="#ffc98b"/>
+  <rect x="386" y="248" width="28" height="36" rx="12" fill="#b9a4ff"/>
+
+  <!-- side notes -->
+  <text x="40" y="330" font-size="15" fill="#9fb0cc">Сфери впливають</text>
+  <text x="40" y="350" font-size="15" fill="#9fb0cc">одна на одну:</text>
+  <text x="40" y="374" font-size="15" fill="#e8eef9">повзання →</text>
+  <text x="40" y="394" font-size="15" fill="#e8eef9">нові предмети →</text>
+  <text x="40" y="414" font-size="15" fill="#e8eef9">нові знання і люди</text>
+
+  <text x="760" y="330" text-anchor="end" font-size="15" fill="#9fb0cc">Людина — там,</text>
+  <text x="760" y="350" text-anchor="end" font-size="15" fill="#9fb0cc">де сфери</text>
+  <text x="760" y="370" text-anchor="end" font-size="15" fill="#9fb0cc">перетинаються</text>
+</svg>

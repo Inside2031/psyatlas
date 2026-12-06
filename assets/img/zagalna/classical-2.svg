@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як змінюється умовна реакція</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">схема, без точних чисел</text>
+
+  <!-- phase backgrounds -->
+  <rect x="90" y="96" width="250" height="240" rx="10" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <rect x="350" y="96" width="220" height="240" rx="10" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="610" y="96" width="160" height="240" rx="10" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="120" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Набуття</text>
+  <text x="215" y="140" font-size="15" fill="#9fb0cc" text-anchor="middle">звук + їжа</text>
+  <text x="460" y="120" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Згасання</text>
+  <text x="460" y="140" font-size="15" fill="#9fb0cc" text-anchor="middle">звук без їжі</text>
+  <text x="690" y="120" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Спонтанне</text>
+  <text x="690" y="140" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">відновлення</text>
+
+  <!-- pause marker -->
+  <line x1="590" y1="150" x2="590" y2="336" stroke="#26395c" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="590" y="360" font-size="15" fill="#9fb0cc" text-anchor="middle">перерва</text>
+
+  <!-- axes -->
+  <line x1="80" y1="336" x2="780" y2="336" stroke="#26395c" stroke-width="2"/>
+  <line x1="80" y1="96" x2="80" y2="336" stroke="#26395c" stroke-width="2"/>
+  <text x="30" y="230" font-size="15" fill="#9fb0cc" transform="rotate(-90 30 230)" text-anchor="middle">сила реакції</text>
+  <text x="430" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">спроби →</text>
+
+  <!-- curve -->
+  <path d="M100,320 C150,300 190,200 240,180 S320,166 340,166 C380,170 410,240 450,280 S540,316 570,318" stroke="#ffc98b" stroke-width="4" fill="none"/>
+  <path d="M620,230 C650,250 690,290 760,312" stroke="#ffc98b" stroke-width="4" fill="none"/>
+  <circle cx="620" cy="230" r="6" fill="#ffc98b"/>
+  <text x="618" y="184" font-size="15" fill="#e8eef9">реакція частково</text>
+  <text x="618" y="204" font-size="15" fill="#e8eef9">повертається</text>
+</svg>

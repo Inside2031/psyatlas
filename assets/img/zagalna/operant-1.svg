@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Підкріплення і покарання</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">«+» — щось додають, «−» — щось забирають</text>
+
+  <!-- column headers -->
+  <text x="370" y="112" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">+ додають</text>
+  <text x="630" y="112" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">− забирають</text>
+  <!-- row headers -->
+  <text x="130" y="196" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">поведінка</text>
+  <text x="130" y="218" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">частішає ↑</text>
+  <text x="130" y="346" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">поведінка</text>
+  <text x="130" y="368" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">рідшає ↓</text>
+
+  <!-- cells -->
+  <rect x="245" y="130" width="250" height="140" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="370" y="162" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Позитивне</text>
+  <text x="370" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">підкріплення</text>
+  <text x="370" y="214" font-size="15" fill="#9fb0cc" text-anchor="middle">додають приємне:</text>
+  <text x="370" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">прибрав кімнату —</text>
+  <text x="370" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">отримав іграшку</text>
+
+  <rect x="505" y="130" width="250" height="140" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="630" y="162" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Негативне</text>
+  <text x="630" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">підкріплення</text>
+  <text x="630" y="214" font-size="15" fill="#9fb0cc" text-anchor="middle">забирають неприємне:</text>
+  <text x="630" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">застібнув пасок —</text>
+  <text x="630" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">сигнал вимкнувся</text>
+
+  <rect x="245" y="282" width="250" height="140" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="370" y="314" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Позитивне</text>
+  <text x="370" y="336" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">покарання</text>
+  <text x="370" y="366" font-size="15" fill="#9fb0cc" text-anchor="middle">додають неприємне:</text>
+  <text x="370" y="388" font-size="15" fill="#e8eef9" text-anchor="middle">телефон на уроці —</text>
+  <text x="370" y="408" font-size="15" fill="#e8eef9" text-anchor="middle">догана</text>
+
+  <rect x="505" y="282" width="250" height="140" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="630" y="314" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Негативне</text>
+  <text x="630" y="336" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">покарання</text>
+  <text x="630" y="366" font-size="15" fill="#9fb0cc" text-anchor="middle">забирають приємне:</text>
+  <text x="630" y="388" font-size="15" fill="#e8eef9" text-anchor="middle">побився — забрали</text>
+  <text x="630" y="408" font-size="15" fill="#e8eef9" text-anchor="middle">улюблену іграшку</text>
+</svg>

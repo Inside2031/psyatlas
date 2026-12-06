@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Потенціал дії</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">як змінюється заряд нейрона під час імпульсу</text>
+<path d="M100 110.0 V422.0 H750" stroke="#26395c" stroke-width="2" fill="none"/>
+<text x="92" y="139.0" font-size="15" fill="#9fb0cc" text-anchor="end">+30</text>
+<path d="M100 134.0 H750" stroke="#26395c" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="92" y="211.0" font-size="15" fill="#9fb0cc" text-anchor="end">0</text>
+<path d="M100 206.0 H750" stroke="#26395c" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="92" y="343.0" font-size="15" fill="#9fb0cc" text-anchor="end">−55</text>
+<path d="M100 338.0 H750" stroke="#26395c" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="92" y="379.0" font-size="15" fill="#9fb0cc" text-anchor="end">−70</text>
+<path d="M100 374.0 H750" stroke="#26395c" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="92" y="403.0" font-size="15" fill="#9fb0cc" text-anchor="end">−80</text>
+<path d="M100 398.0 H750" stroke="#26395c" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="60" y="100" font-size="15" fill="#9fb0cc" text-anchor="middle">мВ</text>
+<text x="745" y="414.0" font-size="15" fill="#9fb0cc" text-anchor="end">час →</text>
+<path d="M100 374.0 H250 C270 374.0 285 354.79999999999995 300 338.0 C320 302.0 335 158.0 355 134.0 C370 122.0 380 182.0 395 278.0 C410 374.0 420 402.8 440 398.0 C470 393.2 500 376.4 540 374.0 H750" stroke="#7fd1c7" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M100 338.0 H750" stroke="#ffc98b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="745" y="330.0" font-size="15" fill="#ffc98b" text-anchor="end">поріг</text>
+<text x="175" y="360.0" font-size="15" fill="#e8eef9" text-anchor="middle">спокій</text>
+<text x="250" y="212.0" font-size="15" fill="#8fb3ff" text-anchor="end">натрій входить</text>
+<path d="M256 206.0 L320 206.0" stroke="#8fb3ff" stroke-width="2" marker-end="url(#ar)"/>
+<text x="410" y="138.0" font-size="15" fill="#e8eef9" text-anchor="start">пік</text>
+<text x="440" y="212.0" font-size="15" fill="#b9a4ff" text-anchor="start">калій виходить</text>
+<text x="450" y="422.0" font-size="15" fill="#9fb0cc" text-anchor="start">на мить нижче спокою</text>
+<text x="640" y="360.0" font-size="15" fill="#e8eef9" text-anchor="middle">знову спокій</text>
+<text x="560" y="150" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="start">«усе або нічого»:</text>
+<text x="560" y="172" font-size="15" fill="#9fb0cc" text-anchor="start">нижче порогу — без імпульсу,</text>
+<text x="560" y="194" font-size="15" fill="#9fb0cc" text-anchor="start">вище — імпульс повної сили</text>
+</svg>

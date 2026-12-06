@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+    <linearGradient id="axis" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fb3ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7fd1c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Як дитина поступово розуміє смерть</text>
+
+  <!-- age axis 0..12 : x = 70 + age*55 -->
+  <rect x="70" y="214" width="660" height="10" rx="5" fill="url(#axis)"/>
+  <g font-size="15" fill="#9fb0cc" text-anchor="middle">
+    <text x="70" y="250">0</text>
+    <text x="235" y="250">3</text>
+    <text x="345" y="250">5</text>
+    <text x="455" y="250">7</text>
+    <text x="620" y="250">10</text>
+    <text x="730" y="250">12</text>
+  </g>
+  <text x="537" y="272" text-anchor="middle" font-size="15" fill="#9fb0cc">вік, роки</text>
+
+  <!-- markers -->
+  <circle cx="152" cy="219" r="10" fill="#b9a4ff"/>
+  <circle cx="400" cy="219" r="10" fill="#ffc98b"/>
+  <circle cx="620" cy="219" r="10" fill="#f5a3b8"/>
+  <circle cx="730" cy="219" r="10" fill="#7fd1c7"/>
+
+  <!-- card: infants (above) -->
+  <line x1="152" y1="209" x2="152" y2="172" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="30" y="72" width="244" height="100" rx="14" fill="#080f1d" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="152" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#b9a4ff">0–3 роки</text>
+  <text x="152" y="126" text-anchor="middle" font-size="15" fill="#e8eef9">смерть ще не відрізняють</text>
+  <text x="152" y="148" text-anchor="middle" font-size="15" fill="#e8eef9">від розлуки</text>
+
+  <!-- card: 5-7 (below) -->
+  <line x1="400" y1="229" x2="400" y2="290" stroke="#ffc98b" stroke-width="2"/>
+  <rect x="236" y="290" width="328" height="108" rx="14" fill="#080f1d" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="318" text-anchor="middle" font-size="16" font-weight="700" fill="#ffc98b">5–7 років</text>
+  <text x="400" y="344" text-anchor="middle" font-size="15" fill="#e8eef9">частково: смерть незворотна,</text>
+  <text x="400" y="366" text-anchor="middle" font-size="15" fill="#e8eef9">спільна для всіх, тіло</text>
+  <text x="400" y="388" text-anchor="middle" font-size="15" fill="#e8eef9">перестає працювати</text>
+
+  <!-- card: ~10 (above) -->
+  <path d="M560 172 L614 212" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="400" y="72" width="200" height="100" rx="14" fill="#080f1d" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="500" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#f5a3b8">близько 10</text>
+  <text x="500" y="126" text-anchor="middle" font-size="15" fill="#e8eef9">розуміння причин</text>
+  <text x="500" y="148" text-anchor="middle" font-size="15" fill="#e8eef9">смерті</text>
+
+  <!-- card: 10-12 (above right) -->
+  <rect x="612" y="72" width="160" height="100" rx="14" fill="#080f1d" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="692" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#7fd1c7">10–12</text>
+  <text x="692" y="126" text-anchor="middle" font-size="15" fill="#e8eef9">майже як</text>
+  <text x="692" y="148" text-anchor="middle" font-size="15" fill="#e8eef9">у дорослих</text>
+  <line x1="730" y1="172" x2="730" y2="209" stroke="#7fd1c7" stroke-width="2"/>
+</svg>

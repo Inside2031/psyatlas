@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Модель подвійного процесу</text>
+  <text x="400" y="66" text-anchor="middle" font-size="15" fill="#9fb0cc">Маргарет Штробе і Генк Шут</text>
+
+  <!-- loss zone -->
+  <rect x="36" y="88" width="300" height="300" rx="22" fill="#b9a4ff" fill-opacity="0.12" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="186" y="124" text-anchor="middle" font-size="18" font-weight="700" fill="#b9a4ff">Орієнтація на втрату</text>
+  <g font-size="16" fill="#e8eef9">
+    <circle cx="70" cy="170" r="6" fill="#b9a4ff"/><text x="86" y="176">сум і туга</text>
+    <circle cx="70" cy="214" r="6" fill="#b9a4ff"/><text x="86" y="220">спогади, сльози</text>
+    <circle cx="70" cy="258" r="6" fill="#b9a4ff"/><text x="86" y="264">прийняття втрати</text>
+    <circle cx="70" cy="302" r="6" fill="#b9a4ff"/><text x="86" y="308">зв'язок із померлим</text>
+  </g>
+
+  <!-- restoration zone -->
+  <rect x="464" y="88" width="300" height="300" rx="22" fill="#7fd1c7" fill-opacity="0.12" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="614" y="124" text-anchor="middle" font-size="18" font-weight="700" fill="#7fd1c7">Орієнтація на відновлення</text>
+  <g font-size="16" fill="#e8eef9">
+    <circle cx="498" cy="170" r="6" fill="#7fd1c7"/><text x="514" y="176">нові ролі і справи</text>
+    <circle cx="498" cy="214" r="6" fill="#7fd1c7"/><text x="514" y="220">побут, документи</text>
+    <circle cx="498" cy="258" r="6" fill="#7fd1c7"/><text x="514" y="264">нові стосунки</text>
+    <circle cx="498" cy="302" r="6" fill="#7fd1c7"/><text x="514" y="308">перепочинок від горя</text>
+  </g>
+
+  <!-- oscillation line between zones -->
+  <path d="M400 96 C330 120 330 150 400 170 C470 190 470 220 400 240 C330 260 330 290 400 310 C470 330 470 360 400 380" fill="none" stroke="#ffc98b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M392 372 L400 384 L410 374" fill="none" stroke="#ffc98b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="400" y="408" text-anchor="middle" font-size="15" fill="#ffc98b">щоденне життя: коливання між двома сторонами</text>
+</svg>

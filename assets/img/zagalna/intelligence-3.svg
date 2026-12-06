@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Наскільки схожі IQ родичів</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">кореляція: 0 — немає зв'язку, 1 — повний збіг</text>
+  <line x1="330" y1="96" x2="330" y2="356" stroke="#26395c" stroke-width="2"/>
+  <line x1="330" y1="356" x2="330" y2="364" stroke="#26395c" stroke-width="2"/>
+  <text x="330" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">0</text>
+  <line x1="430.0" y1="356" x2="430.0" y2="364" stroke="#26395c" stroke-width="2"/>
+  <text x="430.0" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">0,25</text>
+  <line x1="530.0" y1="356" x2="530.0" y2="364" stroke="#26395c" stroke-width="2"/>
+  <text x="530.0" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">0,5</text>
+  <line x1="630.0" y1="356" x2="630.0" y2="364" stroke="#26395c" stroke-width="2"/>
+  <text x="630.0" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">0,75</text>
+  <line x1="730.0" y1="356" x2="730.0" y2="364" stroke="#26395c" stroke-width="2"/>
+  <text x="730.0" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">1</text>
+  <text x="316" y="126" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="end">Однояйцеві близнюки</text>
+  <text x="316" y="146" font-size="15" fill="#9fb0cc" text-anchor="end">однаковий набір генів</text>
+  <rect x="330" y="110" width="344" height="38" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="684" y="135" font-size="17" font-weight="700" fill="#8fb3ff">0,86</text>
+  <text x="316" y="188" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="end">Різнояйцеві близнюки</text>
+  <text x="316" y="208" font-size="15" fill="#9fb0cc" text-anchor="end">схожі, як брати й сестри</text>
+  <rect x="330" y="172" width="240" height="38" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="580" y="197" font-size="17" font-weight="700" fill="#b9a4ff">0,60</text>
+  <text x="316" y="250" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="end">Батьки і рідні діти</text>
+  <text x="316" y="270" font-size="15" fill="#9fb0cc" text-anchor="end">спільні гени і дім</text>
+  <rect x="330" y="234" width="168" height="38" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="508" y="259" font-size="17" font-weight="700" fill="#7fd1c7">0,42</text>
+  <text x="316" y="312" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="end">Батьки і прийомні діти</text>
+  <text x="316" y="332" font-size="15" fill="#9fb0cc" text-anchor="end">спільний дім, не гени</text>
+  <rect x="330" y="296" width="76" height="38" rx="8" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="416" y="321" font-size="17" font-weight="700" fill="#ffc98b">0,19</text>
+  <text x="40" y="408" font-size="15" fill="#9fb0cc">гени важать багато, але навіть у однояйцевих близнюків збіг неповний</text>
+</svg>

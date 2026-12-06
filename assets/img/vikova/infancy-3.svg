@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Сенсомоторна стадія: перший рік</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">За Жаном Піаже; підстадії 5 і 6 припадають на 12–24 місяці</text>
+
+  <rect x="40" y="310" width="176" height="70" rx="10" fill="#8fb3ff"/>
+  <rect x="220" y="260" width="176" height="120" rx="10" fill="#b9a4ff"/>
+  <rect x="400" y="210" width="176" height="170" rx="10" fill="#7fd1c7"/>
+  <rect x="580" y="160" width="176" height="220" rx="10" fill="#ffc98b"/>
+
+  <g font-size="17" font-weight="700" fill="#0d172a" text-anchor="middle">
+    <text x="128" y="336">0–1 міс.</text>
+    <text x="308" y="286">1–4 міс.</text>
+    <text x="488" y="236">4–8 міс.</text>
+    <text x="668" y="186">8–12 міс.</text>
+  </g>
+  <g font-size="15" fill="#0d172a" text-anchor="middle">
+    <text x="128" y="362">смокче, хапає</text>
+    <text x="308" y="336">смокче палець</text>
+    <text x="488" y="300">трясе</text>
+    <text x="488" y="322">брязкальце</text>
+    <text x="668" y="270">відсуває</text>
+    <text x="668" y="292">перешкоду, щоб</text>
+    <text x="668" y="314">дістати іграшку</text>
+  </g>
+  <g font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">
+    <text x="128" y="296">Рефлекси</text>
+    <text x="308" y="226">Первинні</text>
+    <text x="308" y="246">циркулярні реакції</text>
+    <text x="488" y="176">Вторинні</text>
+    <text x="488" y="196">циркулярні реакції</text>
+    <text x="668" y="126">Координація</text>
+    <text x="668" y="146">схем</text>
+  </g>
+  <text x="128" y="246" font-size="15" fill="#9fb0cc" text-anchor="middle">власне тіло →</text>
+  <text x="128" y="266" font-size="15" fill="#9fb0cc" text-anchor="middle">предмети → мета</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="40" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Коли відбуваються події ранньої дорослості</text>
+
+  <!-- emerging adulthood band: ages 18-29, x = 60 + (age-18)*40 -->
+  <rect x="60" y="62" width="440" height="30" rx="15" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="1.5"/>
+  <text x="280" y="83" text-anchor="middle" font-size="15" fill="#b9a4ff">дорослість, що настає (≈18–29)</text>
+
+  <!-- axis -->
+  <line x1="60" y1="230" x2="740" y2="230" stroke="#2f4572" stroke-width="4" stroke-linecap="round"/>
+  <g font-size="15" fill="#9fb0cc" text-anchor="middle">
+    <text x="60" y="256">18</text>
+    <text x="140" y="256">20</text>
+    <text x="340" y="256">25</text>
+    <text x="540" y="256">30</text>
+    <text x="740" y="256">35</text>
+  </g>
+
+  <!-- above: brain at 25 -->
+  <line x1="340" y1="180" x2="340" y2="222" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="340" cy="230" r="8" fill="#7fd1c7"/>
+  <rect x="200" y="108" width="240" height="72" rx="14" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="320" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#7fd1c7">≈25 років</text>
+  <text x="320" y="161" text-anchor="middle" font-size="15" fill="#e8eef9">префронтальна кора дозріла</text>
+
+  <!-- above: first marriage 28 / 30 -->
+  <line x1="460" y1="180" x2="460" y2="222" stroke="#ffc98b" stroke-width="2"/>
+  <line x1="540" y1="180" x2="540" y2="222" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="460" cy="230" r="8" fill="#ffc98b"/>
+  <circle cx="540" cy="230" r="8" fill="#ffc98b"/>
+  <rect x="456" y="108" width="300" height="72" rx="14" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+  <text x="606" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#ffc98b">Перший шлюб</text>
+  <text x="606" y="161" text-anchor="middle" font-size="15" fill="#e8eef9">жінки ≈28, чоловіки ≈30</text>
+
+  <!-- below: 13% parents by 24 -->
+  <line x1="300" y1="238" x2="300" y2="288" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="300" cy="230" r="8" fill="#f5a3b8"/>
+  <rect x="150" y="288" width="250" height="72" rx="14" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="275" y="317" text-anchor="middle" font-size="16" font-weight="700" fill="#f5a3b8">До 24 років</text>
+  <text x="275" y="341" text-anchor="middle" font-size="15" fill="#e8eef9">13 % уже стали батьками</text>
+
+  <!-- below: 45% by 29, median first birth 30 -->
+  <line x1="500" y1="238" x2="500" y2="288" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="500" cy="230" r="8" fill="#8fb3ff"/>
+  <rect x="430" y="288" width="320" height="72" rx="14" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="590" y="317" text-anchor="middle" font-size="16" font-weight="700" fill="#8fb3ff">До 29 років: 45 % — батьки</text>
+  <text x="590" y="341" text-anchor="middle" font-size="15" fill="#e8eef9">перші пологи в жінок — медіана ≈30</text>
+
+  <text x="400" y="398" text-anchor="middle" font-size="15" fill="#9fb0cc">Дані США, середні значення; в інших країнах вони відрізняються</text>
+</svg>

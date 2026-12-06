@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" role="img" aria-label="Соціометричні статуси">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="430" rx="20" fill="#080f1d"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="450" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Соціометричні статуси в класі</text>
+<rect x="140" y="58" width="626" height="300" rx="18" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+<line x1="453" y1="70" x2="453" y2="346" stroke="#2f4572" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="152" y1="208" x2="754" y2="208" stroke="#2f4572" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="170" y="76" width="240" height="68" rx="22" fill="#080f1d" stroke="#f5a3b8" stroke-width="2"/>
+<text x="290" y="105" text-anchor="middle" font-size="18" font-weight="700" fill="#f5a3b8">Відкинуті</text>
+<text x="290" y="129" text-anchor="middle" font-size="15" fill="#e8eef9">мало «за», багато «проти»</text>
+<rect x="496" y="76" width="240" height="68" rx="22" fill="#080f1d" stroke="#ffc98b" stroke-width="2"/>
+<text x="616" y="105" text-anchor="middle" font-size="18" font-weight="700" fill="#ffc98b">Суперечливі</text>
+<text x="616" y="129" text-anchor="middle" font-size="15" fill="#e8eef9">багато «за» і «проти»</text>
+<rect x="170" y="272" width="240" height="68" rx="22" fill="#080f1d" stroke="#b9a4ff" stroke-width="2"/>
+<text x="290" y="301" text-anchor="middle" font-size="18" font-weight="700" fill="#b9a4ff">Непомічені</text>
+<text x="290" y="325" text-anchor="middle" font-size="15" fill="#e8eef9">мало будь-яких</text>
+<rect x="496" y="272" width="240" height="68" rx="22" fill="#080f1d" stroke="#7fd1c7" stroke-width="2"/>
+<text x="616" y="301" text-anchor="middle" font-size="18" font-weight="700" fill="#7fd1c7">Популярні</text>
+<text x="616" y="325" text-anchor="middle" font-size="15" fill="#e8eef9">багато «за», мало «проти»</text>
+<rect x="333" y="174" width="240" height="68" rx="22" fill="#080f1d" stroke="#8fb3ff" stroke-width="2"/>
+<text x="453" y="203" text-anchor="middle" font-size="18" font-weight="700" fill="#8fb3ff">Середні</text>
+<text x="453" y="227" text-anchor="middle" font-size="15" fill="#e8eef9">помірно того й іншого</text>
+<line x1="118" y1="356" x2="118" y2="64" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ah)"/>
+<text x="76" y="208" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9" transform="rotate(-90 76 208)">Відкидають («проти»)</text>
+<line x1="140" y1="382" x2="766" y2="382" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ah)"/>
+<text x="453" y="414" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Обирають («за»)</text>
+<text x="140" y="414" font-size="15" fill="#9fb0cc">мало</text><text x="766" y="414" text-anchor="end" font-size="15" fill="#9fb0cc">багато</text>
+<text x="104" y="80" text-anchor="end" font-size="15" fill="#9fb0cc">багато</text><text x="104" y="356" text-anchor="end" font-size="15" fill="#9fb0cc">мало</text>
+</g></svg>

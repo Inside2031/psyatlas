@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ffc98b"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Кореляція — ще не причина</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">за ними може стояти третя змінна</text>
+
+  <rect x="290" y="96" width="220" height="80" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="330" cy="136" r="18" fill="#ffc98b"/>
+  <g stroke="#ffc98b" stroke-width="3" stroke-linecap="round"><path d="M330 108 v-6"/><path d="M330 170 v-6"/><path d="M302 136 h-6"/><path d="M358 136 h6"/></g>
+  <text x="430" y="130" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Спека</text>
+  <text x="430" y="154" font-size="15" fill="#9fb0cc" text-anchor="middle">третя змінна</text>
+
+  <g stroke="#ffc98b" stroke-width="3" fill="none" marker-end="url(#ar)">
+    <path d="M320 178 L200 250"/>
+    <path d="M480 178 L600 250"/>
+  </g>
+  <text x="200" y="210" font-size="15" fill="#ffc98b" text-anchor="middle">впливає</text>
+  <text x="600" y="210" font-size="15" fill="#ffc98b" text-anchor="middle">впливає</text>
+
+  <rect x="60" y="256" width="250" height="100" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <path d="M105 290 l14 46 l14 -46 z" fill="#ffc98b"/>
+  <circle cx="119" cy="284" r="13" fill="#f5a3b8"/>
+  <text x="215" y="298" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Продаж</text>
+  <text x="215" y="320" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">морозива ↑</text>
+
+  <rect x="490" y="256" width="250" height="100" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="615" y="298" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Кількість</text>
+  <text x="615" y="320" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">злочинів ↑</text>
+
+  <path d="M318 306 H482" stroke="#9fb0cc" stroke-width="2.5" stroke-dasharray="8 7"/>
+  <text x="400" y="296" font-size="15" fill="#9fb0cc" text-anchor="middle">кореляція</text>
+  <text x="400" y="332" font-size="15" fill="#f5a3b8" text-anchor="middle">не причина!</text>
+
+  <text x="400" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">r від −1 до +1 показує силу і напрям зв'язку, але не те, що чим спричинено</text>
+</svg>

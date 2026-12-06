@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="700" fill="#e8eef9">Спільна увага</text>
+  <text x="40" y="74" font-size="15" fill="#9fb0cc">Типово з'являється у 9–12 місяців</text>
+
+  <!-- floor -->
+  <rect x="40" y="340" width="720" height="10" rx="5" fill="#2f4572"/>
+
+  <!-- adult -->
+  <circle cx="170" cy="170" r="30" fill="#ffc98b"/>
+  <rect x="132" y="206" width="76" height="134" rx="30" fill="#b9a4ff"/>
+  <!-- pointing arm -->
+  <path d="M200 236 L300 214" stroke="#b9a4ff" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="306" cy="213" r="8" fill="#ffc98b"/>
+
+  <!-- baby sitting -->
+  <circle cx="400" cy="262" r="22" fill="#ffc98b"/>
+  <rect x="374" y="286" width="52" height="54" rx="22" fill="#7fd1c7"/>
+  <path d="M422 300 L452 290" stroke="#7fd1c7" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="456" cy="289" r="6" fill="#ffc98b"/>
+
+  <!-- ball -->
+  <circle cx="640" cy="310" r="30" fill="#f5a3b8"/>
+  <path d="M612 300 Q640 320 668 300" stroke="#080f1d" stroke-width="3" fill="none"/>
+  <path d="M640 280 Q628 310 640 340" stroke="#080f1d" stroke-width="3" fill="none"/>
+
+  <!-- gaze lines -->
+  <path d="M196 166 Q420 150 610 292" stroke="#b9a4ff" stroke-width="2.5" fill="none" stroke-dasharray="6 7"/>
+  <path d="M420 256 Q520 250 612 304" stroke="#7fd1c7" stroke-width="2.5" fill="none" stroke-dasharray="6 7"/>
+
+  <!-- speech bubble -->
+  <rect x="226" y="96" width="150" height="44" rx="16" fill="#080f1d" stroke="#ffc98b" stroke-width="2"/>
+  <path d="M236 138 L212 156 L256 140" fill="#080f1d" stroke="#ffc98b" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="234" y="134" width="30" height="5" fill="#080f1d"/>
+  <text x="301" y="124" font-size="17" font-weight="700" fill="#ffc98b" text-anchor="middle">Це м'ячик!</text>
+
+  <!-- labels -->
+  <text x="470" y="178" font-size="15" fill="#b9a4ff">погляд дорослого</text>
+  <text x="474" y="328" font-size="15" fill="#7fd1c7">погляд дитини</text>
+  <text x="640" y="386" font-size="15" fill="#9fb0cc" text-anchor="middle">спільний предмет</text>
+</svg>

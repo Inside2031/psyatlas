@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="Чотири стилі виховання">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="#080f1d"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="455" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Стилі виховання: два виміри</text>
+<rect x="140" y="58" width="310" height="150" rx="16" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+<text x="164" y="100" font-size="21" font-weight="700" fill="#ffc98b">Авторитарний</text>
+<text x="164" y="134" font-size="16" fill="#e8eef9">суворі правила, мало тепла</text>
+<text x="164" y="162" font-size="15" fill="#9fb0cc">діти: страх або бунт</text>
+<rect x="460" y="58" width="310" height="150" rx="16" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+<text x="484" y="100" font-size="21" font-weight="700" fill="#7fd1c7">Авторитетний</text>
+<text x="484" y="134" font-size="16" fill="#e8eef9">тепло + пояснені правила</text>
+<text x="484" y="162" font-size="15" fill="#9fb0cc">діти: вміють домовлятися</text>
+<rect x="140" y="218" width="310" height="150" rx="16" fill="#0d172a" stroke="#f5a3b8" stroke-width="2"/>
+<text x="164" y="260" font-size="21" font-weight="700" fill="#f5a3b8">Байдужий</text>
+<text x="164" y="294" font-size="16" fill="#e8eef9">мало тепла і мало правил</text>
+<text x="164" y="322" font-size="15" fill="#9fb0cc">діти: бракує орієнтирів</text>
+<text x="164" y="350" font-size="15" font-style="italic" fill="#9fb0cc">додали Маккобі й Мартін</text>
+<rect x="460" y="218" width="310" height="150" rx="16" fill="#0d172a" stroke="#b9a4ff" stroke-width="2"/>
+<text x="484" y="260" font-size="21" font-weight="700" fill="#b9a4ff">Поблажливий</text>
+<text x="484" y="294" font-size="16" fill="#e8eef9">багато тепла, мало правил</text>
+<text x="484" y="322" font-size="15" fill="#9fb0cc">діти: важко з компромісом</text>
+<line x1="110" y1="368" x2="110" y2="66" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ah)"/>
+<text x="60" y="213" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9" transform="rotate(-90 60 213)">Вимоги і структура</text>
+<text x="100" y="84" text-anchor="end" font-size="15" fill="#9fb0cc">високі</text>
+<text x="100" y="372" text-anchor="end" font-size="15" fill="#9fb0cc">низькі</text>
+<line x1="140" y1="394" x2="766" y2="394" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ah)"/>
+<text x="455" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#e8eef9">Теплота батьків</text>
+<text x="140" y="424" font-size="15" fill="#9fb0cc">низька</text>
+<text x="770" y="424" text-anchor="end" font-size="15" fill="#9fb0cc">висока</text>
+</g></svg>

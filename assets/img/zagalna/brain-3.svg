@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="460" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Поділ нервової системи</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">від загального до окремого</text>
+<path d="M400 146 L205 180" stroke="#26395c" stroke-width="2.5"/>
+<path d="M400 146 L595 180" stroke="#26395c" stroke-width="2.5"/>
+<path d="M205 240 L115 270" stroke="#26395c" stroke-width="2.5"/>
+<path d="M205 240 L295 270" stroke="#26395c" stroke-width="2.5"/>
+<path d="M595 240 L505 270" stroke="#26395c" stroke-width="2.5"/>
+<path d="M595 240 L685 270" stroke="#26395c" stroke-width="2.5"/>
+<path d="M685 330 L505 370" stroke="#26395c" stroke-width="2.5"/>
+<path d="M685 330 L685 370" stroke="#26395c" stroke-width="2.5"/>
+<rect x="290" y="96" width="220" height="50" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="400.0" y="127.0" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Нервова система</text>
+<rect x="80" y="180" width="250" height="60" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="205.0" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Центральна</text>
+<text x="205.0" y="228" font-size="15" fill="#9fb0cc" text-anchor="middle">головний і спинний мозок</text>
+<rect x="470" y="180" width="250" height="60" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="595.0" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Периферична</text>
+<text x="595.0" y="228" font-size="15" fill="#9fb0cc" text-anchor="middle">нерви по всьому тілу</text>
+<rect x="40" y="270" width="150" height="60" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="115.0" y="296" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Головний</text>
+<text x="115.0" y="318" font-size="15" fill="#9fb0cc" text-anchor="middle">мозок</text>
+<rect x="220" y="270" width="150" height="60" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="295.0" y="296" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Спинний</text>
+<text x="295.0" y="318" font-size="15" fill="#9fb0cc" text-anchor="middle">мозок</text>
+<rect x="425" y="270" width="160" height="60" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="505.0" y="296" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Соматична</text>
+<text x="505.0" y="318" font-size="15" fill="#9fb0cc" text-anchor="middle">довільні рухи</text>
+<rect x="605" y="270" width="160" height="60" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="685.0" y="296" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Вегетативна</text>
+<text x="685.0" y="318" font-size="15" fill="#9fb0cc" text-anchor="middle">органи, залози</text>
+<rect x="420" y="370" width="170" height="62" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="505.0" y="396" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Симпатична</text>
+<text x="505.0" y="418" font-size="15" fill="#9fb0cc" text-anchor="middle">«бий або тікай»</text>
+<rect x="600" y="370" width="170" height="62" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="685.0" y="396" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Парасимпатична</text>
+<text x="685.0" y="418" font-size="15" fill="#9fb0cc" text-anchor="middle">відпочинок</text>
+<text x="40" y="400" font-size="15" fill="#9fb0cc" text-anchor="start">гомеостаз =</text>
+<text x="40" y="422" font-size="15" fill="#9fb0cc" text-anchor="start">баланс «газу» і «гальма»</text>
+</svg>

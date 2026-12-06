@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#ffc98b"/>
+    </marker>
+    <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7fd1c7"/>
+    </marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Кореляція чи причина?</text>
+
+  <!-- left: correlation -->
+  <rect x="24" y="62" width="368" height="352" rx="18" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="208" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#f5a3b8">Кореляційне дослідження</text>
+  <rect x="44" y="250" width="140" height="60" rx="14" fill="#8fb3ff" fill-opacity="0.22" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="114" y="276" text-anchor="middle" font-size="15" fill="#e8eef9">насильство</text>
+  <text x="114" y="296" text-anchor="middle" font-size="15" fill="#e8eef9">на екрані</text>
+  <rect x="232" y="250" width="140" height="60" rx="14" fill="#8fb3ff" fill-opacity="0.22" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="302" y="285" text-anchor="middle" font-size="15" fill="#e8eef9">агресія</text>
+  <line x1="188" y1="280" x2="228" y2="280" stroke="#9fb0cc" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <text x="208" y="270" text-anchor="middle" font-size="18" font-weight="700" fill="#9fb0cc">?</text>
+  <rect x="118" y="126" width="180" height="60" rx="14" fill="#ffc98b" fill-opacity="0.2" stroke="#ffc98b" stroke-width="2"/>
+  <text x="208" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#ffc98b">третя змінна:</text>
+  <text x="208" y="172" text-anchor="middle" font-size="15" fill="#e8eef9">сувора дисципліна</text>
+  <line x1="170" y1="188" x2="128" y2="244" stroke="#ffc98b" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="246" y1="188" x2="288" y2="244" stroke="#ffc98b" stroke-width="2.5" marker-end="url(#ar)"/>
+  <text x="208" y="348" text-anchor="middle" font-size="15" fill="#e8eef9">Зв'язок є, але причину</text>
+  <text x="208" y="370" text-anchor="middle" font-size="15" fill="#e8eef9">визначити не можна</text>
+
+  <!-- right: experiment -->
+  <rect x="408" y="62" width="368" height="352" rx="18" fill="#0d172a" stroke="#2f4572" stroke-width="2"/>
+  <text x="592" y="94" text-anchor="middle" font-size="18" font-weight="700" fill="#7fd1c7">Експеримент</text>
+  <g fill="#b9a4ff">
+    <circle cx="552" cy="140" r="9"/><circle cx="574" cy="140" r="9"/><circle cx="596" cy="140" r="9"/><circle cx="618" cy="140" r="9"/><circle cx="640" cy="140" r="9"/>
+  </g>
+  <text x="592" y="174" text-anchor="middle" font-size="15" fill="#9fb0cc">випадковий розподіл</text>
+  <line x1="560" y1="184" x2="500" y2="222" stroke="#7fd1c7" stroke-width="2.5" marker-end="url(#am)"/>
+  <line x1="624" y1="184" x2="684" y2="222" stroke="#7fd1c7" stroke-width="2.5" marker-end="url(#am)"/>
+  <rect x="428" y="228" width="156" height="72" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="506" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#e8eef9">експериментальна</text>
+  <text x="506" y="280" text-anchor="middle" font-size="15" fill="#e8eef9">є втручання</text>
+  <rect x="600" y="228" width="156" height="72" rx="14" fill="#2f4572" fill-opacity="0.5" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="678" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#e8eef9">контрольна</text>
+  <text x="678" y="280" text-anchor="middle" font-size="15" fill="#e8eef9">без втручання</text>
+  <text x="592" y="348" text-anchor="middle" font-size="15" fill="#e8eef9">Групи однакові в усьому,</text>
+  <text x="592" y="370" text-anchor="middle" font-size="15" fill="#e8eef9">крім умови, — різниця = причина</text>
+</svg>

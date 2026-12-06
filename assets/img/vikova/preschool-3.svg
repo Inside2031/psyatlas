@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Тест із зефіркою: як змінювалися висновки">
+<rect width="800" height="420" rx="20" fill="#080f1d"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="400" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#e8eef9">Тест із зефіркою: як змінювалися висновки</text>
+<rect x="24" y="58" width="240" height="342" rx="18" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+<rect x="38" y="72" width="212" height="38" rx="19" fill="#ffc98b"/>
+<text x="144" y="97" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">Мішел: класика</text>
+<text x="144" y="152" text-anchor="middle" font-size="30" font-weight="700" fill="#ffc98b">r = 0,57</text>
+<text x="144" y="196" text-anchor="middle" font-size="15" fill="#e8eef9">стенфордський садок</text>
+<text x="144" y="224" text-anchor="middle" font-size="15" fill="#e8eef9">понад 600 дітей у тесті,</text>
+<text x="144" y="252" text-anchor="middle" font-size="15" fill="#e8eef9">у підлітковому віці —</text>
+<text x="144" y="280" text-anchor="middle" font-size="15" fill="#e8eef9">лише десятки</text>
+<text x="144" y="308" text-anchor="middle" font-size="15" fill="#e8eef9">кореляція з тестом</text>
+<text x="144" y="336" text-anchor="middle" font-size="15" fill="#e8eef9">з математики (35 дітей)</text>
+<text x="144" y="364" text-anchor="middle" font-size="15" fill="#e8eef9">без урахування сім'ї</text>
+<rect x="280" y="58" width="240" height="342" rx="18" fill="#0d172a" stroke="#8fb3ff" stroke-width="2"/>
+<rect x="294" y="72" width="212" height="38" rx="19" fill="#8fb3ff"/>
+<text x="400" y="97" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">Воттс і колеги, 2018</text>
+<text x="400" y="152" text-anchor="middle" font-size="30" font-weight="700" fill="#8fb3ff">918 дітей</text>
+<text x="400" y="196" text-anchor="middle" font-size="15" fill="#e8eef9">10 міст США, тест у 4,5 р.</text>
+<text x="400" y="224" text-anchor="middle" font-size="15" fill="#e8eef9">зв'язок з успішністю</text>
+<text x="400" y="252" text-anchor="middle" font-size="15" fill="#e8eef9">удвічі слабший</text>
+<text x="400" y="280" text-anchor="middle" font-size="15" fill="#e8eef9">з урахуванням сім'ї —</text>
+<text x="400" y="308" text-anchor="middle" font-size="15" fill="#e8eef9">ще на 2/3 менший</text>
+<text x="400" y="336" text-anchor="middle" font-size="15" fill="#e8eef9">головне — дочекатися</text>
+<text x="400" y="364" text-anchor="middle" font-size="15" fill="#e8eef9">хоча б 20 секунд</text>
+<rect x="536" y="58" width="240" height="342" rx="18" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
+<rect x="550" y="72" width="212" height="38" rx="19" fill="#7fd1c7"/>
+<text x="656" y="97" text-anchor="middle" font-size="16" font-weight="700" fill="#080f1d">Кідд і колеги, 2013</text>
+<text x="656" y="152" text-anchor="middle" font-size="30" font-weight="700" fill="#7fd1c7">28 дітей</text>
+<text x="656" y="196" text-anchor="middle" font-size="15" fill="#e8eef9">≈ 4,5 року</text>
+<text x="656" y="224" text-anchor="middle" font-size="15" fill="#e8eef9">дорослий надійний →</text>
+<text x="656" y="252" text-anchor="middle" font-size="15" fill="#e8eef9">діти чекають довше</text>
+<text x="656" y="280" text-anchor="middle" font-size="15" fill="#e8eef9">очікування залежить</text>
+<text x="656" y="308" text-anchor="middle" font-size="15" fill="#e8eef9">і від самоконтролю,</text>
+<text x="656" y="336" text-anchor="middle" font-size="15" fill="#e8eef9">і від довіри до того,</text>
+<text x="656" y="364" text-anchor="middle" font-size="15" fill="#e8eef9">що обіцянку виконають</text>
+</g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="480" rx="20" fill="url(#bg)"/>
+<text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Частки кори і головні відділи</text>
+<text x="40" y="70" font-size="15" fill="#9fb0cc">вигляд збоку, обличчя ліворуч</text>
+<path d="M455 345 L495 345 L488 455 L462 455 Z" fill="#b9a4ff" fill-opacity="0.3" stroke="#b9a4ff" stroke-width="2"/>
+<path d="M215 285 C140 290 100 220 130 160 C160 105 240 78 330 80 L322 228 Z" fill="#8fb3ff" fill-opacity="0.25" stroke="#8fb3ff" stroke-width="2"/>
+<path d="M330 80 C430 78 510 105 545 150 L470 235 L322 228 Z" fill="#7fd1c7" fill-opacity="0.25" stroke="#7fd1c7" stroke-width="2"/>
+<path d="M545 150 C600 180 625 240 600 290 C590 310 575 322 560 330 L470 235 Z" fill="#ffc98b" fill-opacity="0.25" stroke="#ffc98b" stroke-width="2"/>
+<path d="M215 285 L322 228 L470 235 L560 330 C490 362 400 364 330 350 C270 338 230 315 215 285 Z" fill="#f5a3b8" fill-opacity="0.25" stroke="#f5a3b8" stroke-width="2"/>
+<ellipse cx="575" cy="378" rx="66" ry="34" fill="#b9a4ff" fill-opacity="0.3" stroke="#b9a4ff" stroke-width="2"/>
+<text x="215" y="165" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Лобова</text>
+<text x="215" y="187" font-size="15" fill="#9fb0cc" text-anchor="middle">планування,</text>
+<text x="215" y="207" font-size="15" fill="#9fb0cc" text-anchor="middle">рухи, мова</text>
+<text x="430" y="145" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Тім'яна</text>
+<text x="430" y="167" font-size="15" fill="#9fb0cc" text-anchor="middle">дотик, тіло</text>
+<text x="548" y="240" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Потилична</text>
+<text x="548" y="262" font-size="15" fill="#9fb0cc" text-anchor="middle">зір</text>
+<text x="400" y="290" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Скронева</text>
+<text x="400" y="312" font-size="15" fill="#9fb0cc" text-anchor="middle">слух, пам'ять</text>
+<text x="575" y="384" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Мозочок</text>
+<path d="M490 430 L640 440" stroke="#26395c" stroke-width="2"/>
+<text x="648" y="445" font-size="15" fill="#e8eef9" text-anchor="start">стовбур мозку</text>
+<text x="648" y="465" font-size="15" fill="#9fb0cc" text-anchor="start">дихання, серце</text>
+<path d="M640 378 L700 300" stroke="#26395c" stroke-width="2"/>
+<text x="700" y="278" font-size="15" fill="#9fb0cc" text-anchor="middle">рівновага,</text>
+<text x="700" y="296" font-size="15" fill="#9fb0cc" text-anchor="middle">координація</text>
+<circle cx="262" cy="242" r="8" fill="#ffc98b"/>
+<path d="M256 248 L140 392" stroke="#26395c" stroke-width="2"/>
+<text x="40" y="412" font-size="15" fill="#ffc98b" text-anchor="start">зона Брока — вимова</text>
+<circle cx="495" cy="292" r="8" fill="#ffc98b"/>
+<path d="M489 298 L300 432" stroke="#26395c" stroke-width="2"/>
+<text x="40" y="446" font-size="15" fill="#ffc98b" text-anchor="start">зона Верніке — розуміння мови</text>
+<text x="40" y="140" font-size="15" fill="#9fb0cc" text-anchor="start">← перед</text>
+</svg>

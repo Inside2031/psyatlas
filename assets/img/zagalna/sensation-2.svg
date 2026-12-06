@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Будова ока</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">кришталик фокусує світло на центральній ямці сітківки</text>
+
+  <!-- light rays -->
+  <line x1="30" y1="200" x2="175" y2="225" stroke="#ffc98b" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="30" y1="270" x2="175" y2="245" stroke="#ffc98b" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="175" y1="225" x2="392" y2="250" stroke="#ffc98b" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="175" y1="245" x2="392" y2="250" stroke="#ffc98b" stroke-width="2" stroke-opacity="0.8"/>
+
+  <!-- eyeball -->
+  <circle cx="260" cy="250" r="140" fill="#8fb3ff" fill-opacity="0.10" stroke="#8fb3ff" stroke-width="2"/>
+  <!-- cornea -->
+  <path d="M142 186 Q 92 250 142 314" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <!-- iris -->
+  <line x1="152" y1="196" x2="152" y2="230" stroke="#b9a4ff" stroke-width="6" stroke-linecap="round"/>
+  <line x1="152" y1="270" x2="152" y2="304" stroke="#b9a4ff" stroke-width="6" stroke-linecap="round"/>
+  <!-- lens -->
+  <ellipse cx="176" cy="250" rx="16" ry="40" fill="#b9a4ff" fill-opacity="0.25" stroke="#b9a4ff" stroke-width="2"/>
+  <!-- retina: arc on the back -->
+  <path d="M330 129 A 140 140 0 0 1 330 371" fill="none" stroke="#7fd1c7" stroke-width="6" stroke-linecap="round"/>
+  <!-- fovea -->
+  <circle cx="400" cy="250" r="6" fill="#ffc98b"/>
+  <!-- optic nerve -->
+  <path d="M384 300 L 468 336 L 458 360 L 376 318 Z" fill="#f5a3b8" fill-opacity="0.25" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="382" cy="309" r="5" fill="#f5a3b8"/>
+
+  <!-- labels -->
+  <line x1="88" y1="150" x2="118" y2="200" stroke="#26395c" stroke-width="2"/>
+  <text x="40" y="142" font-size="15" fill="#e8eef9">рогівка</text>
+  <line x1="88" y1="356" x2="150" y2="300" stroke="#26395c" stroke-width="2"/>
+  <text x="40" y="374" font-size="15" fill="#e8eef9">райдужка</text>
+  <text x="40" y="393" font-size="15" fill="#9fb0cc">і зіниця</text>
+  <line x1="176" y1="292" x2="196" y2="400" stroke="#26395c" stroke-width="2"/>
+  <text x="196" y="418" font-size="15" fill="#e8eef9" text-anchor="middle">кришталик</text>
+  <line x1="352" y1="140" x2="372" y2="108" stroke="#26395c" stroke-width="2"/>
+  <text x="372" y="102" font-size="15" fill="#7fd1c7">сітківка</text>
+  <text x="412" y="232" font-size="15" fill="#ffc98b">центральна</text>
+  <text x="412" y="251" font-size="15" fill="#ffc98b">ямка</text>
+  <text x="300" y="302" font-size="15" fill="#f5a3b8" text-anchor="end">сліпа пляма</text>
+  <line x1="304" y1="298" x2="376" y2="308" stroke="#26395c" stroke-width="2"/>
+  <text x="468" y="388" font-size="15" fill="#f5a3b8" text-anchor="end">зоровий нерв</text>
+
+  <!-- cards -->
+  <rect x="530" y="96" width="236" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="548" y="124" font-size="18" font-weight="700" fill="#e8eef9">Колбочки</text>
+  <text x="548" y="148" font-size="15" fill="#ffc98b">≈ 4,5 млн</text>
+  <text x="548" y="172" font-size="15" fill="#e8eef9">у центральній ямці</text>
+  <text x="548" y="194" font-size="15" fill="#e8eef9">колір і чіткість</text>
+  <text x="548" y="216" font-size="15" fill="#9fb0cc">яскраве світло</text>
+
+  <rect x="530" y="262" width="236" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="548" y="290" font-size="18" font-weight="700" fill="#e8eef9">Палички</text>
+  <text x="548" y="314" font-size="15" fill="#7fd1c7">≈ 91 млн</text>
+  <text x="548" y="338" font-size="15" fill="#e8eef9">на периферії сітківки</text>
+  <text x="548" y="360" font-size="15" fill="#e8eef9">сутінки і рух</text>
+  <text x="548" y="382" font-size="15" fill="#9fb0cc">без кольору</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#e8eef9">Коли діяв чинник — така й можлива шкода</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">Тижні від останньої менструації (акушерський рахунок)</text>
+
+  <!-- timeline -->
+  <line x1="30" y1="100" x2="760" y2="100" stroke="#2f4572" stroke-width="3"/>
+  <path d="M760 93 L774 100 L760 107 Z" fill="#2f4572"/>
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <text x="139" y="92" fill="#f5a3b8">3–4 тиж.</text>
+    <text x="400" y="92" fill="#ffc98b">до ~14 тиж.</text>
+    <text x="661" y="92" fill="#8fb3ff">14–40 тиж.</text>
+  </g>
+
+  <!-- card 1 -->
+  <rect x="24" y="116" width="230" height="250" rx="16" fill="#0d172a"/>
+  <rect x="24" y="116" width="230" height="8" rx="4" fill="#f5a3b8"/>
+  <text x="139" y="154" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">«Усе або нічого»</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="139" y="188">Зародок ще не має</text>
+    <text x="139" y="210">спільного кровообігу</text>
+    <text x="139" y="232">з матір'ю.</text>
+    <text x="139" y="266">Сильний вплив —</text>
+    <text x="139" y="288">викидень, слабкий —</text>
+    <text x="139" y="310">без наслідків.</text>
+  </g>
+  <text x="139" y="344" font-size="15" fill="#9fb0cc" text-anchor="middle">є винятки</text>
+
+  <!-- card 2 -->
+  <rect x="270" y="116" width="260" height="250" rx="16" fill="#0d172a" stroke="#ffc98b" stroke-width="2"/>
+  <rect x="270" y="116" width="260" height="8" rx="4" fill="#ffc98b"/>
+  <text x="400" y="154" font-size="17" font-weight="700" fill="#ffc98b" text-anchor="middle">Формуються органи</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="400" y="188">Серце, руки, ноги,</text>
+    <text x="400" y="210">губи, піднебіння.</text>
+    <text x="400" y="244">Найвищий ризик</text>
+    <text x="400" y="266">вад будови.</text>
+  </g>
+  <g font-size="15" fill="#9fb0cc" text-anchor="middle">
+    <text x="400" y="310">Приклад: губа формується</text>
+    <text x="400" y="332">приблизно на 6–9 тижні</text>
+  </g>
+
+  <!-- card 3 -->
+  <rect x="546" y="116" width="230" height="250" rx="16" fill="#0d172a"/>
+  <rect x="546" y="116" width="230" height="8" rx="4" fill="#8fb3ff"/>
+  <text x="661" y="154" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Ріст і робота органів</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="661" y="188">Будова вже є, але</text>
+    <text x="661" y="210">може порушитися</text>
+    <text x="661" y="232">робота органа</text>
+    <text x="661" y="254">(наприклад, слух),</text>
+    <text x="661" y="276">ріст плода або</text>
+    <text x="661" y="298">термін пологів.</text>
+  </g>
+
+  <!-- brain banner -->
+  <rect x="24" y="378" width="752" height="28" rx="14" fill="#b9a4ff" opacity="0.25"/>
+  <text x="400" y="397" font-size="15" fill="#e8eef9" text-anchor="middle">Мозок і нервова система вразливі протягом усієї вагітності</text>
+</svg>

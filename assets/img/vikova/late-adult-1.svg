@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1222"/>
+      <stop offset="1" stop-color="#060b15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+
+  <text x="400" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#e8eef9">Мислення в пізній дорослості</text>
+
+  <!-- left column: declines -->
+  <rect x="40" y="66" width="340" height="320" rx="18" fill="#080f1d" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="82" cy="104" r="18" fill="#f5a3b8"/>
+  <path d="M82 94 L82 113 M74 106 L82 114 L90 106" stroke="#080f1d" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="111" font-size="19" font-weight="700" fill="#f5a3b8">Слабшає</text>
+
+  <g font-size="16" fill="#e8eef9">
+    <rect x="64" y="140" width="292" height="44" rx="12" fill="#f5a3b8" fill-opacity="0.12"/>
+    <text x="82" y="168">Швидкість мислення</text>
+    <rect x="64" y="196" width="292" height="44" rx="12" fill="#f5a3b8" fill-opacity="0.12"/>
+    <text x="82" y="224">Робоча пам'ять</text>
+    <rect x="64" y="252" width="292" height="44" rx="12" fill="#f5a3b8" fill-opacity="0.12"/>
+    <text x="82" y="280">Пам'ять на події</text>
+    <rect x="64" y="308" width="292" height="44" rx="12" fill="#f5a3b8" fill-opacity="0.12"/>
+    <text x="82" y="336">Швидкий пошук слів</text>
+  </g>
+
+  <!-- right column: kept -->
+  <rect x="420" y="66" width="340" height="320" rx="18" fill="#080f1d" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="462" cy="104" r="18" fill="#7fd1c7"/>
+  <path d="M453 105 L460 112 L472 97" stroke="#080f1d" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="492" y="111" font-size="19" font-weight="700" fill="#7fd1c7">Зберігається</text>
+
+  <g font-size="16" fill="#e8eef9">
+    <rect x="444" y="140" width="292" height="44" rx="12" fill="#7fd1c7" fill-opacity="0.12"/>
+    <text x="462" y="168">Словниковий запас</text>
+    <rect x="444" y="196" width="292" height="44" rx="12" fill="#7fd1c7" fill-opacity="0.12"/>
+    <text x="462" y="224">Знання про світ</text>
+    <rect x="444" y="252" width="292" height="44" rx="12" fill="#7fd1c7" fill-opacity="0.12"/>
+    <text x="462" y="280">Звичні навички</text>
+    <rect x="444" y="308" width="292" height="44" rx="12" fill="#7fd1c7" fill-opacity="0.12"/>
+    <text x="462" y="336">Мудрість (може зростати)</text>
+  </g>
+
+  <text x="400" y="408" text-anchor="middle" font-size="15" fill="#9fb0cc">Звичайні вікові зміни невеликі й мало заважають повсякденню</text>
+</svg>

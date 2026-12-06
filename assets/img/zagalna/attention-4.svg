@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Ефект Струпа</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">назвіть уголос колір фарби, а не прочитане слово</text>
+
+  <!-- congruent -->
+  <rect x="40" y="90" width="340" height="190" rx="14" fill="#7fd1c7" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="210" y="118" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Збігається — легко</text>
+  <g font-size="22" font-weight="800" text-anchor="middle">
+    <text x="130" y="168" fill="#ff8a8a">ЧЕРВОНИЙ</text>
+    <text x="290" y="168" fill="#8fb3ff">СИНІЙ</text>
+    <text x="130" y="218" fill="#7fd1c7">ЗЕЛЕНИЙ</text>
+    <text x="290" y="218" fill="#ffd36b">ЖОВТИЙ</text>
+  </g>
+  <text x="210" y="260" font-size="15" fill="#9fb0cc" text-anchor="middle">слово і фарба підказують те саме</text>
+
+  <!-- incongruent -->
+  <rect x="420" y="90" width="340" height="190" rx="14" fill="#f5a3b8" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="590" y="118" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Не збігається — важко</text>
+  <g font-size="22" font-weight="800" text-anchor="middle">
+    <text x="510" y="168" fill="#7fd1c7">ЧЕРВОНИЙ</text>
+    <text x="670" y="168" fill="#ffd36b">СИНІЙ</text>
+    <text x="510" y="218" fill="#ff8a8a">ЗЕЛЕНИЙ</text>
+    <text x="670" y="218" fill="#8fb3ff">ЖОВТИЙ</text>
+  </g>
+  <text x="590" y="260" font-size="15" fill="#9fb0cc" text-anchor="middle">читання «вистрибує» і заважає</text>
+
+  <!-- processing comparison -->
+  <rect x="40" y="300" width="340" height="130" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="58" y="328" font-size="17" font-weight="700" fill="#e8eef9">Автоматична обробка</text>
+  <text x="58" y="352" font-size="15" fill="#e8eef9">читання у дорослого</text>
+  <text x="58" y="376" font-size="15" fill="#9fb0cc">швидка, без зусиль,</text>
+  <text x="58" y="398" font-size="15" fill="#9fb0cc">важко зупинити</text>
+
+  <rect x="420" y="300" width="340" height="130" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="438" y="328" font-size="17" font-weight="700" fill="#e8eef9">Контрольована обробка</text>
+  <text x="438" y="352" font-size="15" fill="#e8eef9">називання кольору фарби</text>
+  <text x="438" y="376" font-size="15" fill="#9fb0cc">повільніша, потребує уваги</text>
+  <text x="438" y="398" font-size="15" fill="#9fb0cc">і гальмівного контролю</text>
+</svg>
