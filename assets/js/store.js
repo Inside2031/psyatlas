@@ -1,5 +1,6 @@
 /* PsyAtlas — local storage: highlights, reading/quiz progress, settings.
-   Everything stays in the browser (localStorage); nothing is sent anywhere. */
+   Everything lives in the browser (localStorage). If the reader signs in (account.js), the same data is also
+   copied to their account; psy.sync keeps a change time per part so two devices can be merged. */
 window.PSY = window.PSY || {};
 (function () {
   function load(key, def) {
@@ -7,6 +8,14 @@ window.PSY = window.PSY || {};
   }
   function save(key, val) {
     try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* storage full or blocked */ }
+    if (key !== "psy.sync") document.dispatchEvent(new CustomEvent("psy:saved", { detail: { key: key } }));
+  }
+  /* change times for merging with the account copy: highlights per article, markers, settings, progress reset */
+  var SY = load("psy.sync", {});
+  function stamp(part, aid) {
+    SY.hl = SY.hl || {};
+    if (part === "hl") SY.hl[aid] = Date.now(); else SY[part] = Date.now();
+    save("psy.sync", SY);
   }
 
   /* Marker colours: user-editable list [{id, color, name}]; highlights refer to the id. */
@@ -17,15 +26,18 @@ window.PSY = window.PSY || {};
     { id: "pink", color: "#f587af", name: "Запам'ятати" },
     { id: "violet", color: "#b291ff", name: "Питання" }
   ];
-  var M = load("psy.markers", null);
-  if (!Array.isArray(M) || !M.length) {
-    var oldLabels = load("psy.markerLabels", {});   // names renamed in v0.1
-    M = DEFAULT_MARKERS.map(function (m) { return { id: m.id, color: m.color, name: oldLabels[m.id] || m.name }; });
+  function cleanMarkers(raw) {
+    var list = raw;
+    if (!Array.isArray(list) || !list.length) {
+      var oldLabels = load("psy.markerLabels", {});   // names renamed in v0.1
+      list = DEFAULT_MARKERS.map(function (m) { return { id: m.id, color: m.color, name: oldLabels[m.id] || m.name }; });
+    }
+    list = list.filter(function (m) { return m && /^[a-z0-9]{1,24}$/.test(m.id); }).map(function (m) {
+      return { id: m.id, color: /^#[0-9a-f]{6}$/i.test(m.color) ? m.color.toLowerCase() : "#9fb0cc", name: String(m.name || "Без назви").slice(0, 24) };
+    });
+    return list.length ? list : DEFAULT_MARKERS.map(function (m) { return { id: m.id, color: m.color, name: m.name }; });
   }
-  M = M.filter(function (m) { return m && /^[a-z0-9]{1,24}$/.test(m.id); }).map(function (m) {
-    return { id: m.id, color: /^#[0-9a-f]{6}$/i.test(m.color) ? m.color.toLowerCase() : "#9fb0cc", name: String(m.name || "Без назви").slice(0, 24) };
-  });
-  if (!M.length) M = DEFAULT_MARKERS.map(function (m) { return { id: m.id, color: m.color, name: m.name }; });
+  var M = cleanMarkers(load("psy.markers", null));
   PSY.MARKERS = M;
   function hexRgb(hex) {
     var h = String(hex || "").replace("#", "");
@@ -43,7 +55,7 @@ window.PSY = window.PSY || {};
     }).join("\n");
   }
   function saveMarkers() {
-    save("psy.markers", M); markerStyles();
+    save("psy.markers", M); stamp("markers"); markerStyles();
     document.dispatchEvent(new CustomEvent("psy:markers"));
   }
   function find(id) { return M.find(function (x) { return x.id === id; }); }
@@ -86,18 +98,22 @@ window.PSY = window.PSY || {};
     allHighlights: function () { return HL; },
     setHighlights: function (aid, list) {
       if (list.length) HL[aid] = list; else delete HL[aid];
-      save("psy.highlights", HL);
+      save("psy.highlights", HL); stamp("hl", aid);
       document.dispatchEvent(new CustomEvent("psy:highlights", { detail: { aid: aid } }));
     },
     /* change one highlight (e.g. its note) without touching the others */
     updateHighlight: function (aid, id, patch) {
       var h = (HL[aid] || []).find(function (x) { return x.id === id; }); if (!h) return;
       Object.keys(patch).forEach(function (k) { if (patch[k] == null || patch[k] === "") delete h[k]; else h[k] = patch[k]; });
-      save("psy.highlights", HL);
+      save("psy.highlights", HL); stamp("hl", aid);
       document.dispatchEvent(new CustomEvent("psy:highlights", { detail: { aid: aid, note: true } }));
     },
     removeColor: function (c) {
-      Object.keys(HL).forEach(function (k) { HL[k] = HL[k].filter(function (h) { return h.c !== c; }); if (!HL[k].length) delete HL[k]; });
+      Object.keys(HL).forEach(function (k) {
+        var n = HL[k].length; HL[k] = HL[k].filter(function (h) { return h.c !== c; });
+        if (HL[k].length !== n) stamp("hl", k);
+        if (!HL[k].length) delete HL[k];
+      });
       save("psy.highlights", HL);
       document.dispatchEvent(new CustomEvent("psy:highlights", { detail: { all: true } }));
     },
@@ -130,13 +146,26 @@ window.PSY = window.PSY || {};
     },
     quiz: function (key) { return P.quiz[key] || null; },
     readCount: function () { return Object.keys(P.read).length; },
-    reset: function () { P = { read: {}, quiz: {}, last: null, started: {}, pos: {} }; save("psy.progress", P); }
+    reset: function () { P = { read: {}, quiz: {}, last: null, started: {}, pos: {} }; save("psy.progress", P); stamp("reset"); }
   };
 
   /* Reading settings */
   var S = load("psy.settings", {});
   PSY.settings = {
     get: function (k, d) { return S[k] == null ? d : S[k]; },
-    set: function (k, v) { S[k] = v; save("psy.settings", S); }
+    set: function (k, v) { S[k] = v; save("psy.settings", S); stamp("settings"); }
+  };
+
+  /* read everything again from localStorage (after the account copy was merged in) */
+  PSY.store.reload = function () {
+    HL = load("psy.highlights", {});
+    P = load("psy.progress", { read: {}, quiz: {}, last: null });
+    P.read = P.read || {}; P.quiz = P.quiz || {}; P.started = P.started || {}; P.pos = P.pos || {};
+    S = load("psy.settings", {});
+    SY = load("psy.sync", {});
+    var fresh = cleanMarkers(load("psy.markers", null));
+    M.splice.apply(M, [0, M.length].concat(fresh));     // keep the same array (PSY.MARKERS)
+    markerStyles();
+    document.dispatchEvent(new CustomEvent("psy:reloaded"));
   };
 })();

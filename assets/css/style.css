@@ -950,3 +950,33 @@ html[data-theme="light"] .quiz-cta { box-shadow: 0 20px 40px -30px rgba(122, 91,
 }
 .toast { width: max-content; max-width: calc(100vw - 24px); }
 @media (max-width: 600px) { #themeBtn { display: none; } .topbar { gap: 6px; } }
+
+/* ---------- account ---------- */
+.acc-btn { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-weight: 700; font-size: 13.5px; cursor: pointer; flex: none; position: relative; transition: border-color .15s ease; }
+.acc-btn:hover { border-color: var(--accent); }
+.acc-btn.signed { padding: 0 4px; width: 38px; justify-content: center; border-radius: 50%; }
+.avatar { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), var(--violet)); color: var(--accent-ink); font-weight: 800; font-size: 13px; }
+.sync-dot { position: absolute; right: 1px; top: 1px; width: 9px; height: 9px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 2px var(--bg); animation: breathe 1s ease-in-out infinite; }
+.modal-card.acc { width: min(440px, 100%); }
+.modal-head h2 .ico { color: var(--violet); }
+.acc-tabs { margin: 14px 0 6px; }
+.acc-tabs button { flex: 1; }
+.acc-field { display: grid; gap: 6px; margin-top: 12px; font-size: 13px; color: var(--muted); font-weight: 600; }
+.acc-field input { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; font: 15px var(--font-ui); }
+.acc-field input:focus { outline: none; border-color: var(--accent); box-shadow: var(--ring); }
+.primary-btn.wide { width: 100%; justify-content: center; margin-top: 16px; }
+.primary-btn.loading { opacity: .6; pointer-events: none; }
+.link-btn { display: block; margin: 12px auto 0; border: 0; background: none; color: var(--accent); font-weight: 700; font-size: 13.5px; cursor: pointer; }
+.link-btn:hover { text-decoration: underline; }
+.acc-msg { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: rgba(245, 154, 154, .1); color: var(--bad); font-size: 13.5px; line-height: 1.5; }
+.acc-msg.ok { background: rgba(127, 209, 160, .1); color: var(--ok); }
+.acc-help, .acc-privacy { color: var(--muted); font-size: 13px; line-height: 1.55; margin: 12px 0 0; }
+.acc-privacy { font-size: 12px; margin-top: 16px; }
+.acc-who { margin: 10px 0 0; font-weight: 800; font-size: 16px; }
+.acc-state { margin: 10px 0 0; font-size: 13px; color: var(--text-2); }
+.acc-actions { display: grid; gap: 8px; margin-top: 16px; }
+.acc-actions .ghost-btn { justify-content: flex-start; }
+.acc-danger { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line-soft); font-size: 13px; color: var(--muted); }
+.acc-danger summary { cursor: pointer; font-weight: 700; color: var(--bad); }
+.acc-danger p { margin: 8px 0; }
+@media (max-width: 600px) { .acc-btn:not(.signed) { padding: 0 10px; } }
