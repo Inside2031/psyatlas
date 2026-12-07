@@ -106,7 +106,7 @@ window.PSY = window.PSY || {};
       if (sec.soon) return;
       var open = true;
       html += '<div class="nav-sec' + (activeSec === sec.id ? " current" : "") + '">' +
-        '<a class="nav-sec-title' + (route.name === "section" && route.sec === sec.id ? " active" : "") + '" href="#/s/' + sec.id + '">' + tile(sec.icon, "blue", "sm") + '<span>' + esc(sec.title) + '</span></a>';
+        '<a class="nav-sec-title' + (route.name === "section" && route.sec === sec.id ? " active" : "") + '" href="#/s/' + sec.id + '">' + tile(sec.icon, "blue", "sm") + '<span class="nav-sec-name"><b>' + esc(sec.title) + '</b><small>' + sec.groups.length + ' ' + words(sec.groups.length, "тема", "теми", "тем") + ' · ' + sectionEntries(sec.id).length + ' ' + words(sectionEntries(sec.id).length, "стаття", "статті", "статей") + '</small></span></a>';
       if (open) sec.groups.forEach(function (g) {
         var navOpen = PSY.settings.get("navOpen", {}), mine = activeId && INDEX[activeId] && INDEX[activeId].group.id === g.id;
         var groupOpen = mine || !!navOpen[g.id];          // collapsed unless it holds the open article or the reader opened it
