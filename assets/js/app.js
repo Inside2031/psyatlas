@@ -81,6 +81,7 @@ window.PSY = window.PSY || {};
   var GROUP_TONE = { osnovy: "blue", teorii: "violet", dytynstvo: "peach", pidlitky: "rose", doroslist: "mint",
     vstup: "blue", piznannya: "violet", svidomist: "mint", nauchinnya: "peach", motyvatsiya: "rose" };
   function tone(g) { return GROUP_TONE[g && g.id] || "blue"; }
+  PSY.groupTone = tone;
   function safeUrl(u) { return /^https?:\/\//i.test(String(u || "")) ? u : "#"; }
   function plain(html) { var d = document.createElement("div"); d.innerHTML = String(html || "").replace(/<\/(p|li|td|th|h\d|tr|dt|dd|div|blockquote|figcaption|caption)>|<br\s*\/?>/gi, "$& "); return d.textContent.replace(/\s+/g, " "); }
   /* lower case with every apostrophe (ʼ ’ `) as ' — one character for one, so positions stay the same */
@@ -208,6 +209,13 @@ window.PSY = window.PSY || {};
       '<div class="tests-stats"><span><b>' + played + '</b> з ' + gList.length + ' ігор зіграно</span></div></div>' +
       '<span class="primary-btn">До ігор' + PSY.icon("arrowRight") + '</span></a>';
 
+    if (PSY.Visual && PSY.Demos && PSY.vis) {
+      html += '<h2 class="section-h">Наочно</h2><div class="g-grid vis-home">' +
+        visCard("#/timeline", "timeline", "blue", "Стрічка історії", PSY.vis.timeline.length + " подій — від давніх греків до наших днів: школи, відкриття, знамениті досліди.") +
+        visCard("#/people", "people", "violet", "Учені", PSY.vis.people.length + " карток: роки життя, головна ідея і статті, де про вченого йдеться.") +
+        visCard("#/map", "circles", "mint", "Карта понять", "Як статті пов'язані спільними термінами. Натисніть на статтю — побачите її зв'язки.") +
+        visCard("#/demos", "eye", "peach", "Демонстрації", PSY.Demos.list.length + " явищ сприйняття, уваги й пам'яті, які можна побачити на собі.") + '</div>';
+    }
     html += '<h2 class="section-h">Розділи</h2><div class="sec-grid">';
     PSY.sections.forEach(function (sec) {
       if (sec.soon) {
@@ -223,6 +231,9 @@ window.PSY = window.PSY || {};
     view.innerHTML = html;
     var heroImg = $(".hero-art img");
     if (heroImg) heroImg.addEventListener("error", function () { heroImg.parentNode.remove(); });
+  }
+  function visCard(href, icon, t, h, p) {
+    return '<a class="g-card" href="' + href + '"><div class="g-card-top">' + tile(icon, t) + '</div><h3>' + h + '</h3><p>' + esc(p) + '</p></a>';
   }
   function feature(icon, t, h, p) {
     return '<div class="feature">' + tile(icon, t) + '<h3>' + h + '</h3><p>' + p + '</p></div>';
@@ -280,6 +291,7 @@ window.PSY = window.PSY || {};
       '<span>' + PSY.icon("quiz") + (a.quiz || []).length + ' ' + words((a.quiz || []).length, "питання", "питання", "питань") + ' у тесті' + (q ? ' · найкраще ' + q.best + '%' : '') + '</span></div>' +
       '</header>' + hint +
       '<div class="article-body" id="articleBody">' + a.body + '</div>' +
+      (PSY.Visual ? PSY.Visual.articleBlock(id) : '') +
       '<section class="quiz-cta">' + tile("quiz", "violet", "lg") + '<div><h2>Перевірте себе</h2><p>' + (a.quiz || []).length + ' ' + words((a.quiz || []).length, "питання", "питання", "питань") + ' за цією статтею з поясненнями до кожної відповіді.' + (q ? ' Ваш найкращий результат: <b>' + q.best + '%</b>.' : '') + '</p></div>' +
       '<a class="primary-btn" href="#/q/' + e.section.id + '/' + id + '">Пройти тест' + PSY.icon("arrowRight") + '</a></section>' +
       '<section class="sources" id="sources"><h2>' + PSY.icon("link") + 'Джерела</h2><ol>' +
@@ -500,6 +512,7 @@ window.PSY = window.PSY || {};
       aboutBlock("user", "violet", "Обліковий запис", "<p>Кнопка <b>«Увійти»</b> вгорі дозволяє зареєструватися поштою й паролем. Тоді виділення, примітки, кольори, прочитані статті й результати тестів зберігаються в обліковому записі, і ви бачите той самий прогрес на телефоні, планшеті й комп'ютері. Без входу все працює як раніше, але прогрес зберігається лише в цьому браузері.</p>") +
       aboutBlock("mask", "violet", "Психологічні тести", "<p>У розділі <a href=\"#/ptests\">«Психологічні тести»</a> зібрані лише науково перевірені опитувальники, які можна вільно використовувати: «Велика п\'ятірка» (IPIP), тип темпераменту за схемою Айзенка, шкала самооцінки Розенберга, шкала задоволеності життям Дінера. Біля кожного — опис, джерела й обмеження. Тести не ставлять діагнозів.</p>") +
       aboutBlock("gamepad", "rose", "Ігри", "<p>Розділ <a href=\"#/games\">«Ігри»</a> — короткі вправи на увагу, пам\'ять, реакцію і самоконтроль на основі класичних психологічних завдань (ефект Струпа, таблиця Шульте, блоки Корсі, 2-back та інші). Сайт запам\'ятовує ваш найкращий результат у кожній.</p>") +
+      aboutBlock("eye", "peach", "Наочно", "<p><a href=\"#/timeline\">«Стрічка історії»</a> показує головні події психології від давнини до наших днів. <a href=\"#/people\">«Учені»</a> — картки найвідоміших дослідників: роки життя, головна ідея і статті сайту, де про них ідеться. <a href=\"#/map\">«Карта понять»</a> з\'єднує статті, в яких пояснюються ті самі терміни. <a href=\"#/demos\">«Демонстрації»</a> дають побачити на собі ілюзії, сліпу пляму, сліпоту до змін і хитрощі пам\'яті. Під кожною статтею є блок «Наочно» з ученими й демонстраціями до неї.</p>") +
       aboutBlock("note", "peach", "Примітки", "<p>У вижимці під кожним виділеним фрагментом є кнопка <b>«Додати примітку»</b>: запишіть свою думку, питання чи приклад. Примітка зберігається разом із виділенням, потрапляє в копію вижимки, а в тексті статті видна, якщо навести курсор на виділення.</p>") +
       aboutBlock("focus", "blue", "Режим читання і тема", "<p>Кнопка з рамкою справа вгорі ховає все зайве й залишає лише текст статті; вийти — тією ж кнопкою або клавішею Esc. Кнопка з сонцем / місяцем перемикає денну і нічну тему.</p>") +
       aboutBlock("link", "blue", "Джерела", "<p>Тексти переказані простими словами на основі перевірених джерел: підручників OpenStax, наукових оглядів у базі NCBI/PubMed, матеріалів ВООЗ, CDC, NIH, Американської психологічної асоціації та енциклопедії Britannica. Номер у квадратних дужках веде до джерела внизу статті.</p>") +
@@ -534,6 +547,12 @@ window.PSY = window.PSY || {};
     if (p[0] === "glossary") return { name: "glossary", t: qs.t };
     if (p[0] === "summary") return { name: "summary" };
     if (p[0] === "about") return { name: "about" };
+    if (p[0] === "timeline") return { name: "timeline" };
+    if (p[0] === "people") return { name: "people" };
+    if (p[0] === "person") return { name: "person", id: p[1] };
+    if (p[0] === "map") return { name: "map", a: qs.a, t: qs.t };
+    if (p[0] === "demos") return { name: "demos" };
+    if (p[0] === "demo") return { name: "demo", id: p[1] };
     return { name: "404" };
   }
   var currentRoute = null, currentHash = null, lastArticle = null, skipRestore = false;
@@ -550,7 +569,7 @@ window.PSY = window.PSY || {};
     if (prev && prev.name === "article" && r.name !== "article" && INDEX[prev.aid]) lastArticle = { aid: prev.aid, hash: "#/a/" + INDEX[prev.aid].section.id + "/" + prev.aid };
     if (restoreCancel) { restoreCancel(); restoreCancel = null; restoring = false; }
     currentRoute = r;
-    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop();
+    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop(); if (PSY.Demos) PSY.Demos.stop();
     if (sBox) sBox.hidden = true;
     closeSidebar();
     document.body.dataset.route = r.name;
@@ -579,6 +598,23 @@ window.PSY = window.PSY || {};
       case "glossary": pageGlossary(r.t); break;
       case "summary": pageSummary(); break;
       case "about": pageAbout(); break;
+      case "timeline": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Стрічка історії" }]); PSY.Visual.renderTimeline(view); break;
+      case "people": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Учені" }]); PSY.Visual.renderPeople(view); break;
+      case "person":
+        var pp = PSY.Visual.person(r.id);
+        if (!pp) { pageNotFound(); break; }
+        renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Учені", href: "#/people" }, { t: pp.name }]);
+        PSY.Visual.renderPerson(view, r.id); break;
+      case "map":
+        var mA = r.a && INDEX[r.a] ? INDEX[r.a].meta.title : null, mT = !mA && r.t && PSY.glossaryData && PSY.glossaryData[r.t] ? PSY.glossaryData[r.t].term : null;
+        renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Карта понять", href: "#/map" }].concat(mA || mT ? [{ t: mA || mT }] : []));
+        PSY.Visual.renderMap(view, r.a, r.t); break;
+      case "demos": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Демонстрації" }]); PSY.Demos.renderList(view); break;
+      case "demo":
+        var dm = PSY.Demos.list.find(function (x) { return x.id === r.id; });
+        if (!dm) { pageNotFound(); break; }
+        renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Демонстрації", href: "#/demos" }, { t: dm.title }]);
+        PSY.Demos.renderDemo(view, r.id); break;
       default: pageNotFound();
     }
   }
@@ -1056,7 +1092,7 @@ window.PSY = window.PSY || {};
     if (!sIndex) buildSearch();
     var v = lowA(sInput.value.trim().replace(/\s+/g, " "));
     if (v.length < 2) { sBox.hidden = true; return; }
-    var arts = [], terms = [];
+    var arts = [], terms = [], ppl = (PSY.vis ? PSY.vis.people : []).filter(function (p) { return lowA(p.name).indexOf(v) >= 0; });
     sIndex.forEach(function (x) {
       var inTitle = x.tl.indexOf(v) >= 0, at = x.low.indexOf(v);
       if (!inTitle && at < 0) return;
@@ -1077,6 +1113,9 @@ window.PSY = window.PSY || {};
     }).join("");
     if (terms.length) html += '<div class="sr-h">Терміни</div>' + terms.slice(0, 6).map(function (r) {
       return '<a class="sr" href="#/glossary?t=' + encodeURIComponent(r.x.t.key) + '">' + PSY.icon("glossary") + '<span><b>' + esc(r.x.t.term) + '</b><small>' + esc(r.x.t.def.slice(0, 110)) + (r.x.t.def.length > 110 ? "…" : "") + '</small></span></a>';
+    }).join("");
+    if (ppl.length) html += '<div class="sr-h">Учені</div>' + ppl.slice(0, 4).map(function (p) {
+      return '<a class="sr" href="#/person/' + p.id + '">' + PSY.icon("user") + '<span><b>' + esc(p.name) + ' <span class="muted">' + esc(p.life) + '</span></b><small>' + esc(p.idea) + '</small></span></a>';
     }).join("");
     sBox.innerHTML = html || '<div class="sr-none">Нічого не знайдено</div>';
     sBox.hidden = false;
