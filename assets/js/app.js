@@ -109,7 +109,7 @@ window.PSY = window.PSY || {};
         '<a class="nav-sec-title' + (route.name === "section" && route.sec === sec.id ? " active" : "") + '" href="#/s/' + sec.id + '">' + tile(sec.icon, "blue", "sm") + '<span>' + esc(sec.title) + '</span></a>';
       if (open) sec.groups.forEach(function (g) {
         var navOpen = PSY.settings.get("navOpen", {}), mine = activeId && INDEX[activeId] && INDEX[activeId].group.id === g.id;
-        var groupOpen = mine || (navOpen[g.id] != null ? !!navOpen[g.id] : !activeId);
+        var groupOpen = mine || !!navOpen[g.id];          // collapsed unless it holds the open article or the reader opened it
         html += '<details class="nav-group" data-g="' + g.id + '"' + (groupOpen ? " open" : "") + '><summary>' + '<span class="nav-g-ico tone-' + tone(g) + '">' + PSY.icon(g.icon) + '</span>' + esc(g.title) + PSY.icon("chevron", "chev") + '</summary><ul>';
         g.articles.forEach(function (m) {
           var read = PSY.progress.isRead(m.id), started = PSY.progress.isStarted(m.id), q = PSY.progress.quiz(m.id);

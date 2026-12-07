@@ -6,6 +6,72 @@ window.PSY = window.PSY || {};
 PSY.contentVersion = 5;
 PSY.sections = [
   {
+    id: "zagalna",
+    title: "Загальна психологія",
+    icon: "brain",
+    tagline: "Як працює психіка: мозок, відчуття і сприйняття, увага, пам'ять, мислення, научіння, мотивація та емоції.",
+    groups: [
+      {
+        id: "vstup",
+        title: "Вступ до психології",
+        icon: "columns",
+        about: "Що таке психологія, як вона виникла і на якій «залізній» основі тримається психіка — мозку та нервовій системі.",
+        articles: [
+          { id: "what-is-psychology", title: "Що таке психологія", icon: "book" },
+          { id: "history", title: "Історія психології: головні школи", icon: "columns" },
+          { id: "brain", title: "Мозок і нервова система", icon: "neuron" }
+        ]
+      },
+      {
+        id: "piznannya",
+        title: "Пізнавальні процеси",
+        icon: "eye",
+        about: "Як ми отримуємо інформацію про світ, обираємо головне, запам'ятовуємо, міркуємо й говоримо.",
+        articles: [
+          { id: "sensation", title: "Відчуття: як органи чуття ловлять світ", icon: "wave" },
+          { id: "perception", title: "Сприйняття: як мозок складає картину", icon: "eye" },
+          { id: "attention", title: "Увага", icon: "target" },
+          { id: "memory", title: "Пам'ять", icon: "layers" },
+          { id: "thinking", title: "Мислення, рішення і творчість", icon: "bulb" },
+          { id: "language", title: "Мова і мовлення", icon: "chat" },
+          { id: "intelligence", title: "Інтелект", icon: "puzzle" }
+        ]
+      },
+      {
+        id: "svidomist",
+        title: "Свідомість і сон",
+        icon: "moon",
+        about: "Що таке свідомість, які бувають її стани і навіщо нам сон.",
+        articles: [
+          { id: "consciousness", title: "Свідомість і її стани", icon: "sun" },
+          { id: "sleep", title: "Сон і сновидіння", icon: "moon" }
+        ]
+      },
+      {
+        id: "nauchinnya",
+        title: "Научіння",
+        icon: "bell",
+        about: "Як досвід змінює поведінку: асоціації, наслідки вчинків і навчання через спостереження.",
+        articles: [
+          { id: "classical", title: "Класичне обумовлення", icon: "bell" },
+          { id: "operant", title: "Оперантне научіння", icon: "star" },
+          { id: "observational", title: "Научіння через спостереження", icon: "people" }
+        ]
+      },
+      {
+        id: "motyvatsiya",
+        title: "Мотивація, емоції і стрес",
+        icon: "smile",
+        about: "Що спонукає нас діяти, звідки беруться емоції і як організм реагує на навантаження.",
+        articles: [
+          { id: "motivation", title: "Мотивація", icon: "rocket" },
+          { id: "emotions", title: "Емоції", icon: "smile" },
+          { id: "stress", title: "Стрес і як із ним впоратися", icon: "bolt" }
+        ]
+      }
+    ]
+  },
+  {
     id: "vikova",
     title: "Вікова психологія",
     icon: "growth",
@@ -74,72 +140,6 @@ PSY.sections = [
     ]
   },
   /* Planned sections (shown as "незабаром"). */
-  {
-    id: "zagalna",
-    title: "Загальна психологія",
-    icon: "brain",
-    tagline: "Як працює психіка: мозок, відчуття і сприйняття, увага, пам'ять, мислення, научіння, мотивація та емоції.",
-    groups: [
-      {
-        id: "vstup",
-        title: "Вступ до психології",
-        icon: "columns",
-        about: "Що таке психологія, як вона виникла і на якій «залізній» основі тримається психіка — мозку та нервовій системі.",
-        articles: [
-          { id: "what-is-psychology", title: "Що таке психологія", icon: "book" },
-          { id: "history", title: "Історія психології: головні школи", icon: "columns" },
-          { id: "brain", title: "Мозок і нервова система", icon: "neuron" }
-        ]
-      },
-      {
-        id: "piznannya",
-        title: "Пізнавальні процеси",
-        icon: "eye",
-        about: "Як ми отримуємо інформацію про світ, обираємо головне, запам'ятовуємо, міркуємо й говоримо.",
-        articles: [
-          { id: "sensation", title: "Відчуття: як органи чуття ловлять світ", icon: "wave" },
-          { id: "perception", title: "Сприйняття: як мозок складає картину", icon: "eye" },
-          { id: "attention", title: "Увага", icon: "target" },
-          { id: "memory", title: "Пам'ять", icon: "layers" },
-          { id: "thinking", title: "Мислення, рішення і творчість", icon: "bulb" },
-          { id: "language", title: "Мова і мовлення", icon: "chat" },
-          { id: "intelligence", title: "Інтелект", icon: "puzzle" }
-        ]
-      },
-      {
-        id: "svidomist",
-        title: "Свідомість і сон",
-        icon: "moon",
-        about: "Що таке свідомість, які бувають її стани і навіщо нам сон.",
-        articles: [
-          { id: "consciousness", title: "Свідомість і її стани", icon: "sun" },
-          { id: "sleep", title: "Сон і сновидіння", icon: "moon" }
-        ]
-      },
-      {
-        id: "nauchinnya",
-        title: "Научіння",
-        icon: "bell",
-        about: "Як досвід змінює поведінку: асоціації, наслідки вчинків і навчання через спостереження.",
-        articles: [
-          { id: "classical", title: "Класичне обумовлення", icon: "bell" },
-          { id: "operant", title: "Оперантне научіння", icon: "star" },
-          { id: "observational", title: "Научіння через спостереження", icon: "people" }
-        ]
-      },
-      {
-        id: "motyvatsiya",
-        title: "Мотивація, емоції і стрес",
-        icon: "smile",
-        about: "Що спонукає нас діяти, звідки беруться емоції і як організм реагує на навантаження.",
-        articles: [
-          { id: "motivation", title: "Мотивація", icon: "rocket" },
-          { id: "emotions", title: "Емоції", icon: "smile" },
-          { id: "stress", title: "Стрес і як із ним впоратися", icon: "bolt" }
-        ]
-      }
-    ]
-  },
   { id: "socialna", title: "Соціальна психологія", icon: "people", tagline: "Як люди впливають одне на одного: групи, установки, конформізм.", soon: true, groups: [] },
   { id: "osobystist", title: "Психологія особистості", icon: "mask", tagline: "Риси, характер, темперамент і теорії особистості.", soon: true, groups: [] },
   { id: "klinichna", title: "Клінічна психологія", icon: "pulse", tagline: "Психічне здоров'я, розлади, діагностика і допомога.", soon: true, groups: [] }
