@@ -171,6 +171,13 @@ window.PSY = window.PSY || {};
     }
   };
 
+  /* Psychological tests: last result per test {result, ts} */
+  var PT = load("psy.ptests", {});
+  PSY.ptests = {
+    get: function (id) { return PT[id] || null; },
+    save: function (id, result, ts) { PT[id] = { result: result, ts: ts || Date.now() }; save("psy.ptests", PT); }
+  };
+
   /* read everything again from localStorage (after the account copy was merged in) */
   PSY.store.reload = function () {
     HL = load("psy.highlights", {});
@@ -179,6 +186,7 @@ window.PSY = window.PSY || {};
     S = load("psy.settings", {});
     SY = load("psy.sync", {});
     G = load("psy.games", {});
+    PT = load("psy.ptests", {});
     var fresh = cleanMarkers(load("psy.markers", null));
     M.splice.apply(M, [0, M.length].concat(fresh));     // keep the same array (PSY.MARKERS)
     markerStyles();

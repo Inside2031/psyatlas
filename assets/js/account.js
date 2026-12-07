@@ -8,7 +8,7 @@ window.PSY = window.PSY || {};
   "use strict";
   var C = PSY.CLOUD || {};
   var ON = !!(C.url && C.key && /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(C.url));
-  var KEYS = ["psy.progress", "psy.highlights", "psy.markers", "psy.settings", "psy.sync", "psy.games"];
+  var KEYS = ["psy.progress", "psy.highlights", "psy.markers", "psy.settings", "psy.sync", "psy.games", "psy.ptests"];
   var SITE = location.origin + location.pathname;          // where e-mail links bring the reader back
   var session = read("psy.session");
   var busy = false, again = false, timer = 0, lastSync = 0, modal = null, view = "login", note = "";
@@ -112,6 +112,9 @@ window.PSY = window.PSY || {};
       gm[k] = { best: pickBest, better: a.better || b.better, plays: Math.max(a.plays || 0, b.plays || 0), last: later.last, ts: Math.max(a.ts || 0, b.ts || 0) };
     });
     out["psy.games"] = gm;
+    var lt = L["psy.ptests"] || {}, rt = R["psy.ptests"] || {}, pt = {};
+    Object.keys(Object.assign({}, lt, rt)).forEach(function (k) { var a = lt[k], b = rt[k]; pt[k] = !a ? b : !b ? a : ((b.ts || 0) > (a.ts || 0) ? b : a); });
+    out["psy.ptests"] = pt;
     out["psy.sync"] = sy;
     return out;
   }

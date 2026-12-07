@@ -191,6 +191,12 @@ window.PSY = window.PSY || {};
       '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
 
     var played = PSY.Games.list.filter(function (g) { var x = PSY.games.get(g.id); return x && x.best != null; }).length;
+    var ptDone = PSY.PTests.list.filter(function (t) { return PSY.ptests.get(t.id); }).length;
+    html += '<h2 class="section-h">Психологічні тести</h2><a class="tests-home pt-home" href="#/ptests">' + tile("mask", "violet", "lg") +
+      '<div><h3>Пізнайте себе</h3><p>Науково перевірені опитувальники: «Велика п\'ятірка» рис особистості, тип темпераменту, самооцінка Розенберга, задоволеність життям — і тест логічного мислення.</p>' +
+      '<div class="tests-stats"><span><b>' + ptDone + '</b> з ' + PSY.PTests.list.length + ' пройдено</span></div></div>' +
+      '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
+
     html += '<h2 class="section-h">Ігри</h2><a class="tests-home games-home" href="#/games">' + tile("gamepad", "rose", "lg") +
       '<div><h3>Ігри для уваги й пам\'яті</h3><p>' + PSY.Games.list.length + ' коротких ігор на основі класичних психологічних завдань: реакція, ефект Струпа, таблиця Шульте, робоча пам\'ять та інші.</p>' +
       '<div class="tests-stats"><span><b>' + played + '</b> з ' + PSY.Games.list.length + ' ігор зіграно</span></div></div>' +
@@ -481,6 +487,7 @@ window.PSY = window.PSY || {};
       aboutBlock("glossary", "mint", "Терміни", "<p>Психологічні терміни в тексті підкреслені пунктиром. Наведіть на них курсор (або торкніться на телефоні) — побачите загальне значення слова, а нижче приклад із цієї статті. Значення будь-якого іншого слова можна дізнатися, виділивши його: якщо слово є в нашому словнику, пояснення з'явиться одразу, якщо ні — натисніть «Що це?», і сайт пошукає його у Вікіпедії. Усі терміни зібрані у <a href=\"#/glossary\">словнику</a>.</p>") +
       aboutBlock("quiz", "violet", "Тести", "<p>Після кожної статті є тест на 15 питань. Після відповіді одразу видно, чи вона правильна, і чому. У кінці — розбір помилок. Є також тести з кожної теми, підсумковий тест розділу і «свій тест» з обраних статей — усі вони зібрані на сторінці <a href=\"#/tests\">«Тести»</a>. Загальні тести беруть питання лише зі статей, тест яких ви вже пройшли. Найкращі результати видно в меню.</p><p>Позначки в меню: <b style=\"color:var(--started)\">жовта галочка</b> — статтю почали читати, <b style=\"color:var(--ok)\">зелена</b> — дочитали до кінця, відсотки — тест пройдено (найкращий результат).</p>") +
       aboutBlock("user", "violet", "Обліковий запис", "<p>Кнопка <b>«Увійти»</b> вгорі дозволяє зареєструватися поштою й паролем. Тоді виділення, примітки, кольори, прочитані статті й результати тестів зберігаються в обліковому записі, і ви бачите той самий прогрес на телефоні, планшеті й комп'ютері. Без входу все працює як раніше, але прогрес зберігається лише в цьому браузері.</p>") +
+      aboutBlock("mask", "violet", "Психологічні тести", "<p>У розділі <a href=\"#/ptests\">«Психологічні тести»</a> зібрані лише науково перевірені опитувальники, які можна вільно використовувати: «Велика п\'ятірка» (IPIP), тип темпераменту за схемою Айзенка, шкала самооцінки Розенберга, шкала задоволеності життям Дінера. Біля кожного — опис, джерела й обмеження. Тести не ставлять діагнозів.</p>") +
       aboutBlock("gamepad", "rose", "Ігри", "<p>Розділ <a href=\"#/games\">«Ігри»</a> — короткі вправи на увагу, пам\'ять, реакцію і самоконтроль на основі класичних психологічних завдань (ефект Струпа, таблиця Шульте, блоки Корсі, 2-back та інші). Сайт запам\'ятовує ваш найкращий результат у кожній.</p>") +
       aboutBlock("note", "peach", "Примітки", "<p>У вижимці під кожним виділеним фрагментом є кнопка <b>«Додати примітку»</b>: запишіть свою думку, питання чи приклад. Примітка зберігається разом із виділенням, потрапляє в копію вижимки, а в тексті статті видна, якщо навести курсор на виділення.</p>") +
       aboutBlock("focus", "blue", "Режим читання і тема", "<p>Кнопка з рамкою справа вгорі ховає все зайве й залишає лише текст статті; вийти — тією ж кнопкою або клавішею Esc. Кнопка з сонцем / місяцем перемикає денну і нічну тему.</p>") +
@@ -510,6 +517,8 @@ window.PSY = window.PSY || {};
     if (p[0] === "q") return { name: "quiz", sec: p[1], qid: p[2], ids: qs.ids, n: qs.n };
     if (p[0] === "tests") return { name: "tests" };
     if (p[0] === "games") return { name: "games" };
+    if (p[0] === "ptests") return { name: "ptests" };
+    if (p[0] === "ptest") return { name: "ptest", test: p[1] };
     if (p[0] === "game") return { name: "game", game: p[1] };
     if (p[0] === "glossary") return { name: "glossary", t: qs.t };
     if (p[0] === "summary") return { name: "summary" };
@@ -530,7 +539,7 @@ window.PSY = window.PSY || {};
     if (prev && prev.name === "article" && r.name !== "article" && INDEX[prev.aid]) lastArticle = { aid: prev.aid, hash: "#/a/" + INDEX[prev.aid].section.id + "/" + prev.aid };
     if (restoreCancel) { restoreCancel(); restoreCancel = null; restoring = false; }
     currentRoute = r;
-    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop();
+    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop();
     closeSidebar();
     document.body.dataset.route = r.name;
     switch (r.name) {
@@ -539,6 +548,12 @@ window.PSY = window.PSY || {};
       case "article": pageArticle(r.sec, r.aid); break;
       case "quiz": pageQuiz(r.sec, r.qid, r.group, r.ids, r.n); break;
       case "tests": pageTests(); break;
+      case "ptests": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Психологічні тести" }]); PSY.PTests.renderList(view); break;
+      case "ptest":
+        var pt = PSY.PTests.list.find(function (x) { return x.id === r.test; });
+        if (!pt) { pageNotFound(); break; }
+        renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Психологічні тести", href: "#/ptests" }, { t: pt.title }]);
+        PSY.PTests.renderTest(view, r.test); break;
       case "games": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Ігри" }]); PSY.Games.renderList(view); break;
       case "game":
         var gm = PSY.Games.list.find(function (x) { return x.id === r.game; });

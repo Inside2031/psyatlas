@@ -160,6 +160,17 @@ window.PSY = window.PSY || {};
       article: ["zagalna", "thinking", "Мислення, рішення і творчість"], fmt: function (v) { return v + " " + plural(v, "хід", "ходи", "ходів"); }, run: runHanoi
     }
   ];
+  GAMES.push({
+    id: "logictest", hidden: true, title: "Тест логічного мислення", icon: "bulb", tone: "rose", skills: ["logic", "thinking"], better: "high",
+    short: "Матриці, числові ряди й логічні висновки — 24 завдання.",
+    how: function (p) { return ["У тесті " + p.rounds + " " + plural(p.rounds, "завдання", "завдання", "завдань") + " трьох видів: фігури в таблиці 3×3, продовження числових рядів і логічні висновки.", "Оберіть одну відповідь; повернутися назад не можна. Пояснення всіх помилок — у кінці.", "Час не обмежений, але працюйте зосереджено, без підказок і калькулятора."]; },
+    params: function () { return { rounds: 24, level: byAge([0, 1, 2, 2, 2, 1]), attrs: byAge([1, 2, 3, 3, 3, 2]), review: true }; },
+    norm: function (p) { return [Math.round(p.rounds * 0.75), Math.round(p.rounds * 0.5)]; },
+    tips: ["У матрицях розбирайте ознаки окремо: форму, колір, кількість — і для кожної шукайте правило в рядку чи стовпці.", "У числових рядах порахуйте різниці між сусідніми числами, а потім — різниці різниць; перевірте множення.", "У логічних задачах оцінюйте лише те, що сказано в умові, і шукайте приклад, де умови правдиві, а висновок — ні.", "Тренуйтеся в іграх «Матриці», «Числові ряди» та «Висновки»: там після кожного завдання є пояснення.", TIPS_SLEEP],
+    note: "Це тест сайту, складений із завдань, подібних до тих, що використовують у тестах інтелекту. Він не стандартизований, тож не дає числа IQ — лише орієнтир для порівняння з собою.",
+    science: "Завдання на матриці, ряди й висновки перевіряють «рухливий» інтелект — уміння бачити закономірності й міркувати в новій ситуації. Справжній IQ вимірюють стандартизованими тестами (наприклад, шкалами Векслера) з психологом.",
+    article: ["zagalna", "intelligence", "Інтелект"], fmt: function (v) { return v + " з 24"; }, run: runLogicTest
+  });
   function find(id) { return GAMES.find(function (g) { return g.id === id; }); }
 
   /* ---------- verdict ---------- */
@@ -185,10 +196,10 @@ window.PSY = window.PSY || {};
     var chips = '<div class="g-filter"><button class="cf cf-all on" data-s="">Усі</button>' +
       Object.keys(SKILL).map(function (k) { return '<button class="cf" data-s="' + k + '">' + SKILL[k] + '</button>'; }).join("") + '</div>';
     el.innerHTML = '<div class="page-head"><span class="tile tone-rose tile-lg">' + PSY.icon("gamepad") + '</span><div><h1>Ігри для уваги, пам\'яті й мислення</h1>' +
-      '<p>' + GAMES.length + ' ігор на основі класичних психологічних завдань. Оберіть вік — від нього залежать складність і орієнтири для оцінки результату.</p></div></div>' +
+      '<p>' + GAMES.filter(function (g) { return !g.hidden; }).length + ' ігор на основі класичних психологічних завдань. Оберіть вік — від нього залежать складність і орієнтири для оцінки результату.</p></div></div>' +
       ageChips() +
       '<div class="callout note g-note"><p><strong>Чесно про користь.</strong> Ігри добре тренують саме те, у що ви граєте, і допомагають на власні очі побачити, як працюють увага, пам\'ять і мислення. Але дослідження не підтверджують, що такі вправи помітно підвищують загальний інтелект чи пам\'ять у повсякденному житті — для цього важливіші сон, рух, навчання і спілкування.</p></div>' +
-      chips + '<div class="g-grid">' + GAMES.map(function (g) {
+      chips + '<div class="g-grid">' + GAMES.filter(function (g) { return !g.hidden; }).map(function (g) {
         var r = PSY.games.get(key(g));
         return '<a class="g-card" href="#/game/' + g.id + '" data-skills="' + g.skills.join(" ") + '"><div class="g-card-top"><span class="tile tone-' + g.tone + '">' + PSY.icon(g.icon) + '</span>' +
           (r && r.best != null ? '<span class="g-best" title="Найкращий результат для віку ' + esc(age().label) + '">' + PSY.icon("trophy") + esc(g.fmt(r.best)) + '</span>' : '<span class="g-new">ще не грали</span>') + '</div>' +
@@ -244,9 +255,10 @@ window.PSY = window.PSY || {};
       '<div class="g-big">' + esc(g.fmt(res.value)) + '</div>' +
       '<ul class="g-lines">' + (res.lines || []).map(function (l) { return '<li>' + l + '</li>'; }).join("") + '</ul>' +
       '<div class="g-verdict ' + head[0] + '"><div class="g-v-head">' + PSY.icon(head[1]) + '<b>' + head[2] + '</b></div>' +
-      '<p>Для віку ' + esc(age().label) + ' орієнтир у цій грі: ' + esc(v.ref) + '.</p>' +
+      '<p>Для віку ' + esc(age().label) + ' орієнтир: ' + esc(v.ref) + '.</p>' +
       (tips.length ? '<p class="g-v-sub">' + (v.level === "low" ? "Як покращити результат:" : "Щоб стало ще краще:") + '</p><ul>' + tips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join("") + '</ul>' : '<p>Так тримати! Спробуйте побити свій рекорд або зіграйте в іншу гру.</p>') +
       (g.note ? '<p class="g-v-note">' + esc(g.note) + '</p>' : '') +
+      (res.extra || '') +
       '<p class="g-v-note">' + esc(CAVEAT) + '</p></div>' +
       '<div class="g-actions"><button class="primary-btn" id="gAgain">' + PSY.icon("refresh") + 'Ще раз</button><a class="ghost-btn" href="#/games">' + PSY.icon("gamepad") + 'Інші ігри</a></div></div>';
     st.querySelector("#gAgain").addEventListener("click", function () { play(g, st); });
@@ -511,10 +523,12 @@ window.PSY = window.PSY || {};
 
   /* ---------- logic games: one question at a time with an explanation ---------- */
   function quiz(st, p, makeQ, render, done, unitWord) {
-    var r = 0, correct = 0, start = now();
+    var r = 0, correct = 0, start = now(), missed = [];
     function ask() {
       if (r >= p.rounds) {
-        done({ value: correct, lines: ["Правильно: <b>" + correct + " з " + p.rounds + "</b>", "Час: " + Math.round((now() - start) / 1000) + " с"] });
+        var res = { value: correct, lines: ["Правильно: <b>" + correct + " з " + p.rounds + "</b>", "Час: " + Math.round((now() - start) / 60000) + " хв " + Math.round((now() - start) / 1000) % 60 + " с"] };
+        if (p.review && missed.length) res.extra = '<details class="g-review"><summary>Розбір помилок (' + missed.length + ')</summary><ol>' + missed.map(function (m) { return '<li><b>Завдання ' + m.n + '.</b> ' + esc(m.explain) + '</li>'; }).join("") + '</ol></details>';
+        done(res);
         return;
       }
       var q = makeQ(r);
@@ -526,6 +540,7 @@ window.PSY = window.PSY || {};
       function choose(k) {
         if (answered) return; answered = true;
         var ok = k === q.answer; if (ok) correct++;
+        if (p.review) { if (!ok) missed.push({ n: r + 1, explain: q.explain }); r++; later(ask, 120); return; }
         each(st.querySelectorAll(".g-opt"), function (b, j) { b.disabled = true; if (j === q.answer) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
         var ex = st.querySelector("#gEx"); ex.hidden = false; ex.className = "g-explain " + (ok ? "ok" : "bad");
         ex.innerHTML = '<b>' + (ok ? "Правильно!" : "Не зовсім.") + '</b> ' + esc(q.explain) + '<button class="primary-btn" id="gNext">' + (r + 1 >= p.rounds ? "Результат" : "Далі") + PSY.icon("arrowRight") + '</button>';
@@ -566,6 +581,7 @@ window.PSY = window.PSY || {};
       var o = options(ans, [shown[4] + lastStep, ans + (lastStep || 1), ans - 1, shown[4] * 2, ans + 2]);
       return { shown: shown, options: o.options, answer: o.answer, explain: "Правило: " + rule + (/…$/.test(rule) ? " " : ". ") + "Отже, далі " + ans + "." };
     }
+    if (p.capture) return p.capture(gen, function (q) { return '<div class="g-series">' + q.shown.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '<span class="g-qmark">?</span></div>'; });
     quiz(st, p, gen, function (q) { return '<div class="g-series">' + q.shown.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '<span class="g-qmark">?</span></div>'; }, done, "Завдання");
   }
 
@@ -610,6 +626,8 @@ window.PSY = window.PSY || {};
         SNAMES[ans.shape] + ", " + CNAMES[ans.color] + ", " + (ans.count + 1) + " шт.";
       return { grid: grid, options: opts, answer: opts.indexOf(ans), explain: explain.charAt(0).toUpperCase() + explain.slice(1), optHtml: figSvg, wide: true };
     }
+    var renderM = function (q) { return '<div class="g-matrix">' + q.grid.map(function (f, i) { return '<div class="g-cell' + (i === 8 ? " g-blank" : "") + '">' + (i === 8 ? "?" : figSvg(f)) + '</div>'; }).join("") + '</div>'; };
+    if (p.capture) return p.capture(gen, renderM);
     quiz(st, p, gen, function (q) {
       return '<div class="g-matrix">' + q.grid.map(function (f, i) { return '<div class="g-cell' + (i === 8 ? " g-blank" : "") + '">' + (i === 8 ? "?" : figSvg(f)) + '</div>'; }).join("") + '</div>';
     }, done, "Завдання");
@@ -667,6 +685,7 @@ window.PSY = window.PSY || {};
       if (q.ansName) q.answer = q.options.indexOf(q.ansName);
       return q;
     }
+    if (p.capture) return p.capture(gen, function (q) { return '<p class="g-text">' + esc(q.text) + '</p>'; });
     quiz(st, p, gen, function (q) { return '<p class="g-text">' + esc(q.text) + '</p>'; }, done, "Задача");
   }
 
@@ -697,6 +716,21 @@ window.PSY = window.PSY || {};
     st.querySelector("#gReset").addEventListener("click", function () { pegs = [[], [], []]; for (var j = n; j >= 1; j--) pegs[0].push(j); held = null; moves = 0; mEl.textContent = 0; start = now(); draw(); });
     onKey(function (e) { var k = "123".indexOf(e.key); if (k >= 0) { e.preventDefault(); click(k); } });
     draw();
+  }
+
+  /* the logic test mixes the three logic games (their generators below are reused through small adapters) */
+  function runLogicTest(st, p, done) {
+    var kinds = shuffle([].concat(Array(8).fill("matrix"), Array(8).fill("series"), Array(8).fill("logic")));
+    var capture = {};
+    ["matrix", "series", "logic"].forEach(function (k) {
+      var fake = { querySelector: function () { return null; } };
+      capture[k] = null;
+      var runner = { matrix: runMatrix, series: runSeries, logic: runLogic }[k];
+      runner(fake, { rounds: 0, level: p.level, attrs: p.attrs, capture: function (gen, render) { capture[k] = { gen: gen, render: render }; } }, function () { });
+    });
+    var names = { matrix: "Матриця", series: "Числовий ряд", logic: "Висновок" };
+    quiz(st, p, function (r) { var q = capture[kinds[r]].gen(r); q.kind = kinds[r]; return q; },
+      function (q) { return '<div class="g-kind">' + names[q.kind] + '</div>' + capture[q.kind].render(q); }, done, "Завдання");
   }
 
   PSY.Games = { list: GAMES, renderList: renderList, renderGame: renderGame, stop: stop, skills: SKILL, ages: AGES };
