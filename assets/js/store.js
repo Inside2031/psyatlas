@@ -156,6 +156,21 @@ window.PSY = window.PSY || {};
     set: function (k, v) { S[k] = v; save("psy.settings", S); stamp("settings"); }
   };
 
+  /* Mini games: best result per game {best, better: "low"|"high", plays, last, ts} */
+  var G = load("psy.games", {});
+  PSY.games = {
+    get: function (id) { return G[id] || null; },
+    all: function () { return G; },
+    record: function (id, value, better) {
+      var g = G[id] || { plays: 0 };
+      var rec = g.best == null || (better === "low" ? value < g.best : value > g.best);
+      if (rec) g.best = value;
+      g.better = better; g.plays = (g.plays || 0) + 1; g.last = value; g.ts = Date.now();
+      G[id] = g; save("psy.games", G);
+      return { best: g.best, record: rec, plays: g.plays };
+    }
+  };
+
   /* read everything again from localStorage (after the account copy was merged in) */
   PSY.store.reload = function () {
     HL = load("psy.highlights", {});
@@ -163,6 +178,7 @@ window.PSY = window.PSY || {};
     P.read = P.read || {}; P.quiz = P.quiz || {}; P.started = P.started || {}; P.pos = P.pos || {};
     S = load("psy.settings", {});
     SY = load("psy.sync", {});
+    G = load("psy.games", {});
     var fresh = cleanMarkers(load("psy.markers", null));
     M.splice.apply(M, [0, M.length].concat(fresh));     // keep the same array (PSY.MARKERS)
     markerStyles();

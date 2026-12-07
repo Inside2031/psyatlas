@@ -8,7 +8,7 @@ window.PSY = window.PSY || {};
   "use strict";
   var C = PSY.CLOUD || {};
   var ON = !!(C.url && C.key && /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(C.url));
-  var KEYS = ["psy.progress", "psy.highlights", "psy.markers", "psy.settings", "psy.sync"];
+  var KEYS = ["psy.progress", "psy.highlights", "psy.markers", "psy.settings", "psy.sync", "psy.games"];
   var SITE = location.origin + location.pathname;          // where e-mail links bring the reader back
   var session = read("psy.session");
   var busy = false, again = false, timer = 0, lastSync = 0, modal = null, view = "login", note = "";
@@ -103,6 +103,15 @@ window.PSY = window.PSY || {};
     p.last = lp.last || rp.last || null;
     out["psy.progress"] = p;
     sy.reset = Math.max(lr, rr);
+    var lg = L["psy.games"] || {}, rg = R["psy.games"] || {}, gm = {};
+    Object.keys(Object.assign({}, lg, rg)).forEach(function (k) {
+      var a = lg[k], b = rg[k];
+      if (!a || !b) { gm[k] = a || b; return; }
+      var low = (a.better || b.better) === "low", pickBest = a.best == null ? b.best : b.best == null ? a.best : (low ? Math.min(a.best, b.best) : Math.max(a.best, b.best));
+      var later = (b.ts || 0) > (a.ts || 0) ? b : a;
+      gm[k] = { best: pickBest, better: a.better || b.better, plays: Math.max(a.plays || 0, b.plays || 0), last: later.last, ts: Math.max(a.ts || 0, b.ts || 0) };
+    });
+    out["psy.games"] = gm;
     out["psy.sync"] = sy;
     return out;
   }
