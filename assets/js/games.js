@@ -121,8 +121,8 @@ window.PSY = window.PSY || {};
     },
     {
       id: "series", title: "Числові ряди", icon: "timeline", tone: "mint", skills: ["logic", "thinking"], better: "high",
-      short: "Знайдіть правило і продовжте ряд чисел.",
-      how: function (p) { return ["Ви бачите ряд чисел, складений за якимось правилом.", "Оберіть число, яке має бути наступним.", p.rounds + " завдань; після кожного видно правило."]; },
+      short: "Знайдіть правило і число, якого бракує в ряду.",
+      how: function (p) { return ["Ви бачите ряд чисел, складений за якимось правилом.", "Оберіть число, яке стоїть на місці знака питання: наприкінці ряду або посередині.", p.rounds + " завдань; правила щоразу різні, після кожного видно пояснення."]; },
       params: function () { return { rounds: byAge([10, 12, 12, 12, 12, 10]), level: byAge([0, 1, 2, 2, 2, 1]) }; },
       norm: function (p) { return [Math.round(p.rounds * 0.8), Math.round(p.rounds * 0.6)]; },
       tips: ["Порахуйте різницю між сусідніми числами — найчастіше правило ховається саме там.", "Якщо різниці теж змінюються, порахуйте різницю різниць.", "Перевірте множення: чи не більшає кожне число в 2–3 рази?", "Подивіться на числа через одне: іноді це два ряди, перемішані між собою.", "Не вгадуйте: перевірте знайдене правило на всіх числах ряду."],
@@ -141,13 +141,23 @@ window.PSY = window.PSY || {};
     },
     {
       id: "logic", title: "Висновки", icon: "scales", tone: "blue", skills: ["logic", "thinking"], better: "high",
-      short: "Хто вищий? Що випливає з умов? Задачі на логічні висновки.",
-      how: function (p) { return ["Прочитайте умову уважно.", "Оберіть відповідь, яка ТОЧНО випливає з умови, — а не ту, що здається правдоподібною.", p.rounds + " задач; після кожної видно пояснення."]; },
+      short: "Хто де сидить, хто бреше, хто старший, що випливає з правила — щоразу інша задача.",
+      how: function (p) { return ["Задачі різних видів: хто вищий чи старший, хто де сидить, хто чим займається, хто каже правду, дні тижня" + (p.level ? ", правила «якщо…, то…» і висновки «усі / деякі / жоден»" : "") + ".", "Оберіть відповідь, яка ТОЧНО випливає з умови, — а не ту, що здається правдоподібною.", p.rounds + " задач; після кожної видно пояснення."]; },
       params: function () { return { rounds: byAge([8, 10, 10, 10, 10, 10]), level: byAge([0, 1, 2, 2, 2, 1]) }; },
       norm: function (p) { return [Math.round(p.rounds * 0.8), Math.round(p.rounds * 0.6)]; },
-      tips: ["Не покладайтеся на життєвий досвід: оцінюйте лише те, що сказано в умові.", "У задачах «хто вищий» намалюйте подумки (або на папері) драбинку й розставте людей.", "Пам'ятайте: з «якщо А, то Б» і «Б» не випливає «А» — Б могло статися з іншої причини.", "Шукайте приклад, де умови правдиві, а висновок — ні: якщо він є, висновок не обов'язковий."],
+      tips: ["Не покладайтеся на життєвий досвід: оцінюйте лише те, що сказано в умові.", "У задачах «хто вищий» і «хто де сидить» намалюйте на папері драбинку чи ряд і розставляйте людей за кожною умовою.", "У задачах «хто каже правду» по черзі припустіть, що винен кожен, і порахуйте, скільки тверджень тоді правдиві.", "Пам'ятайте: з «якщо А, то Б» і «Б» не випливає «А» — Б могло статися з іншої причини.", "Шукайте приклад, де умови правдиві, а висновок — ні: якщо він є, висновок не обов'язковий."],
       science: "Дедуктивні висновки — частина логічного мислення. Люди часто помиляються, бо оцінюють правдоподібність висновку, а не логіку; це добре вивчене упередження переконань.",
       article: ["zagalna", "thinking", "Мислення, рішення і творчість"], fmt: function (v) { return v + " " + plural(v, "правильна", "правильні", "правильних"); }, run: runLogic
+    },
+    {
+      id: "verbal", title: "Кмітливість", icon: "puzzle", tone: "mint", skills: ["thinking", "logic"], better: "high",
+      short: "Зайве слово, аналогії, що об'єднує слова, протилежності.",
+      how: function (p) { return ["Завдання на слова й поняття: знайти зайве слово, продовжити аналогію («птах — гніздо, бджола — ?»), назвати, що об'єднує слова" + (p.level ? ", підібрати протилежне за значенням" : "") + ".", "Подумайте, за якою ознакою пов'язані слова, і перевірте її на всіх варіантах.", p.rounds + " завдань; після кожного видно пояснення."]; },
+      params: function () { return { rounds: byAge([10, 12, 12, 12, 12, 12]), level: byAge([0, 1, 2, 2, 2, 1]) }; },
+      norm: function (p) { return [Math.round(p.rounds * 0.85), Math.round(p.rounds * 0.65)]; },
+      tips: ["Шукайте спільну ознаку: що це (предмет, дія, ознака), з чого зроблено, для чого потрібно, де живе чи працює.", "В аналогіях спершу сформулюйте зв'язок першої пари одним реченням, а потім перевірте його на другій.", "Зайве слово часто відрізняється не темою, а ознакою: формою, матеріалом, частиною мови.", "Багато читайте й розгадуйте кросворди — словниковий запас і зв'язки між поняттями ростуть саме так."],
+      science: "Завдання на подібності, аналогії й узагальнення перевіряють словесно-логічне мислення. Схожі є в тестах інтелекту (наприклад, «Подібності» у шкалах Векслера): вони показують, як людина бачить зв'язки між поняттями.",
+      article: ["zagalna", "thinking", "Мислення, рішення і творчість"], fmt: function (v) { return v + " " + plural(v, "правильна", "правильні", "правильних"); }, run: runVerbal
     },
     {
       id: "hanoi", title: "Ханойська вежа", icon: "stairs", tone: "peach", skills: ["thinking", "logic"], better: "low",
@@ -534,7 +544,7 @@ window.PSY = window.PSY || {};
       }
       var q = makeQ(r);
       st.innerHTML = '<div class="g-row"><span>' + unitWord + ' ' + (r + 1) + ' з ' + p.rounds + '</span><span>Правильно: <b>' + correct + '</b></span></div>' +
-        '<div class="g-q">' + render(q) + '</div><div class="g-opts' + (q.wide ? " wide" : "") + '">' + q.options.map(function (o, k) {
+        '<div class="g-q">' + render(q) + '</div><div class="g-opts' + (q.wide ? " wide" : "") + (q.cls ? " " + q.cls : "") + '">' + q.options.map(function (o, k) {
           return '<button class="g-opt" data-k="' + k + '">' + (q.optHtml ? q.optHtml(o) : esc(o)) + '<kbd>' + (k + 1) + '</kbd></button>';
         }).join("") + '</div><div class="g-explain" id="gEx" hidden></div>';
       var answered = false, shownAt = now();
@@ -562,29 +572,48 @@ window.PSY = window.PSY || {};
   }
 
   function runSeries(st, p, done) {
+    var L = p.level, KINDS = L === 0 ? ["add", "sub", "add2", "twice", "addBig"] : L === 1 ? ["add", "sub", "mul", "alt", "grow", "sq", "half", "twice", "shrink"] :
+      ["mul", "alt", "grow", "sq", "fib", "dbl", "mix", "inter", "cube", "addmul", "half", "prime", "mul3"];
+    var order = [], lastKind = null;
+    function nextKind() {
+      if (!order.length) { do { order = shuffle(KINDS); } while (order[0] === lastKind && KINDS.length > 1); }
+      lastKind = order.shift(); return lastKind;
+    }
     function gen() {
-      var L = p.level, kinds = L === 0 ? ["add", "add", "sub", "add2"] : L === 1 ? ["add", "sub", "mul", "alt", "grow", "sq"] : ["mul", "alt", "grow", "sq", "fib", "dbl", "mix", "inter"];
-      var kind = pick(kinds), s = [], rule = "", a, b, k;
+      var kind = nextKind(), s = [], rule = "", a, b, k, x, y, i;
       switch (kind) {
-        case "add": a = ri(1, L ? 30 : 10); k = ri(2, L ? 9 : 5); for (var i = 0; i < 6; i++) s.push(a + k * i); rule = "кожне число більше за попереднє на " + k; break;
+        case "add": a = ri(1, L ? 30 : 10); k = ri(2, L ? 9 : 5); for (i = 0; i < 6; i++) s.push(a + k * i); rule = "кожне число більше за попереднє на " + k; break;
+        case "addBig": a = ri(1, 9) * 10; k = 10; for (i = 0; i < 6; i++) s.push(a + k * i); rule = "щоразу додаємо 10"; break;
         case "add2": a = ri(1, 9); k = ri(1, 3) * 2; for (i = 0; i < 6; i++) s.push(a + k * i); rule = "щоразу додаємо " + k; break;
         case "sub": k = ri(2, L ? 9 : 4); a = k * 6 + ri(1, 20); for (i = 0; i < 6; i++) s.push(a - k * i); rule = "кожне число менше за попереднє на " + k; break;
+        case "twice": a = ri(1, 6); k = ri(1, L ? 4 : 2); for (i = 0; i < 6; i++) s.push(a + k * Math.floor(i / 2)); rule = "кожне число повторюється двічі, а потім більшає на " + k; break;
         case "mul": k = pick([2, 3]); a = ri(1, k === 2 ? 5 : 3); for (i = 0; i < 6; i++) s.push(a * Math.pow(k, i)); rule = "кожне число в " + k + " рази більше за попереднє"; break;
-        case "alt": a = ri(1, 20); var x = ri(2, 6), y = ri(1, 4) + 6; s.push(a); for (i = 1; i < 6; i++) s.push(s[i - 1] + (i % 2 ? x : y)); rule = "по черзі додаємо " + x + " і " + y; break;
+        case "half": k = ri(1, 3); a = k * 64; for (i = 0; i < 6; i++) s.push(a / Math.pow(2, i)); rule = "кожне число вдвічі менше за попереднє"; break;
+        case "alt": a = ri(1, 20); x = ri(2, 6); y = ri(1, 4) + 6; s.push(a); for (i = 1; i < 6; i++) s.push(s[i - 1] + (i % 2 ? x : y)); rule = "по черзі додаємо " + x + " і " + y; break;
         case "grow": a = ri(1, 15); k = ri(1, 3); s.push(a); for (i = 1; i < 6; i++) s.push(s[i - 1] + k + i - 1); rule = "щоразу додаємо на 1 більше: +" + k + ", +" + (k + 1) + ", +" + (k + 2) + "…"; break;
+        case "shrink": k = ri(1, 3); a = ri(40, 70); s.push(a); for (i = 1; i < 6; i++) s.push(s[i - 1] - (k + 6 - i)); rule = "щоразу віднімаємо на 1 менше: −" + (k + 5) + ", −" + (k + 4) + ", −" + (k + 3) + "…"; break;
         case "sq": a = ri(1, 5); for (i = 0; i < 6; i++) s.push((a + i) * (a + i)); rule = "квадрати чисел підряд: " + a + "², " + (a + 1) + "², " + (a + 2) + "²…"; break;
+        case "cube": a = ri(1, 3); for (i = 0; i < 6; i++) s.push(Math.pow(a + i, 3)); rule = "куби чисел підряд: " + a + "³, " + (a + 1) + "³, " + (a + 2) + "³…"; break;
         case "fib": a = ri(1, 5); b = ri(1, 6); s = [a, b]; for (i = 2; i < 6; i++) s.push(s[i - 1] + s[i - 2]); rule = "кожне число — сума двох попередніх"; break;
         case "dbl": a = ri(1, 20); s.push(a); k = 1; for (i = 1; i < 6; i++) { s.push(s[i - 1] + k); k *= 2; } rule = "різниця щоразу подвоюється: +1, +2, +4, +8…"; break;
         case "mix": a = ri(1, 4); s.push(a); for (i = 1; i < 6; i++) s.push(s[i - 1] * 2 + 1); rule = "кожне наступне = попереднє × 2 + 1"; break;
+        case "mul3": a = ri(1, 3); s.push(a); for (i = 1; i < 6; i++) s.push(s[i - 1] * 3 - 1); rule = "кожне наступне = попереднє × 3 − 1"; break;
+        case "addmul": a = ri(1, 4); k = ri(1, 3); s.push(a); for (i = 1; i < 6; i++) s.push(i % 2 ? s[i - 1] + k : s[i - 1] * 2); rule = "по черзі: +" + k + ", потім × 2"; break;
+        case "prime": var PR = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41]; a = ri(0, 5); s = PR.slice(a, a + 6); rule = "прості числа підряд — ті, що діляться лише на 1 і на себе"; break;
         case "inter": a = ri(1, 9); b = ri(20, 40); x = ri(2, 5); y = ri(1, 3); for (i = 0; i < 6; i++) s.push(i % 2 ? b - y * ((i - 1) / 2) : a + x * (i / 2)); rule = "два ряди через одне: " + a + ", " + (a + x) + ", " + (a + 2 * x) + "… (+" + x + ") і " + b + ", " + (b - y) + "… (−" + y + ")"; break;
       }
-      var ans = s[5], shown = s.slice(0, 5), lastStep = shown[4] - shown[3];
-      var wr = rule.indexOf("два ряди") === 0 ? [a + 3 * x, ans - y, ans + y, b - y * 3, ans + 1] : [shown[4] + lastStep, ans + (lastStep || 1), ans - 1, shown[4] * 2, ans + 2];
+      // from 9 years on, about every third task hides a number in the middle instead of the last one
+      var gap = L > 0 && kind !== "twice" && Math.random() < 0.33 ? ri(2, 4) : 5, ans = s[gap];
+      var cells = s.slice(0, gap === 5 ? 5 : 6).map(function (v, j) { return j === gap ? null : v; });
+      if (gap === 5) cells.push(null);
+      var step = gap === 5 ? s[4] - s[3] : s[gap + 1] - s[gap - 1];
+      var wr = kind === "inter" ? [ans - y, ans + y, ans + x, ans - x, ans + 1] : gap === 5 ? [s[4] + step, ans + (step || 1), ans - 1, s[4] * 2, ans + 2] : [ans + 1, ans - 1, ans + 2, ans - 2, s[gap - 1] + s[gap + 1]];
       var o = options(ans, wr);
-      return { shown: shown, options: o.options, answer: o.answer, explain: "Правило: " + rule + (/…$/.test(rule) ? " " : ". ") + "Отже, далі " + ans + "." };
+      return { cells: cells, options: o.options, answer: o.answer, explain: "Правило: " + rule + (/…$/.test(rule) ? " " : ". ") + (gap === 5 ? "Отже, далі " : "Отже, на місці знака питання — ") + ans + "." };
     }
-    if (p.capture) return p.capture(gen, function (q) { return '<div class="g-series">' + q.shown.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '<span class="g-qmark">?</span></div>'; });
-    quiz(st, p, gen, function (q) { return '<div class="g-series">' + q.shown.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '<span class="g-qmark">?</span></div>'; }, done, "Завдання");
+    var render = function (q) { return '<div class="g-series">' + q.cells.map(function (x) { return x === null ? '<span class="g-qmark">?</span>' : '<span>' + x + '</span>'; }).join("") + '</div>'; };
+    if (p.capture) return p.capture(gen, render);
+    quiz(st, p, gen, render, done, "Завдання");
   }
 
   var SHAPES = ["circle", "square", "triangle"], COLORS = ["#8fb3ff", "#f5a3b8", "#7fd1c7"], CNAMES = ["синій", "рожевий", "бірюзовий"], SNAMES = ["коло", "квадрат", "трикутник"];
@@ -635,67 +664,14 @@ window.PSY = window.PSY || {};
     }, done, "Завдання");
   }
 
-  var NAMES = ["Оля", "Марко", "Ірина", "Тарас", "Соня", "Денис", "Віра", "Остап", "Ліза", "Богдан"];
-  var REL = [
-    { more: "вищий", moreF: "вища", top: "найвищий", topF: "найвища", bottom: "найнижчий", bottomF: "найнижча" },
-    { more: "старший", moreF: "старша", top: "найстарший", topF: "найстарша", bottom: "наймолодший", bottomF: "наймолодша" },
-    { more: "швидший", moreF: "швидша", top: "найшвидший", topF: "найшвидша", bottom: "найповільніший", bottomF: "найповільніша" }
-  ];
-  var FEM = { "Оля": 1, "Ірина": 1, "Соня": 1, "Віра": 1, "Ліза": 1 };
-  var ACC = { "Оля": "Олю", "Марко": "Марка", "Ірина": "Ірину", "Тарас": "Тараса", "Соня": "Соню", "Денис": "Дениса", "Віра": "Віру", "Остап": "Остапа", "Ліза": "Лізу", "Богдан": "Богдана" };
-  /* conditional rules: R = the rule, P/Q = facts, NP/NQ = their negations (all whole sentences) */
-  var PQ = [
-    { R: "Якщо йде дощ, то асфальт мокрий", P: "Йде дощ", Q: "Асфальт мокрий", NP: "Дощу немає", NQ: "Асфальт сухий" },
-    { R: "Якщо натиснути вимикач, то лампа світить", P: "Вимикач натиснули", Q: "Лампа світить", NP: "Вимикач не натискали", NQ: "Лампа не світить" },
-    { R: "Якщо Ніна виграє турнір, то отримає кубок", P: "Ніна виграла турнір", Q: "Ніна отримала кубок", NP: "Ніна не виграла турнір", NQ: "Ніна не отримала кубка", name: true },
-    { R: "Якщо завести будильник, то він задзвонить зранку", P: "Будильник завели", Q: "Будильник задзвонив зранку", NP: "Будильник не заводили", NQ: "Будильник зранку не задзвонив" }
-  ];
-  function lc(t) { return t.charAt(0).toLowerCase() + t.slice(1); }
-  var CONDS = [
-    { kind: "if", valid: true, given: "P", concl: "Q", why: "правило прямо каже, що так буде" },
-    { kind: "if", valid: false, given: "Q", concl: "P", why: "це могло статися і з іншої причини: з «якщо А, то Б» і «Б» не випливає «А»" },
-    { kind: "if", valid: true, given: "NQ", concl: "NP", why: "якби перша умова виконалася, був би й наслідок; наслідку немає — отже, і умови не було" },
-    { kind: "if", valid: false, given: "NP", concl: "NQ", why: "наслідок може статися і без цієї умови" },
-    { kind: "set", valid: true, text: "Усі {A} — {B}. Усі {B} — {C}. Чи правда, що всі {A} — {C}?", why: "якщо всі {A} входять до {B.g}, а всі {B} — до {C.g}, то й усі {A} входять до {C.g}" },
-    { kind: "set", valid: false, text: "Усі {A} — {B}. Деякі {B} — {C}. Чи правда, що деякі {A} — {C}?", why: "ті {B}, які є {C.i}, можуть бути зовсім не {A.i} — з умов це не випливає" },
-    { kind: "set", valid: false, text: "Серед {A.g} немає {B.g}. Деякі {B} — {C}. Чи правда, що серед {A.g} немає {C.g}?", why: "деякі {A} можуть бути {C.i} — тими, що не є {B.i}" }
-  ];
-  /* [називний, родовий, орудний] множини; вигадані слова відмінюються як звичайні */
-  var WORDS = [
-    [["блімки", "блімок", "блімками"], ["зорки", "зорок", "зорками"], ["тапи", "тапів", "тапами"]],
-    [["горобці", "горобців", "горобцями"], ["птахи", "птахів", "птахами"], ["тварини", "тварин", "тваринами"]],
-    [["флюби", "флюбів", "флюбами"], ["граки", "граків", "граками"], ["мімзи", "мімз", "мімзами"]],
-    [["троянди", "троянд", "трояндами"], ["квіти", "квітів", "квітами"], ["рослини", "рослин", "рослинами"]],
-    [["вульки", "вульок", "вульками"], ["пеструни", "пеструнів", "пеструнами"], ["дріми", "дрімів", "дрімами"]]
-  ];
+  /* reasoning and word tasks live in games-logic.js (PSY.GameLogic) */
   function runLogic(st, p, done) {
-    function order() {
-      var n = p.level === 0 ? 3 : pick([3, 4]), people = shuffle(NAMES).slice(0, n), rel = pick(REL);
-      var facts = [], i; for (i = 0; i < n - 1; i++) facts.push(people[i] + " " + (FEM[people[i]] ? rel.moreF : rel.more) + " за " + ACC[people[i + 1]]);
-      var askTop = Math.random() < 0.5, ans = askTop ? people[0] : people[n - 1];
-      return { text: shuffle(facts).join(". ") + ". Хто " + (askTop ? rel.top : rel.bottom) + "?", options: shuffle(people), ansName: ans,
-        explain: "Розставте всіх по черзі: " + people.join(" → ") + ". Отже, " + (askTop ? (FEM[ans] ? rel.topF : rel.top) : (FEM[ans] ? rel.bottomF : rel.bottom)) + " — " + ans + "." };
-    }
-    function cond() {
-      var pool = p.level === 1 ? CONDS.slice(0, 4) : CONDS, c = pick(pool), opts = ["Так, це точно випливає", "Не обов'язково"], text, why;
-      if (c.kind === "if") {
-        var pq = pick(PQ);
-        text = pq.R + ". " + pq[c.given] + ". Чи можна зробити висновок, що " + (pq.name ? pq[c.concl] : lc(pq[c.concl])) + "?";
-        why = c.why;
-      } else {
-        var w = pick(WORDS);
-        var fill = function (t) { return t.replace(/\{([ABC])(?:\.([gi]))?\}/g, function (_, L, f) { return w["ABC".indexOf(L)][f === "g" ? 1 : f === "i" ? 2 : 0]; }); };
-        text = fill(c.text); why = fill(c.why);
-      }
-      return { text: text, options: opts, answer: c.valid ? 0 : 1, explain: (c.valid ? "Випливає: " : "Не випливає: ") + why + "." };
-    }
-    function gen(r) {
-      var q = p.level === 0 || (r % 2 === 0) ? order() : cond();
-      if (q.ansName) q.answer = q.options.indexOf(q.ansName);
-      return q;
-    }
-    if (p.capture) return p.capture(gen, function (q) { return '<p class="g-text">' + esc(q.text) + '</p>'; });
-    quiz(st, p, gen, function (q) { return '<p class="g-text">' + esc(q.text) + '</p>'; }, done, "Задача");
+    var gen = PSY.GameLogic.logic(p.level);
+    if (p.capture) return p.capture(gen, PSY.GameLogic.render);
+    quiz(st, p, gen, PSY.GameLogic.render, done, "Задача");
+  }
+  function runVerbal(st, p, done) {
+    quiz(st, p, PSY.GameLogic.verbal(p.level), PSY.GameLogic.render, done, "Завдання");
   }
 
   function runHanoi(st, p, done) {
