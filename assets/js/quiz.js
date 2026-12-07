@@ -69,6 +69,9 @@ window.PSY = window.PSY || {};
         var wrong = qs.map(function (item, k) { return { item: item, a: answers[k] }; }).filter(function (x) { return !x.a.ok; });
         var weak = {};
         wrong.forEach(function (x) { if (x.item.src.from) weak[x.item.src.from.id] = x.item.src.from; });
+        /* wrong answers become flashcards, so they come back later */
+        var carded = 0;
+        if (PSY.Cards) { wrong.forEach(function (x) { if (x.item.src.qid && PSY.Cards.addMistake(x.item.src.qid)) carded++; }); if (carded) PSY.Cards.saveNow(); }
         el.innerHTML =
           '<div class="quiz-result">' +
           '<div class="ring" style="--p:' + pct + '"><span>' + pct + '%</span></div>' +
@@ -81,6 +84,7 @@ window.PSY = window.PSY || {};
           (Object.keys(weak).length ? '<div class="weak"><h3>Варто повторити</h3>' + Object.keys(weak).map(function (k) {
             return '<a class="chip" href="#/a/' + weak[k].section + '/' + k + '">' + PSY.icon("book") + esc(weak[k].title) + '</a>';
           }).join("") + '</div>' : '') +
+          (carded ? '<p class="quiz-carded">' + PSY.icon("layers") + '<span>' + (carded === 1 ? 'Питання з помилкою додано' : 'Питання з помилками (' + carded + ') додано') + ' до <a href="#/cards">повторення</a>. Сайт покаже ' + (carded === 1 ? 'його' : 'їх') + ' завтра, а потім — з дедалі більшими перервами, доки не запам\'ятаються.</span></p>' : '') +
           (wrong.length ? '<div class="review"><h3>Розбір помилок</h3>' + wrong.map(function (x) {
             var q = x.item.src;
             return '<div class="review-item"><p class="rq">' + esc(q.q) + '</p>' +
