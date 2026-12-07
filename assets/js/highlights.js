@@ -202,12 +202,15 @@ window.PSY = window.PSY || {};
     else if (mode === "overlap") html += '<span class="sep"></span><button class="mk-act" data-act="erase" title="Стерти маркер">' + PSY.icon("eraser") + '</button>';
     bar.innerHTML = html;
     bar.hidden = false;
+    placeBar(rect, opts.end);
+  }
+  function placeBar(rect, endRect) {
     var bw = bar.offsetWidth, bh = bar.offsetHeight;
     var x = rect.left + rect.width / 2 - bw / 2, y;
     if (touchMode) {
       // phones/tablets: the system copy menu sits above the selection, so our bar goes under it,
       // below the selection handles; if there is no room, above the system menu
-      var end = opts.end || rect;
+      var end = endRect || rect;
       x = end.left + end.width / 2 - bw / 2;
       y = end.bottom + 34;
       if (y + bh > window.innerHeight - 12) y = Math.max(64, rect.top - bh - 72);
@@ -216,6 +219,7 @@ window.PSY = window.PSY || {};
       if (y < 64) y = rect.bottom + 10;
     }
     x = Math.max(8, Math.min(window.innerWidth - bw - 8, x));
+    y = Math.max(64, Math.min(window.innerHeight - bh - 10, y));   // keep it on screen even when the selection runs off it
     bar.style.left = x + "px";
     bar.style.top = y + "px";
     bar.classList.toggle("names-below", y < 110);   // colour names show under the swatches near the top
@@ -235,7 +239,7 @@ window.PSY = window.PSY || {};
     if (!root.contains(range.commonAncestorContainer) && !range.intersectsNode(root)) { hideBar(); return; }
     var off = rangeToOffsets(range);
     if (!off) { hideBar(); return; }
-    if (pending && !pending.id && pending.s === off.s && pending.e === off.e && !bar.hidden) return; // same selection
+    if (pending && !pending.id && pending.s === off.s && pending.e === off.e && !bar.hidden) { reposition(); return; } // same selection
     var text = fullText().slice(off.s, off.e), box = range.getBoundingClientRect();
     pending = { s: off.s, e: off.e, aid: aid, text: text, rect: box };
     var overlap = PSY.store.highlights(aid).some(function (h) { return !h.lost && h.s < off.e && h.e > off.s; });
@@ -275,7 +279,28 @@ window.PSY = window.PSY || {};
     showBar(m.getBoundingClientRect(), "existing", h.c);
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") hideBar(); });
-  window.addEventListener("scroll", function () { if (pending) hideBar(); }, { passive: true });
+  /* while the page scrolls (e.g. a long selection on a tablet) the bar follows the selection instead of disappearing */
+  var scrollT = 0;
+  window.addEventListener("scroll", function () {
+    if (!pending || !bar || bar.hidden) return;
+    clearTimeout(scrollT); scrollT = setTimeout(reposition, 60);
+  }, { passive: true });
+  function reposition() {
+    if (!pending || !bar || bar.hidden || !root) return;
+    var rect, end;
+    if (pending.id) {
+      var ms = root.querySelectorAll('mark[data-hl="' + pending.id + '"]');
+      if (!ms.length) { hideBar(); return; }
+      rect = ms[0].getBoundingClientRect(); end = ms[ms.length - 1].getBoundingClientRect();
+    } else {
+      var sel = window.getSelection();
+      if (!sel || !sel.rangeCount || sel.isCollapsed) { hideBar(); return; }
+      var range = sel.getRangeAt(0), rects = range.getClientRects();
+      rect = rects.length ? rects[0] : range.getBoundingClientRect(); end = rects.length ? rects[rects.length - 1] : rect;
+      pending.rect = range.getBoundingClientRect();
+    }
+    placeBar(rect, end);
+  }
   window.addEventListener("resize", hideBar);
   document.addEventListener("psy:highlights", function (e) {
     if (root && e.detail && (e.detail.all || (e.detail.note && e.detail.aid === aid))) { if (e.detail.all) hideBar(); render(); }

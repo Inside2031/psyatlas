@@ -882,7 +882,7 @@ window.PSY = window.PSY || {};
       var head = sc === "all" || big ? '<h3 class="sum-art">' + (g.entry ? '<a href="#/a/' + g.entry.section.id + '/' + g.id + '">' + PSY.icon(g.entry.meta.icon) + esc(title) + '</a>' : esc(title)) + '</h3>' : "";
       return '<div class="sum-group">' + head + items.map(function (h) {
         return '<div class="sum-item c-' + h.c + (h.lost ? " lost" : "") + '" data-aid="' + g.id + '" data-id="' + h.id + '">' +
-          '<span class="sum-label">' + esc(PSY.markerName(h.c)) + '</span>' +
+          '<button class="sum-label sum-recolor" title="Змінити колір і категорію">' + esc(PSY.markerName(h.c)) + PSY.icon("chevron", "sum-chev") + '</button>' +
           '<p>' + esc(h.d || h.t) + '</p>' + (h.lost ? '<small class="muted">Текст статті змінився — фрагмент не знайдено.</small>' : '') +
           '<div class="sum-note">' + (h.n ? '<p class="sum-note-text">' + PSY.icon("note") + '<span>' + esc(h.n) + '</span></p>' : '') +
           '<button class="sum-note-btn">' + PSY.icon(h.n ? "pencil" : "note") + (h.n ? 'Змінити примітку' : 'Додати примітку') + '</button></div>' +
@@ -900,12 +900,31 @@ window.PSY = window.PSY || {};
       it.addEventListener("click", function (e) {
         if (e.target.closest(".sum-del")) { PSY.HL.remove(aid, id); return; }
         if (e.target.closest(".sum-note")) { if (e.target.closest(".sum-note-btn")) editNote(it, aid, id); return; }
+        if (e.target.closest(".sum-recolor")) { recolorPicker(it, aid, id); return; }
+        if (e.target.closest(".sum-picker")) {
+          var pc = e.target.closest("[data-pc]"); if (pc) PSY.store.updateHighlight(aid, id, { c: pc.getAttribute("data-pc") });
+          if (e.target.closest("[data-pal]")) PSY.Palette.open({});
+          return;
+        }
         var en = INDEX[aid]; if (!en) return;
         var go = function () { PSY.HL.flash(id); if (window.innerWidth < 900) closeDrawer(); };
         if (currentRoute.name === "article" && currentRoute.aid === aid) go();
         else { skipRestore = true; location.hash = "#/a/" + en.section.id + "/" + aid; setTimeout(go, 120); }
       });
     });
+  }
+
+  /* change a highlight's colour (its category) right in the summary */
+  function recolorPicker(it, aid, id) {
+    var open = it.querySelector(".sum-picker");
+    $$(".sum-picker").forEach(function (p) { p.remove(); });
+    if (open) return;
+    var h = PSY.store.highlights(aid).find(function (x) { return x.id === id; }); if (!h) return;
+    var box = document.createElement("div"); box.className = "sum-picker";
+    box.innerHTML = PSY.MARKERS.map(function (m) {
+      return '<button class="sum-pc c-' + m.id + (m.id === h.c ? " on" : "") + '" data-pc="' + m.id + '"><i class="dot dot-' + m.id + '"></i>' + esc(m.name) + '</button>';
+    }).join("") + '<button class="sum-pc tool" data-pal>' + PSY.icon("plus") + 'Кольори…</button>';
+    it.querySelector(".sum-recolor").insertAdjacentElement("afterend", box);
   }
 
   /* note under a highlight: saved when the field loses focus, Ctrl/Cmd+Enter saves, Esc cancels */
