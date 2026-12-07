@@ -64,6 +64,8 @@ window.PSY = window.PSY || {};
     eye: '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
     neuron: '<circle cx="12" cy="10" r="3"/><path d="M12 13v8M12 21l-3 1.5M12 21l3 1.5"/><path d="M9.5 8.5L5 5M14.5 8.5L19 5M9 10.5H4M15 10.5h5"/>',
     wave: '<path d="M3 12h2l2-5 3 10 3-14 3 13 2-4h3"/>',
+    signpost: '<path d="M12 21V3.5"/><path d="M5 5.5h11l3 2.5-3 2.5H5z"/><path d="M19 12.5H8.5l-3 2.5 3 2.5H19z"/>',
+    quest: '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 114 2c-.9.5-1.6 1-1.6 2v.4"/><path d="M12 16.9h.01"/>',
     layers: '<path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5"/><path d="M3.5 16l8.5 4.5 8.5-4.5"/>',
     chat: '<path d="M4 5.5h16v10H9l-4.5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/>',
     bell: '<path d="M6 16.5V11a6 6 0 0112 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/>',

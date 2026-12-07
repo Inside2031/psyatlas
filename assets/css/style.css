@@ -1621,3 +1621,78 @@ html[data-theme="light"] .cd-actions kbd { background: rgba(255, 255, 255, .25);
   .cd-hard li { flex-wrap: wrap; }
   .cd-group li { align-items: flex-start; }
 }
+
+/* ---------- situations and myths ---------- */
+.quiz-case { margin: 0 0 18px; padding: 14px 16px; border-radius: var(--radius-sm); background: rgba(255, 201, 139, .07); border-left: 3px solid var(--peach); }
+.quiz-case b { display: block; font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--peach); margin-bottom: 6px; }
+.quiz-case p { margin: 0; font-family: var(--font-read); font-size: 16.5px; line-height: 1.65; color: var(--text); }
+.rcase { margin: 0 0 4px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--peach); }
+.cd-case-t { margin: 0 0 6px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--peach); }
+.cd-case { font-family: var(--font-read); font-size: 16px; line-height: 1.6; color: var(--text-2); margin: 0 0 14px; }
+.ap-cta { margin-top: 16px; background: linear-gradient(135deg, rgba(255, 201, 139, .1), rgba(245, 163, 184, .06)); border-color: rgba(255, 201, 139, .3); }
+.ap-top { padding: 22px; border-radius: var(--radius); background: linear-gradient(135deg, rgba(255, 201, 139, .1), rgba(143, 179, 255, .05)); border: 1px solid rgba(255, 201, 139, .28); margin-bottom: 26px; }
+.ap-game-box { background: linear-gradient(135deg, rgba(245, 163, 184, .11), rgba(185, 164, 255, .06)); border-color: rgba(245, 163, 184, .3); }
+.ap-top-main small { display: block; }
+.ap-top-main > b { display: block; font-size: 40px; line-height: 1.1; font-weight: 800; color: var(--peach); margin: 2px 0 10px; }
+.ap-top-main > b span { font-size: 18px; color: var(--muted); font-weight: 600; }
+.ap-top-main .meter { max-width: 420px; }
+.ap-top-main .meter span { background: linear-gradient(90deg, var(--peach), var(--rose)); }
+.ap-top-main h2 { font-size: 22px; margin: 2px 0 6px; }
+.ap-top-main p { margin: 0; color: var(--text-2); font-size: 14.5px; }
+.ap-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.ap-note { font-size: 13.5px; margin: 14px 0 0; }
+.ap-groups { display: grid; gap: 8px; margin-bottom: 26px; }
+.ap-group { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--panel); border: 1px solid var(--line-soft); }
+.ap-gt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.ap-gt b { font-size: 14.5px; }
+.ap-gt small { font-size: 12.5px; }
+.ap-dots { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.ap-dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--panel-3); }
+.ap-dots i.ok { background: var(--ok); } .ap-dots i.bad { background: var(--bad); }
+.ap-bar { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-bottom: 8px; }
+.ap-bar .vis-filter { margin: 0; }
+.ap-gh { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; font-size: 17px; margin: 22px 0 10px; }
+.ap-gh small { font-size: 12.5px; font-weight: 500; }
+.ap-myths { display: grid; gap: 8px; }
+.ap-myth { border-radius: var(--radius-sm); background: var(--panel); border: 1px solid var(--line-soft); transition: border-color .15s; }
+.ap-myth[open] { border-color: var(--line); }
+.ap-myth > summary { display: flex; gap: 12px; align-items: flex-start; padding: 13px 14px; cursor: pointer; list-style: none; }
+.ap-myth > summary::-webkit-details-marker { display: none; }
+.ap-myth > summary:hover { background: var(--panel-2); border-radius: var(--radius-sm); }
+.ap-claim { flex: 1; min-width: 0; font-size: 15px; font-weight: 600; line-height: 1.45; color: var(--text); }
+.ap-chev { width: 16px; height: 16px; color: var(--muted); flex: none; margin-top: 3px; transition: transform .2s; }
+.ap-myth[open] .ap-chev { transform: rotate(90deg); }
+.ap-tag { display: inline-block; flex: none; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: 3px 7px; border-radius: 6px; margin-top: 1px; }
+.ap-tag.myth { color: var(--rose); background: rgba(245, 163, 184, .13); }
+.ap-tag.fact { color: var(--ok); background: rgba(127, 209, 160, .13); margin-right: 4px; }
+.ap-fact { padding: 2px 14px 14px; animation: cdIn .2s ease; }
+.ap-fact > p { margin: 0 0 10px; font-family: var(--font-read); font-size: 15.5px; line-height: 1.65; color: var(--text-2); }
+.ap-ref { font-family: var(--font-ui); font-size: 10.5px; font-weight: 700; color: var(--accent); margin-left: 1px; cursor: help; }
+.ap-srcs { margin: 0 0 10px; padding-left: 22px; font-size: 12.5px; color: var(--muted); display: grid; gap: 3px; }
+.ap-srcs a { color: var(--text-2); }
+.ap-home { margin-bottom: 8px; }
+/* myth-or-fact game */
+.ap-say { font-size: 22px; font-weight: 700; line-height: 1.4; margin: 0; color: var(--text); }
+.ap-choice { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+.ap-pick { position: relative; padding: 16px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: inherit; cursor: pointer; transition: border-color .15s, background .15s, transform .1s; }
+.ap-pick b { font-size: 17px; }
+.ap-pick.myth b { color: var(--rose); } .ap-pick.fact b { color: var(--ok); }
+.ap-pick.myth:hover { border-color: var(--rose); background: rgba(245, 163, 184, .08); }
+.ap-pick.fact:hover { border-color: var(--ok); background: rgba(127, 209, 160, .08); }
+.ap-pick:hover { transform: translateY(-1px); }
+.ap-pick kbd { position: absolute; top: 7px; right: 8px; font-family: var(--font-ui); font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 5px; background: var(--panel-3); color: var(--muted); }
+.ap-stmt.right { border-color: rgba(127, 209, 160, .5); }
+.ap-stmt.wrong { border-color: rgba(245, 154, 154, .5); }
+.ap-verdict { display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 800; margin: 0 0 10px; }
+.ap-verdict.ok { color: var(--ok); } .ap-verdict.bad { color: var(--bad); }
+.ap-verdict .ico { width: 20px; height: 20px; }
+.ap-stmt .cd-def b { color: var(--text); }
+@media (hover: none) { .ap-pick kbd { display: none; } }
+@media (max-width: 600px) {
+  .ap-group { flex-wrap: wrap; }
+  .ap-say { font-size: 19px; }
+  .ap-top-main > b { font-size: 34px; }
+  .ap-bar .ghost-btn { display: none; }
+  .quiz-case p { font-size: 15.5px; }
+}
+.ap-ref + .ap-ref::before { content: ","; margin-right: 1px; }

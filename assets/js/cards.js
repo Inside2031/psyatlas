@@ -21,7 +21,7 @@ window.PSY = window.PSY || {};
     var c = {}, rc = obj(raw.c);
     Object.keys(rc).forEach(function (id) {
       var x = rc[id];
-      if (!x || typeof x !== "object" || !/^(t|r|q):[a-z0-9:-]{1,80}$/.test(id)) return;
+      if (!x || typeof x !== "object" || !/^(t|r|q|s):[a-z0-9:-]{1,80}$/.test(id)) return;
       if (x.del) { c[id] = { del: 1, t: +x.t || 0 }; return; }
       c[id] = { a: typeof x.a === "string" ? x.a : "", due: isFinite(x.due) ? +x.due : today(), iv: isFinite(x.iv) ? Math.max(0, +x.iv) : 0,
         ef: isFinite(x.ef) ? Math.min(3.2, Math.max(1.3, +x.ef)) : 2.5, n: +x.n || 0, l: +x.l || 0,
@@ -65,6 +65,7 @@ window.PSY = window.PSY || {};
     var x = D.c[id]; if (!x || x.del) return false;
     var p = id.split(":");
     if (p[0] === "q") return !!question(id, x);
+    if (p[0] === "s") return !!(PSY.Applied && PSY.Applied.situation(p[1]));
     return !!gl(p[1]);
   }
   function mask(text, term) {                                  // hide the term itself in its explanation (reverse cards)
@@ -79,6 +80,12 @@ window.PSY = window.PSY || {};
   function view(id) {
     var x = D.c[id], p = id.split(":"), e = arts()[x.a], topic = e ? e.group.title : "", aTitle = e ? e.meta.title : "";
     var link = e ? '<a class="cd-link" href="' + artHref(x.a) + '">' + PSY.icon("book") + esc(aTitle) + '</a>' : "";
+    if (p[0] === "s") {
+      var s = PSY.Applied.situation(p[1]);
+      return { kind: "Ситуація з життя", topic: topic,
+        front: '<p class="cd-case-t">' + esc(s.title) + '</p><p class="cd-case">' + esc(s.text) + '</p><p class="cd-q">' + esc(s.q) + '</p><ol class="cd-opts">' + s.options.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join("") + '</ol><p class="cd-hint">Згадайте правильну відповідь</p>',
+        back: '<p class="cd-ans">' + PSY.icon("check") + esc(s.options[s.answer]) + '</p><p class="cd-def">' + esc(s.explain) + '</p>' + link };
+    }
     if (p[0] === "q") {
       var q = question(id, x);
       return { kind: "Питання, у якому ви помилилися", topic: topic,
@@ -124,6 +131,13 @@ window.PSY = window.PSY || {};
   }
   /* a wrong answer in a test: new card, or an old one goes back to the start */
   function addMistake(qid) {
+    if (/^s:/.test(String(qid))) {                             // a situation answered wrongly
+      var sid = String(qid).slice(2), s = PSY.Applied && PSY.Applied.situation(sid), y = D.c[qid];
+      if (!s) return false;
+      if (y && !y.del) Object.assign(y, { iv: 0, st: "learn", due: today() + 1, l: y.st === "new" ? y.l : y.l + 1, ef: y.st === "new" ? y.ef : Math.max(1.3, y.ef - 0.2), t: Date.now() });
+      else D.c[qid] = fresh(s.aid, { st: "learn", due: today() + 1 });
+      return true;
+    }
     var p = String(qid || "").split(":"), a = PSY.articles && PSY.articles[p[0]], idx = +p[1];
     if (!a || !a.quiz || !a.quiz[idx]) return false;
     var id = "q:" + p[0] + ":" + idx, x = D.c[id], k = a.quiz[idx].q.slice(0, 80);

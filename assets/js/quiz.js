@@ -29,6 +29,7 @@ window.PSY = window.PSY || {};
         el.innerHTML = header() +
           '<div class="quiz-card">' +
           (q.from ? '<div class="quiz-from">' + esc(q.from.title) + '</div>' : '') +
+          (q.case ? '<div class="quiz-case">' + (q.caseTitle ? '<b>' + esc(q.caseTitle) + '</b>' : '') + '<p>' + esc(q.case) + '</p></div>' : '') +
           '<h2 class="quiz-q">' + esc(q.q) + '</h2>' +
           '<div class="quiz-options">' + item.order.map(function (oi, k) {
             return '<button class="opt" data-oi="' + oi + '"><span class="opt-key">' + "АБВГДЕ"[k] + '</span><span>' + esc(q.options[oi]) + '</span></button>';
@@ -60,7 +61,8 @@ window.PSY = window.PSY || {};
 
       function finish() {
         var right = answers.filter(function (a) { return a.ok; }).length;
-        var rec = PSY.progress.saveQuiz(opts.key, right, qs.length);
+        var rec = opts.noSave ? { tries: 1, best: Math.round(right / qs.length * 100) } : PSY.progress.saveQuiz(opts.key, right, qs.length);
+        if (opts.onResult) opts.onResult(qs.map(function (item, k) { return { src: item.src, ok: !!(answers[k] && answers[k].ok) }; }));
         var pct = Math.round(right / qs.length * 100);
         var verdict = pct >= 90 ? "Відмінно! Ви добре засвоїли матеріал." :
           pct >= 70 ? "Добре! Перегляньте помилки нижче — і буде відмінно." :
@@ -84,10 +86,10 @@ window.PSY = window.PSY || {};
           (Object.keys(weak).length ? '<div class="weak"><h3>Варто повторити</h3>' + Object.keys(weak).map(function (k) {
             return '<a class="chip" href="#/a/' + weak[k].section + '/' + k + '">' + PSY.icon("book") + esc(weak[k].title) + '</a>';
           }).join("") + '</div>' : '') +
-          (carded ? '<p class="quiz-carded">' + PSY.icon("layers") + '<span>' + (carded === 1 ? 'Питання з помилкою додано' : 'Питання з помилками (' + carded + ') додано') + ' до <a href="#/cards">повторення</a>. Сайт покаже ' + (carded === 1 ? 'його' : 'їх') + ' завтра, а потім — з дедалі більшими перервами, доки не запам\'ятаються.</span></p>' : '') +
+          (carded ? '<p class="quiz-carded">' + PSY.icon("layers") + '<span>' + (wrong[0].item.src.sid ? (carded === 1 ? 'Ситуацію з помилкою додано' : 'Ситуації з помилками (' + carded + ') додано') : (carded === 1 ? 'Питання з помилкою додано' : 'Питання з помилками (' + carded + ') додано')) + ' до <a href="#/cards">повторення</a>. Сайт покаже ' + (carded === 1 ? 'його' : 'їх') + ' завтра, а потім — з дедалі більшими перервами, доки не запам\'ятаються.</span></p>' : '') +
           (wrong.length ? '<div class="review"><h3>Розбір помилок</h3>' + wrong.map(function (x) {
             var q = x.item.src;
-            return '<div class="review-item"><p class="rq">' + esc(q.q) + '</p>' +
+            return '<div class="review-item">' + (q.caseTitle ? '<p class="rcase">' + esc(q.caseTitle) + '</p>' : '') + '<p class="rq">' + esc(q.q) + '</p>' +
               '<p class="ra bad">' + PSY.icon("cross") + 'Ваша відповідь: ' + esc(q.options[x.a.chosen]) + '</p>' +
               '<p class="ra ok">' + PSY.icon("check") + 'Правильно: ' + esc(q.options[q.answer]) + '</p>' +
               (q.explain ? '<p class="rx">' + esc(q.explain) + '</p>' : '') + '</div>';

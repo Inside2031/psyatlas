@@ -196,6 +196,7 @@ window.PSY = window.PSY || {};
       '<div><h3>Усі тести в одному місці</h3><p>Тести до кожної статті, до кожної теми, підсумковий тест розділу і свій тест із кількох тем. Загальні тести беруть питання лише з того, що ви вже пройшли.</p>' +
       '<div class="tests-stats"><span><b>' + tPassed + '</b> з ' + tAll.length + ' тестів статей</span><span><b>' + gDone + '</b> з ' + gAll + ' тестів тем</span><span><b>' + exDone + '</b> з ' + exAll.length + ' ' + words(exAll.length, "підсумкового", "підсумкових", "підсумкових") + '</span></div></div>' +
       '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
+    if (PSY.Applied) html += '<h2 class="section-h">Застосувати знання</h2><div class="g-grid ap-home">' + PSY.Applied.homeCards(visCard) + '</div>';
 
     var gList = PSY.Games.list.filter(function (g) { return !g.hidden; });
     var played = gList.filter(function (g) { return PSY.games.played(g.id); }).length;
@@ -293,6 +294,7 @@ window.PSY = window.PSY || {};
       '</header>' + hint +
       '<div class="article-body" id="articleBody">' + a.body + '</div>' +
       (PSY.Cards ? PSY.Cards.articleBlock(id) : '') +
+      (PSY.Applied ? PSY.Applied.articleBlock(id) : '') +
       (PSY.Visual ? PSY.Visual.articleBlock(id) : '') +
       '<section class="quiz-cta">' + tile("quiz", "violet", "lg") + '<div><h2>Перевірте себе</h2><p>' + (a.quiz || []).length + ' ' + words((a.quiz || []).length, "питання", "питання", "питань") + ' за цією статтею з поясненнями до кожної відповіді.' + (q ? ' Ваш найкращий результат: <b>' + q.best + '%</b>.' : '') + '</p></div>' +
       '<a class="primary-btn" href="#/q/' + e.section.id + '/' + id + '">Пройти тест' + PSY.icon("arrowRight") + '</a></section>' +
@@ -514,6 +516,7 @@ window.PSY = window.PSY || {};
       aboutBlock("user", "violet", "Обліковий запис", "<p>Кнопка <b>«Увійти»</b> вгорі дозволяє зареєструватися поштою й паролем. Тоді виділення, примітки, кольори, прочитані статті й результати тестів зберігаються в обліковому записі, і ви бачите той самий прогрес на телефоні, планшеті й комп'ютері. Без входу все працює як раніше, але прогрес зберігається лише в цьому браузері.</p>") +
       aboutBlock("mask", "violet", "Психологічні тести", "<p>У розділі <a href=\"#/ptests\">«Психологічні тести»</a> зібрані лише науково перевірені опитувальники, які можна вільно використовувати: «Велика п\'ятірка» (IPIP), тип темпераменту за схемою Айзенка, шкала самооцінки Розенберга, шкала задоволеності життям Дінера. Біля кожного — опис, джерела й обмеження. Тести не ставлять діагнозів.</p>") +
       aboutBlock("gamepad", "rose", "Ігри", "<p>Розділ <a href=\"#/games\">«Ігри»</a> — короткі вправи на увагу, пам\'ять, реакцію і самоконтроль на основі класичних психологічних завдань (ефект Струпа, таблиця Шульте, блоки Корсі, 2-back та інші). Сайт запам\'ятовує ваш найкращий результат у кожній.</p>") +
+      aboutBlock("signpost", "peach", "Ситуації з життя і міфи", "<p><a href=\"#/situations\">«Ситуації з життя»</a> — короткі випадки з повсякдення: треба впізнати, яке явище чи теорія пояснює, що відбувається. Під кожною статтею є дві такі ситуації, а на окремій сторінці — серії по 10. Ситуації, у яких ви помилилися, потрапляють у повторення.</p><p><a href=\"#/myths\">«Міфи і факти»</a> — поширені уявлення, про які розповідають статті, і що про них насправді кажуть дослідження, з посиланнями на джерела. Там же гра «Міф чи факт?»: десять тверджень упереміш, частина з них — правдиві, хоч і дивовижні факти.</p>") +
       aboutBlock("layers", "mint", "Повторення", "<p>У розділі <a href=\"#/cards\">«Повторення»</a> — картки з термінами і з питаннями, у яких ви помилилися в тестах. Терміни статті додає кнопка «Додати картки» під статтею або список тем на сторінці повторення; помилки з тестів сайт додає сам. Після кожної картки оцініть, як згадалося: «Не згадав», «Важко», «Добре» чи «Легко». Від цього залежить, коли картка повернеться: щоразу, коли ви її згадали, перерва зростає — від дня до місяців. Щодня додається не більше 15 нових карток (можна змінити). На комп\'ютері зручно клавішами: пробіл — показати відповідь, 1–4 — оцінка.</p>") +
       aboutBlock("eye", "peach", "Наочно", "<p><a href=\"#/timeline\">«Стрічка історії»</a> показує головні події психології від давнини до наших днів. <a href=\"#/people\">«Учені»</a> — картки найвідоміших дослідників: роки життя, головна ідея і статті сайту, де про них ідеться. <a href=\"#/map\">«Карта понять»</a> з\'єднує статті, в яких пояснюються ті самі терміни. <a href=\"#/demos\">«Демонстрації»</a> дають побачити на собі ілюзії, сліпу пляму, сліпоту до змін і хитрощі пам\'яті. Під кожною статтею є блок «Наочно» з ученими й демонстраціями до неї.</p>") +
       aboutBlock("note", "peach", "Примітки", "<p>У вижимці під кожним виділеним фрагментом є кнопка <b>«Додати примітку»</b>: запишіть свою думку, питання чи приклад. Примітка зберігається разом із виділенням, потрапляє в копію вижимки, а в тексті статті видна, якщо навести курсор на виділення.</p>") +
@@ -550,6 +553,8 @@ window.PSY = window.PSY || {};
     if (p[0] === "glossary") return { name: "glossary", t: qs.t };
     if (p[0] === "summary") return { name: "summary" };
     if (p[0] === "about") return { name: "about" };
+    if (p[0] === "situations") return p[1] === "run" ? { name: "sitrun", g: qs.g, a: qs.a, w: qs.w } : { name: "situations" };
+    if (p[0] === "myths") return p[1] === "game" ? { name: "mythgame" } : { name: "myths", s: qs.s };
     if (p[0] === "cards") return { name: p[1] === "study" ? "study" : "cards" };
     if (p[0] === "timeline") return { name: "timeline" };
     if (p[0] === "people") return { name: "people" };
@@ -573,7 +578,7 @@ window.PSY = window.PSY || {};
     if (prev && prev.name === "article" && r.name !== "article" && INDEX[prev.aid]) lastArticle = { aid: prev.aid, hash: "#/a/" + INDEX[prev.aid].section.id + "/" + prev.aid };
     if (restoreCancel) { restoreCancel(); restoreCancel = null; restoring = false; }
     currentRoute = r;
-    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop(); if (PSY.Demos) PSY.Demos.stop(); if (PSY.Cards) PSY.Cards.stop();
+    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop(); if (PSY.Demos) PSY.Demos.stop(); if (PSY.Cards) PSY.Cards.stop(); if (PSY.Applied) PSY.Applied.stop();
     if (sBox) sBox.hidden = true;
     closeSidebar();
     document.body.dataset.route = r.name;
@@ -602,6 +607,10 @@ window.PSY = window.PSY || {};
       case "glossary": pageGlossary(r.t); break;
       case "summary": pageSummary(); break;
       case "about": pageAbout(); break;
+      case "situations": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Ситуації з життя" }]); PSY.Applied.renderSituations(view); break;
+      case "sitrun": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Ситуації з життя", href: "#/situations" }, { t: "Серія" }]); PSY.Applied.renderRun(view, r); break;
+      case "myths": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Міфи і факти" }]); PSY.Applied.renderMyths(view, r); break;
+      case "mythgame": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Міфи і факти", href: "#/myths" }, { t: "Міф чи факт?" }]); PSY.Applied.renderGame(view); break;
       case "cards": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Повторення" }]); PSY.Cards.renderHome(view); break;
       case "study": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Повторення", href: "#/cards" }, { t: "Заняття" }]); PSY.Cards.renderStudy(view); break;
       case "timeline": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Стрічка історії" }]); PSY.Visual.renderTimeline(view); break;
