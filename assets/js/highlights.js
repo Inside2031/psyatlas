@@ -84,6 +84,12 @@ window.PSY = window.PSY || {};
       else h.lost = true;
       changed = true;
     });
+    // two highlights must not overlap: one that overlaps an earlier-kept one waits as "lost"
+    var kept = [];
+    list.slice().sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); }).forEach(function (h) {
+      if (h.lost) return;
+      if (kept.some(function (k) { return h.s < k.e && h.e > k.s; })) { h.lost = true; changed = true; } else kept.push(h);
+    });
     return changed;
   }
 
@@ -93,7 +99,7 @@ window.PSY = window.PSY || {};
     list.forEach(function (h) {
       if (h.e <= s || h.s >= e || h.lost) { out.push(h); return; }
       if (h.s < s) out.push(Object.assign({}, h, { e: s }));
-      if (h.e > e) out.push(Object.assign({}, h, { s: e, id: uid() }));
+      if (h.e > e) { var right = Object.assign({}, h, { s: e, id: uid() }); if (h.s < s) delete right.n; out.push(right); }
     });
     return out;
   }
@@ -301,7 +307,8 @@ window.PSY = window.PSY || {};
     }
     placeBar(rect, end);
   }
-  window.addEventListener("resize", hideBar);
+  var lastW = window.innerWidth;
+  window.addEventListener("resize", function () { if (window.innerWidth !== lastW) { lastW = window.innerWidth; hideBar(); } });
   document.addEventListener("psy:highlights", function (e) {
     if (root && e.detail && (e.detail.all || (e.detail.note && e.detail.aid === aid))) { if (e.detail.all) hideBar(); render(); }
   });

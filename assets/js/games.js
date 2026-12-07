@@ -52,9 +52,9 @@ window.PSY = window.PSY || {};
     {
       id: "gonogo", title: "Стоп-сигнал", icon: "stop", tone: "rose", skills: ["control", "attention"], better: "high",
       short: "Тисніть на зелене коло і стримайтеся, коли з'являється червоне.",
-      how: function (p) { return ["Посередині з'являються кола.", "Зелене — якнайшвидше натисніть (мишкою, пальцем або пробілом).", "Червоне — нічого не робіть. " + p.trials + " кіл, рахується точність."]; },
+      how: function (p) { return ["Посередині з'являються кола.", "Зелене — якнайшвидше натисніть (мишкою, пальцем або пробілом).", "Червоне — нічого не робіть. " + p.trials + " кіл. Точність — це середнє з двох частин: скільки зелених ви натиснули і на скількох червоних стрималися."]; },
       params: function () { return { trials: byAge([30, 40, 40, 40, 40, 36]), window: byAge([1150, 950, 800, 800, 850, 1000]) }; },
-      norm: function () { return byAge([[85, 72], [88, 78], [92, 82], [93, 83], [92, 82], [90, 80]]); },
+      norm: function () { return byAge([[80, 66], [84, 72], [88, 77], [89, 78], [88, 77], [86, 75]]); },
       tips: ["Не поспішайте натиснути «про всяк випадок»: краще на мить довше подивитися на колір.", "Тримайте погляд у центрі, де з'являються кола, а не на кнопці.", "Якщо часто пропускаєте зелене — тримайте палець прямо над клавішею, щоб рух був коротшим.", TIPS_SLEEP],
       science: "Завдання Go/No-Go перевіряє гальмівний контроль — уміння зупинити звичну дію. Це одна з виконавчих функцій, за які багато в чому відповідає префронтальна кора; у дітей вона ще дозріває.",
       article: ["zagalna", "attention", "Увага"], fmt: function (v) { return v + "%"; }, run: runGoNoGo
@@ -112,9 +112,9 @@ window.PSY = window.PSY || {};
     {
       id: "nback", title: "Крок назад", icon: "refresh", tone: "violet", skills: ["memory", "attention"], better: "high",
       short: "Тисніть «Збіг», коли літера така сама, як кілька літер тому.",
-      how: function (p) { return ["Літери з'являються по одній.", p.n === 1 ? "Якщо літера така сама, як ПОПЕРЕДНЯ, — натисніть «Збіг» (або пробіл)." : "Якщо літера збігається з тією, що була ДВІ літери тому, — натисніть «Збіг» (або пробіл).", "Якщо ні — нічого не робіть. " + p.items + " літер, рахується точність."]; },
+      how: function (p) { return ["Літери з'являються по одній.", p.n === 1 ? "Якщо літера така сама, як ПОПЕРЕДНЯ, — натисніть «Збіг» (або пробіл)." : "Якщо літера збігається з тією, що була ДВІ літери тому, — натисніть «Збіг» (або пробіл).", "Якщо ні — нічого не робіть. " + p.items + " " + plural(p.items, "літера", "літери", "літер") + ". Точність — це середнє з двох частин: скільки збігів ви помітили і скільки разів правильно не натиснули."]; },
       params: function () { return { n: byAge([1, 1, 2, 2, 2, 2]), items: byAge([24, 30, 30, 30, 30, 26]), pace: byAge([3000, 2800, 2500, 2500, 2700, 3000]) }; },
-      norm: function () { return byAge([[85, 72], [88, 76], [85, 74], [86, 75], [83, 72], [80, 70]]); },
+      norm: function () { return byAge([[83, 70], [86, 74], [81, 70], [82, 71], [79, 68], [76, 66]]); },
       tips: ["Тихо повторюйте про себе останні літери, як коротку пісеньку, і щоразу «зсувайте» її.", "Не намагайтеся пам'ятати всі літери — лише останні дві.", "Краще пропустити збіг, ніж натискати навмання: зайві натискання теж знижують точність.", TIPS_SLEEP],
       science: "Завдання n-back — класична перевірка робочої пам'яті: треба весь час оновлювати в голові короткий ряд і порівнювати з ним нове. Для дітей тут спрощений варіант — 1 крок назад.",
       article: ["zagalna", "memory", "Пам'ять"], fmt: function (v) { return v + "%"; }, run: runNBack
@@ -174,8 +174,8 @@ window.PSY = window.PSY || {};
   function find(id) { return GAMES.find(function (g) { return g.id === id; }); }
 
   /* ---------- verdict ---------- */
-  function verdict(g, p, value) {
-    var n = g.norm(p), good = n[0], ok = n[1], low = g.better === "low";
+  function verdict(g, p, value, norm) {
+    var n = norm || g.norm(p), good = n[0], ok = n[1], low = g.better === "low";
     var level = low ? (value <= good ? "great" : value <= ok ? "ok" : "low") : (value >= good ? "great" : value >= ok ? "ok" : "low");
     var ref = low ? "до " + g.fmt(good) + " — дуже добре, до " + g.fmt(ok) + " — звичайно" : "від " + g.fmt(good) + " — дуже добре, від " + g.fmt(ok) + " — звичайно";
     return { level: level, ref: ref };
@@ -241,21 +241,21 @@ window.PSY = window.PSY || {};
   function play(g, st) {
     stop();
     st.innerHTML = "";
-    var p = g.params();
-    g.run(st, p, function (res) { result(g, p, st, res); });
+    var p = g.params(), at = { key: key(g), age: age(), norm: g.norm(p) };
+    g.run(st, p, function (res) { result(g, p, st, res, at); });
   }
-  function result(g, p, st, res) {
+  function result(g, p, st, res, at) {
     stop();
-    var rec = PSY.games.record(key(g), res.value, g.better);
+    var rec = PSY.games.record(at.key, res.value, g.better);
     var best = document.getElementById("gBest"); if (best) best.textContent = g.fmt(rec.best);
-    var v = verdict(g, p, res.value);
+    var v = verdict(g, p, res.value, at.norm);
     var head = { great: ["great", "smile", "Чудовий результат!"], ok: ["ok", "check", "Усе добре — звичайний результат."], low: ["low", "bulb", "Можна краще — і це нормально."] }[v.level];
     var tips = v.level === "low" ? g.tips : v.level === "ok" ? g.tips.slice(0, 2) : [];
     st.innerHTML = '<div class="g-result">' + (rec.record && rec.plays > 1 ? '<div class="g-record">' + PSY.icon("trophy") + 'Новий рекорд!</div>' : '') +
       '<div class="g-big">' + esc(g.fmt(res.value)) + '</div>' +
       '<ul class="g-lines">' + (res.lines || []).map(function (l) { return '<li>' + l + '</li>'; }).join("") + '</ul>' +
       '<div class="g-verdict ' + head[0] + '"><div class="g-v-head">' + PSY.icon(head[1]) + '<b>' + head[2] + '</b></div>' +
-      '<p>Для віку ' + esc(age().label) + ' орієнтир: ' + esc(v.ref) + '.</p>' +
+      '<p>Для віку ' + esc(at.age.label) + ' орієнтир: ' + esc(v.ref) + '.</p>' +
       (tips.length ? '<p class="g-v-sub">' + (v.level === "low" ? "Як покращити результат:" : "Щоб стало ще краще:") + '</p><ul>' + tips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join("") + '</ul>' : '<p>Так тримати! Спробуйте побити свій рекорд або зіграйте в іншу гру.</p>') +
       (g.note ? '<p class="g-v-note">' + esc(g.note) + '</p>' : '') +
       (res.extra || '') +
@@ -300,7 +300,7 @@ window.PSY = window.PSY || {};
     function next() {
       i++;
       if (i >= n) {
-        var acc = Math.round((hits.length + cr) / n * 100), rt = Math.round(mean(hits));
+        var acc = Math.round(((hits.length / Math.max(1, n - noGo)) + (cr / Math.max(1, noGo))) / 2 * 100), rt = Math.round(mean(hits));
         done({ value: acc, lines: ["Точність: <b>" + acc + "%</b>", "Середній час на зелене: <b>" + (rt || "—") + " мс</b>", "Пропущено зелених: " + misses + " · натиснуто на червоне: " + fa + " з " + noGo] });
         return;
       }
@@ -502,7 +502,7 @@ window.PSY = window.PSY || {};
       judge();
       i++; pressed = false; btn.classList.remove("ok", "bad");
       if (i >= n) {
-        var total = n - back, acc = Math.round((hits + cr) / total * 100);
+        var acc = Math.round(((hits + misses ? hits / (hits + misses) : 1) + (fa + cr ? cr / (fa + cr) : 1)) / 2 * 100);
         done({ value: acc, lines: ["Точність: <b>" + acc + "%</b>", "Знайдено збігів: " + hits + " з " + (hits + misses) + " · зайвих натискань: " + fa] });
         return;
       }
@@ -526,7 +526,8 @@ window.PSY = window.PSY || {};
     var r = 0, correct = 0, start = now(), missed = [];
     function ask() {
       if (r >= p.rounds) {
-        var res = { value: correct, lines: ["Правильно: <b>" + correct + " з " + p.rounds + "</b>", "Час: " + Math.round((now() - start) / 60000) + " хв " + Math.round((now() - start) / 1000) % 60 + " с"] };
+        var sec = Math.round((now() - start) / 1000);
+        var res = { value: correct, lines: ["Правильно: <b>" + correct + " з " + p.rounds + "</b>", "Час: " + (sec >= 60 ? Math.floor(sec / 60) + " хв " : "") + sec % 60 + " с"] };
         if (p.review && missed.length) res.extra = '<details class="g-review"><summary>Розбір помилок (' + missed.length + ')</summary><ol>' + missed.map(function (m) { return '<li><b>Завдання ' + m.n + '.</b> ' + esc(m.explain) + '</li>'; }).join("") + '</ol></details>';
         done(res);
         return;
@@ -536,9 +537,9 @@ window.PSY = window.PSY || {};
         '<div class="g-q">' + render(q) + '</div><div class="g-opts' + (q.wide ? " wide" : "") + '">' + q.options.map(function (o, k) {
           return '<button class="g-opt" data-k="' + k + '">' + (q.optHtml ? q.optHtml(o) : esc(o)) + '<kbd>' + (k + 1) + '</kbd></button>';
         }).join("") + '</div><div class="g-explain" id="gEx" hidden></div>';
-      var answered = false;
+      var answered = false, shownAt = now();
       function choose(k) {
-        if (answered) return; answered = true;
+        if (answered || now() - shownAt < 300) return; answered = true;
         var ok = k === q.answer; if (ok) correct++;
         if (p.review) { if (!ok) missed.push({ n: r + 1, explain: q.explain }); r++; later(ask, 120); return; }
         each(st.querySelectorAll(".g-opt"), function (b, j) { b.disabled = true; if (j === q.answer) b.classList.add("right"); else if (j === k) b.classList.add("wrong"); });
@@ -548,14 +549,14 @@ window.PSY = window.PSY || {};
         st.querySelector("#gNext").focus();
       }
       each(st.querySelectorAll(".g-opt"), function (b) { b.addEventListener("click", function () { choose(+b.getAttribute("data-k")); }); });
-      onKey(function (e) { var k = "1234".indexOf(e.key); if (k >= 0 && k < q.options.length && !answered) { e.preventDefault(); choose(k); } });
+      onKey(function (e) { var k = "1234".indexOf(e.key); if (k >= 0 && k < q.options.length && !answered) { e.preventDefault(); if (!e.repeat) choose(k); } });
     }
     ask();
   }
   function options(correct, wrongs) {
     var opts = [correct], seen = {}; seen[correct] = 1;
-    wrongs.forEach(function (w) { if (opts.length < 4 && !seen[w] && w > -1000) { seen[w] = 1; opts.push(w); } });
-    var d = 1; while (opts.length < 4) { var c = correct + (opts.length % 2 ? d : -d); if (!seen[c]) { seen[c] = 1; opts.push(c); } d++; }
+    wrongs.forEach(function (w) { if (opts.length < 4 && !seen[w] && w > 0) { seen[w] = 1; opts.push(w); } });
+    var d = 1; while (opts.length < 4) { var c = correct + (opts.length % 2 ? d : -d); if (!seen[c] && c > 0) { seen[c] = 1; opts.push(c); } d++; }
     opts = shuffle(opts);
     return { options: opts, answer: opts.indexOf(correct) };
   }
@@ -578,7 +579,8 @@ window.PSY = window.PSY || {};
         case "inter": a = ri(1, 9); b = ri(20, 40); x = ri(2, 5); y = ri(1, 3); for (i = 0; i < 6; i++) s.push(i % 2 ? b - y * ((i - 1) / 2) : a + x * (i / 2)); rule = "два ряди через одне: " + a + ", " + (a + x) + ", " + (a + 2 * x) + "… (+" + x + ") і " + b + ", " + (b - y) + "… (−" + y + ")"; break;
       }
       var ans = s[5], shown = s.slice(0, 5), lastStep = shown[4] - shown[3];
-      var o = options(ans, [shown[4] + lastStep, ans + (lastStep || 1), ans - 1, shown[4] * 2, ans + 2]);
+      var wr = rule.indexOf("два ряди") === 0 ? [a + 3 * x, ans - y, ans + y, b - y * 3, ans + 1] : [shown[4] + lastStep, ans + (lastStep || 1), ans - 1, shown[4] * 2, ans + 2];
+      var o = options(ans, wr);
       return { shown: shown, options: o.options, answer: o.answer, explain: "Правило: " + rule + (/…$/.test(rule) ? " " : ". ") + "Отже, далі " + ans + "." };
     }
     if (p.capture) return p.capture(gen, function (q) { return '<div class="g-series">' + q.shown.map(function (x) { return '<span>' + x + '</span>'; }).join("") + '<span class="g-qmark">?</span></div>'; });
@@ -645,7 +647,7 @@ window.PSY = window.PSY || {};
   var PQ = [
     { R: "Якщо йде дощ, то асфальт мокрий", P: "Йде дощ", Q: "Асфальт мокрий", NP: "Дощу немає", NQ: "Асфальт сухий" },
     { R: "Якщо натиснути вимикач, то лампа світить", P: "Вимикач натиснули", Q: "Лампа світить", NP: "Вимикач не натискали", NQ: "Лампа не світить" },
-    { R: "Якщо Ніна виграє турнір, то отримає кубок", P: "Ніна виграла турнір", Q: "Ніна отримала кубок", NP: "Ніна не виграла турнір", NQ: "Ніна не отримала кубка" },
+    { R: "Якщо Ніна виграє турнір, то отримає кубок", P: "Ніна виграла турнір", Q: "Ніна отримала кубок", NP: "Ніна не виграла турнір", NQ: "Ніна не отримала кубка", name: true },
     { R: "Якщо завести будильник, то він задзвонить зранку", P: "Будильник завели", Q: "Будильник задзвонив зранку", NP: "Будильник не заводили", NQ: "Будильник зранку не задзвонив" }
   ];
   function lc(t) { return t.charAt(0).toLowerCase() + t.slice(1); }
@@ -654,11 +656,18 @@ window.PSY = window.PSY || {};
     { kind: "if", valid: false, given: "Q", concl: "P", why: "це могло статися і з іншої причини: з «якщо А, то Б» і «Б» не випливає «А»" },
     { kind: "if", valid: true, given: "NQ", concl: "NP", why: "якби перша умова виконалася, був би й наслідок; наслідку немає — отже, і умови не було" },
     { kind: "if", valid: false, given: "NP", concl: "NQ", why: "наслідок може статися і без цієї умови" },
-    { kind: "set", valid: true, text: "Усі {A} — {B}. Усі {B} — {C}. Чи правда, що всі {A} — {C}?", why: "якщо всі {A} входять до {B}, а всі {B} — до {C}, то й усі {A} входять до {C}" },
-    { kind: "set", valid: false, text: "Усі {A} — {B}. Деякі {B} — {C}. Чи правда, що деякі {A} — {C}?", why: "ті {B}, які є {C}, можуть бути зовсім не {A} — з умов це не випливає" },
-    { kind: "set", valid: false, text: "Жодні {A} не є {B}. Деякі {B} — {C}. Чи правда, що жодні {A} не є {C}?", why: "{A} можуть бути серед тих {C}, які не є {B}" }
+    { kind: "set", valid: true, text: "Усі {A} — {B}. Усі {B} — {C}. Чи правда, що всі {A} — {C}?", why: "якщо всі {A} входять до {B.g}, а всі {B} — до {C.g}, то й усі {A} входять до {C.g}" },
+    { kind: "set", valid: false, text: "Усі {A} — {B}. Деякі {B} — {C}. Чи правда, що деякі {A} — {C}?", why: "ті {B}, які є {C.i}, можуть бути зовсім не {A.i} — з умов це не випливає" },
+    { kind: "set", valid: false, text: "Серед {A.g} немає {B.g}. Деякі {B} — {C}. Чи правда, що серед {A.g} немає {C.g}?", why: "деякі {A} можуть бути {C.i} — тими, що не є {B.i}" }
   ];
-  var WORDS = [["блімки", "зорки", "тапи"], ["горобці", "птахи", "тварини"], ["флюби", "граки", "мімзи"], ["троянди", "квіти", "рослини"], ["вульки", "пеструни", "дріми"]];
+  /* [називний, родовий, орудний] множини; вигадані слова відмінюються як звичайні */
+  var WORDS = [
+    [["блімки", "блімок", "блімками"], ["зорки", "зорок", "зорками"], ["тапи", "тапів", "тапами"]],
+    [["горобці", "горобців", "горобцями"], ["птахи", "птахів", "птахами"], ["тварини", "тварин", "тваринами"]],
+    [["флюби", "флюбів", "флюбами"], ["граки", "граків", "граками"], ["мімзи", "мімз", "мімзами"]],
+    [["троянди", "троянд", "трояндами"], ["квіти", "квітів", "квітами"], ["рослини", "рослин", "рослинами"]],
+    [["вульки", "вульок", "вульками"], ["пеструни", "пеструнів", "пеструнами"], ["дріми", "дрімів", "дрімами"]]
+  ];
   function runLogic(st, p, done) {
     function order() {
       var n = p.level === 0 ? 3 : pick([3, 4]), people = shuffle(NAMES).slice(0, n), rel = pick(REL);
@@ -671,11 +680,11 @@ window.PSY = window.PSY || {};
       var pool = p.level === 1 ? CONDS.slice(0, 4) : CONDS, c = pick(pool), opts = ["Так, це точно випливає", "Не обов'язково"], text, why;
       if (c.kind === "if") {
         var pq = pick(PQ);
-        text = pq.R + ". " + pq[c.given] + ". Чи можна зробити висновок, що " + lc(pq[c.concl]) + "?";
+        text = pq.R + ". " + pq[c.given] + ". Чи можна зробити висновок, що " + (pq.name ? pq[c.concl] : lc(pq[c.concl])) + "?";
         why = c.why;
       } else {
         var w = pick(WORDS);
-        var fill = function (t) { return t.replace(/\{A\}/g, w[0]).replace(/\{B\}/g, w[1]).replace(/\{C\}/g, w[2]); };
+        var fill = function (t) { return t.replace(/\{([ABC])(?:\.([gi]))?\}/g, function (_, L, f) { return w["ABC".indexOf(L)][f === "g" ? 1 : f === "i" ? 2 : 0]; }); };
         text = fill(c.text); why = fill(c.why);
       }
       return { text: text, options: opts, answer: c.valid ? 0 : 1, explain: (c.valid ? "Випливає: " : "Не випливає: ") + why + "." };
@@ -690,7 +699,7 @@ window.PSY = window.PSY || {};
   }
 
   function runHanoi(st, p, done) {
-    var n = p.disks, pegs = [[], [], []], held = null, moves = 0, min = Math.pow(2, n) - 1, start = now(), i;
+    var n = p.disks, pegs = [[], [], []], held = null, moves = 0, min = Math.pow(2, n) - 1, start = now(), i, finished = false;
     for (i = n; i >= 1; i--) pegs[0].push(i);
     st.innerHTML = '<div class="g-row"><span>Ходів: <b id="gMoves">0</b> (найменше — ' + min + ')</span><button class="ghost-btn sm" id="gReset">' + PSY.icon("refresh") + 'Почати спочатку</button></div>' +
       '<div class="g-hanoi" id="gH"></div><p class="g-hint" id="gHint">Натисніть стрижень, щоб узяти верхній диск</p>';
@@ -703,6 +712,7 @@ window.PSY = window.PSY || {};
       each(H.querySelectorAll(".g-peg"), function (b) { tap(b, function () { click(+b.getAttribute("data-k")); }); });
     }
     function click(k) {
+      if (finished) return;
       if (held === null) { if (pegs[k].length) { held = k; hint.textContent = "Тепер натисніть стрижень, куди покласти диск"; } }
       else if (held === k) { held = null; hint.textContent = "Натисніть стрижень, щоб узяти верхній диск"; }
       else {
@@ -711,9 +721,13 @@ window.PSY = window.PSY || {};
         else { pegs[k].push(pegs[held].pop()); held = null; moves++; mEl.textContent = moves; hint.textContent = "Натисніть стрижень, щоб узяти верхній диск"; }
       }
       draw();
-      if (pegs[2].length === n) later(function () { done({ value: moves, lines: ["Ходів: <b>" + moves + "</b> (найменше можливе — " + min + ")", "Час: " + Math.round((now() - start) / 1000) + " с"] }); }, 400);
+      if (pegs[2].length === n) {
+        finished = true;
+        var m = moves, sec = Math.round((now() - start) / 1000);
+        later(function () { done({ value: m, lines: ["Ходів: <b>" + m + "</b> (найменше можливе — " + min + ")", "Час: " + sec + " с"] }); }, 400);
+      }
     }
-    st.querySelector("#gReset").addEventListener("click", function () { pegs = [[], [], []]; for (var j = n; j >= 1; j--) pegs[0].push(j); held = null; moves = 0; mEl.textContent = 0; start = now(); draw(); });
+    st.querySelector("#gReset").addEventListener("click", function () { if (finished) return; pegs = [[], [], []]; for (var j = n; j >= 1; j--) pegs[0].push(j); held = null; moves = 0; mEl.textContent = 0; start = now(); draw(); });
     onKey(function (e) { var k = "123".indexOf(e.key); if (k >= 0) { e.preventDefault(); click(k); } });
     draw();
   }

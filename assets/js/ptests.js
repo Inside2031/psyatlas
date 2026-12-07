@@ -182,24 +182,31 @@ window.PSY = window.PSY || {};
       '<div class="g-head"><span class="tile tone-' + t.tone + ' tile-lg">' + PSY.icon(t.icon) + '</span><div><h1>' + esc(t.title) + '</h1><div class="g-tags"><span>' + t.items().length + ' питань</span><span>≈ ' + t.minutes + ' хв</span></div></div></div>' +
       '<div class="g-stage" id="ptStage"></div></div>';
     var st = el.querySelector("#ptStage");
-    if (s && s.result) showResult(t, st, s.result, s.ts); else intro(t, st);
+    if (s && s.result && !draft(t)) showResult(t, st, s.result, s.ts); else intro(t, st);
     return true;
   }
   function intro(t, st) {
     stop();
+    var dr = draft(t);
     st.innerHTML = '<div class="pt-intro"><p>' + esc(t.about) + '</p><h3>Як відповідати</h3><p>' + esc(t.instr) + '</p>' +
       '<ul class="pt-notes">' + t.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join("") + '</ul>' +
-      '<button class="primary-btn" id="ptStart">' + PSY.icon("arrowRight") + 'Почати тест</button>' + sources(t) + '</div>';
-    st.querySelector("#ptStart").addEventListener("click", function () { run(t, st); });
+      (dr ? '<div class="g-actions"><button class="primary-btn" id="ptResume">' + PSY.icon("arrowRight") + 'Продовжити з питання ' + (dr.i + 1) + '</button><button class="ghost-btn" id="ptStart">' + PSY.icon("refresh") + 'Почати спочатку</button></div>'
+        : '<button class="primary-btn" id="ptStart">' + PSY.icon("arrowRight") + 'Почати тест</button>') + sources(t) + '</div>';
+    st.querySelector("#ptStart").addEventListener("click", function () { keepDraft(t, 0); run(t, st); });
+    if (dr) st.querySelector("#ptResume").addEventListener("click", function () { run(t, st, draft(t)); });
   }
   function sources(t) {
     return '<div class="pt-sources"><b>Джерела:</b><ul>' + t.sources.map(function (s) { return '<li><a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(s[0]) + '</a></li>'; }).join("") + '</ul></div>';
   }
-  function run(t, st) {
+  /* answers of an unfinished test, kept for this browser session (leaving the page does not lose them) */
+  function draftKey(t) { return "psy.ptDraft." + t.id; }
+  function draft(t) { try { var d = JSON.parse(sessionStorage.getItem(draftKey(t))); return d && Array.isArray(d.ans) && d.i > 0 && d.i < t.items().length ? d : null; } catch (e) { return null; } }
+  function keepDraft(t, i, ans) { try { if (i > 0) sessionStorage.setItem(draftKey(t), JSON.stringify({ i: i, ans: ans })); else sessionStorage.removeItem(draftKey(t)); } catch (e) { } }
+  function run(t, st, resume) {
     stop();
-    var items = t.items(), ans = [], i = 0;
+    var items = t.items(), ans = resume ? resume.ans.slice() : [], i = resume ? resume.i : 0, shownAt = 0;
     function show() {
-      var it = items[i];
+      var it = items[i]; shownAt = Date.now(); keepDraft(t, i, ans);
       st.innerHTML = '<div class="pt-q"><div class="pt-progress"><span style="width:' + Math.round(i / items.length * 100) + '%"></span></div>' +
         '<div class="g-row"><span>Питання ' + (i + 1) + ' з ' + items.length + '</span>' + (i ? '<button class="link-btn" id="ptBack">' + PSY.icon("arrowLeft") + 'Назад</button>' : '<span></span>') + '</div>' +
         '<p class="pt-stmt">' + esc(it.t) + '</p><div class="pt-opts n' + t.scale.length + '">' + t.scale.map(function (lbl, k) {
@@ -209,12 +216,13 @@ window.PSY = window.PSY || {};
       var back = st.querySelector("#ptBack"); if (back) back.addEventListener("click", function () { i--; show(); });
     }
     function choose(v) {
+      if (Date.now() - shownAt < 300) return;          // the second click of a double click
       ans[i] = v; i++;
       if (i < items.length) show();
-      else { var r = t.score(items, ans); var ts = Date.now(); PSY.ptests.save(t.id, r, ts); showResult(t, st, r, ts); }
+      else { keepDraft(t, 0); var r = t.score(items, ans); var ts = Date.now(); PSY.ptests.save(t.id, r, ts); showResult(t, st, r, ts); }
     }
     stop();
-    keyHandler = function (e) { var v = parseInt(e.key, 10); if (v >= 1 && v <= t.scale.length && st.querySelector(".pt-opt")) { e.preventDefault(); choose(v); } };
+    keyHandler = function (e) { var v = parseInt(e.key, 10); if (v >= 1 && v <= t.scale.length && st.querySelector(".pt-opt")) { e.preventDefault(); if (!e.repeat) choose(v); } };
     document.addEventListener("keydown", keyHandler);
     show();
   }

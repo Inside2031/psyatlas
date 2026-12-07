@@ -12,6 +12,7 @@ window.PSY = window.PSY || {};
   var SITE = location.origin + location.pathname;          // where e-mail links bring the reader back
   var session = read("psy.session");
   var busy = false, again = false, timer = 0, lastSync = 0, modal = null, view = "login", note = "";
+  var current = Promise.resolve(true), gen = 0;     // the running sync; gen grows on logout so a late answer is ignored
 
   function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function write(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } }
@@ -40,9 +41,11 @@ window.PSY = window.PSY || {};
     write("psy.session", session);
     return session;
   }
-  function token() {
+  function token(force) {
     if (!session) return Promise.reject(new Error("no session"));
-    if (session.expires_at - 60 > Date.now() / 1000) return Promise.resolve(session.access_token);
+    var stored = read("psy.session");
+    if (stored && stored.refresh_token && stored.user && session.user && stored.user.id === session.user.id && (stored.expires_at || 0) > (session.expires_at || 0)) session = stored;
+    if (!force && session.expires_at - 60 > Date.now() / 1000) return Promise.resolve(session.access_token);
     return call("/auth/v1/token?grant_type=refresh_token", "POST", { refresh_token: session.refresh_token })
       .then(function (d) { keep(d); return session.access_token; })
       .catch(function (e) { if (e.status === 400 || e.status === 401) { session = null; write("psy.session", null); paint(); } throw e; });
@@ -64,23 +67,24 @@ window.PSY = window.PSY || {};
   function newer(map, t) {           // entries of {id: time} changed after time t
     var o = {}; Object.keys(map || {}).forEach(function (k) { if ((map[k] || 0) > t) o[k] = map[k]; }); return o;
   }
-  function merge(L, R) {
+  function merge(L, R, first) {
     if (!R) return L;
     var ls = L["psy.sync"] || {}, rs = R["psy.sync"] || {}, sy = { hl: {} }, out = {};
     // highlights: per article, the side changed later wins (so deletions travel too)
     var lh = L["psy.highlights"] || {}, rh = R["psy.highlights"] || {}, hl = {};
     Object.keys(Object.assign({}, lh, rh, ls.hl || {}, rs.hl || {})).forEach(function (a) {
       var tl = (ls.hl || {})[a] || 0, tr = (rs.hl || {})[a] || 0, list;
-      if (!tl || !tr) {                    // one side has no change time (made before signing in): keep both
+      if (first || !tl || !tr) {           // first sync of this device with this account, or no change time: keep both
         var seen = {}; list = [];
-        (lh[a] || []).concat(rh[a] || []).forEach(function (h) { if (h && !seen[h.id]) { seen[h.id] = 1; list.push(h); } });
+        (tr > tl ? (rh[a] || []).concat(lh[a] || []) : (lh[a] || []).concat(rh[a] || [])).forEach(function (h) { if (h && !seen[h.id]) { seen[h.id] = 1; list.push(h); } });
       } else list = (tr > tl ? rh : lh)[a];
       if (list && list.length) hl[a] = list;
       sy.hl[a] = Math.max(tl, tr);
     });
     out["psy.highlights"] = hl;
     // markers and settings: the side changed later wins
-    out["psy.markers"] = (rs.markers || 0) > (ls.markers || 0) ? R["psy.markers"] : (L["psy.markers"] || R["psy.markers"]);
+    var rNew = (rs.markers || 0) > (ls.markers || 0), mBase = rNew ? R["psy.markers"] : (L["psy.markers"] || R["psy.markers"]), mOther = rNew ? L["psy.markers"] : R["psy.markers"];
+    out["psy.markers"] = joinMarkers(mBase, mOther, hl, first);
     out["psy.settings"] = (rs.settings || 0) > (ls.settings || 0) ? R["psy.settings"] : (L["psy.settings"] || R["psy.settings"]);
     sy.markers = Math.max(ls.markers || 0, rs.markers || 0);
     sy.settings = Math.max(ls.settings || 0, rs.settings || 0);
@@ -118,19 +122,34 @@ window.PSY = window.PSY || {};
     out["psy.sync"] = sy;
     return out;
   }
+  /* colour list of the side changed later; colours still used by highlights (or, on the first sync, any colour)
+     that only the other side has are added, so no highlight is left without its colour */
+  function joinMarkers(base, other, hl, first) {
+    if (!Array.isArray(other) || !other.length) return base;
+    var used = {};
+    Object.keys(hl).forEach(function (a) { (hl[a] || []).forEach(function (h) { used[h.c] = 1; }); });
+    var list = Array.isArray(base) && base.length ? base.slice() : null, have = {};
+    (list || []).forEach(function (m) { if (m) have[m.id] = 1; });
+    var add = other.filter(function (m) { return m && !have[m.id] && (first || used[m.id]); });
+    if (!add.length) return base;
+    if (!list) return other;
+    return list.concat(add);
+  }
   function same(a, b) { return JSON.stringify(a) === JSON.stringify(b); }
 
   /* ---------- sync ---------- */
-  function sync() {
-    if (!ON || !session) return Promise.resolve();
-    if (busy) { again = true; return Promise.resolve(); }
+  function sync(retried) {
+    if (!ON || !session) return Promise.resolve(false);
+    if (busy) { again = true; return current; }
     busy = true; paint("sync");
-    var uid = session.user.id, tk;
-    return token().then(function (t) {
+    var uid = session.user.id, tk, my = gen, first = ((read("psy.sync") || {}).uid !== uid);
+    current = token(retried === true).then(function (t) {
       tk = t;
       return call("/rest/v1/progress?select=data&user_id=eq." + encodeURIComponent(uid), "GET", null, tk);
     }).then(function (rows) {
-      var cloud = rows && rows[0] && rows[0].data || null, local = snapshot(), merged = merge(local, cloud);
+      if (my !== gen || !session || session.user.id !== uid) { var st = new Error("stale"); st.stale = true; throw st; }
+      var cloud = rows && rows[0] && rows[0].data || null, local = snapshot(), merged = Object.assign({}, merge(local, cloud, first));
+      merged["psy.sync"] = Object.assign({}, merged["psy.sync"] || {}, { uid: uid });
       if (!same(merged, local)) {
         KEYS.forEach(function (k) { write(k, merged[k]); });
         if (PSY.store && PSY.store.reload) PSY.store.reload();
@@ -140,12 +159,24 @@ window.PSY = window.PSY || {};
           { Prefer: "resolution=merge-duplicates,return=minimal" });
       }
     }).then(function () {
-      lastSync = Date.now(); busy = false; paint();
+      lastSync = Date.now(); busy = false;
+      if (note && !/^✓/.test(note)) note = "";          // an old error message is no longer true
+      paint();
       if (again) { again = false; setTimeout(sync, 300); }
+      return true;
     }).catch(function (e) {
-      busy = false; paint("error", human(e));
+      busy = false; again = false;
+      if (e && e.stale) { paint(); return false; }
+      if (e && e.status === 401 && retried !== true && session) return sync(true);
+      paint("error", human(e));
+      return false;
     });
+    return current;
   }
+  /* signed in or out in another tab */
+  window.addEventListener("storage", function (e) {
+    if (e.storageArea === localStorage && (e.key === "psy.session" || e.key === null)) { session = read("psy.session"); paint(); }
+  });
   function soon() { if (!ON || !session) return; clearTimeout(timer); timer = setTimeout(sync, 2500); }
   document.addEventListener("psy:saved", soon);
   document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") sync(); else if (timer) { clearTimeout(timer); sync(); } });
@@ -251,7 +282,7 @@ window.PSY = window.PSY || {};
     if (view === "login") {
       call("/auth/v1/token?grant_type=password", "POST", { email: em, password: pw }).then(function (d) {
         keep(d); paint(); view = "me"; note = "✓ Ви увійшли. Об'єдную прогрес цього пристрою з обліковим записом…"; render();
-        return sync().then(function () { toast("Прогрес синхронізовано"); });
+        return sync().then(function (ok) { toast(ok ? "Прогрес синхронізовано" : "Не вдалося синхронізувати прогрес — спробуйте «Синхронізувати зараз»"); });
       }).catch(fail);
     } else if (view === "register") {
       call("/auth/v1/signup?redirect_to=" + encodeURIComponent(SITE), "POST", { email: em, password: pw }).then(function (d) {
@@ -272,12 +303,17 @@ window.PSY = window.PSY || {};
     if (what === "sync") { sync().then(function () { render(); }); return; }
     if (what === "logout") {
       if (!confirm("Вийти з облікового запису? Прогрес залишиться в обліковому записі, а з цього пристрою буде прибраний, щоб його не бачили інші люди.")) return;
-      var tk = session && session.access_token;
       clearTimeout(timer);
-      (busy ? Promise.resolve() : sync()).then(function () {
+      b.disabled = true;
+      (busy ? current.then(function () { return sync(); }) : sync()).then(function (ok) {
+        b.disabled = false;
+        if (!session) return;
+        if (!ok && !confirm("Не вдалося зберегти останні зміни в обліковому записі (можливо, немає інтернету). Якщо вийти зараз, ще не збережені зміни з цього пристрою буде втрачено. Усе одно вийти?")) return;
+        gen++;
+        var tk = session.access_token;
         if (tk) call("/auth/v1/logout", "POST", {}, tk).catch(function () { });
         session = null; write("psy.session", null);
-        ["psy.progress", "psy.highlights", "psy.markers", "psy.sync"].forEach(function (k) { write(k, null); });
+        ["psy.progress", "psy.highlights", "psy.markers", "psy.sync", "psy.games", "psy.ptests"].forEach(function (k) { write(k, null); });
         if (PSY.store && PSY.store.reload) PSY.store.reload();
         close(); paint(); toast("Ви вийшли з облікового запису");
       });

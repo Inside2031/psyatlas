@@ -8,7 +8,7 @@ window.PSY = window.PSY || {};
   var view = $("#view");
 
   /* ================= content registry ================= */
-  PSY.articles = {};
+  PSY.articles = Object.create(null);
   PSY.article = function (a) {
     if (!a || !a.id) return;
     // reading time from the real length (~170 words per minute)
@@ -18,7 +18,7 @@ window.PSY = window.PSY || {};
   };
 
   var ORDER = [];          // flat list of {section, group, meta}
-  var INDEX = {};          // article id -> entry
+  var INDEX = Object.create(null);          // article id -> entry
   PSY.sections.forEach(function (sec) {
     (sec.groups || []).forEach(function (g) {
       g.articles.forEach(function (m) {
@@ -82,7 +82,12 @@ window.PSY = window.PSY || {};
     vstup: "blue", piznannya: "violet", svidomist: "mint", nauchinnya: "peach", motyvatsiya: "rose" };
   function tone(g) { return GROUP_TONE[g && g.id] || "blue"; }
   function safeUrl(u) { return /^https?:\/\//i.test(String(u || "")) ? u : "#"; }
-  function plain(html) { var d = document.createElement("div"); d.innerHTML = html || ""; return d.textContent; }
+  function plain(html) { var d = document.createElement("div"); d.innerHTML = String(html || "").replace(/<\/(p|li|td|th|h\d|tr|dt|dd|div|blockquote|figcaption|caption)>|<br\s*\/?>/gi, "$& "); return d.textContent.replace(/\s+/g, " "); }
+  /* lower case with every apostrophe (ʼ ’ `) as ' — one character for one, so positions stay the same */
+  function lowA(t) { return String(t).toLowerCase().replace(/[’ʼ`´]/g, "'"); }
+  /* first letter of a term, skipping quotes and brackets: «Маленький Альберт» goes under М */
+  function firstLetter(t) { var m = String(t).match(/[A-Za-zА-ЯҐЄІЇа-яґєії0-9]/); return (m ? m[0] : String(t)[0]).toUpperCase(); }
+  function sortKey(t) { return String(t).replace(/^[^A-Za-zА-ЯҐЄІЇа-яґєії0-9]+/, ""); }
   function words(n, f1, f2, f5) {
     var a = Math.abs(n) % 100, b = a % 10;
     if (a > 10 && a < 20) return f5; if (b > 1 && b < 5) return f2; if (b === 1) return f1; return f5;
@@ -170,7 +175,7 @@ window.PSY = window.PSY || {};
       '<a class="ghost-btn" href="#/about">' + PSY.icon("info") + 'Як користуватися</a></div>' +
       '<div class="hero-stats"><div><b>' + st.articles + '</b><span>' + words(st.articles, "стаття", "статті", "статей") + '</span></div>' +
       '<div><b>' + st.terms + '</b><span>' + words(st.terms, "термін", "терміни", "термінів") + ' у словнику</span></div>' +
-      '<div><b>' + st.quiz + '</b><span>тестових питань</span></div></div></div>' +
+      '<div><b>' + st.quiz + '</b><span>' + words(st.quiz, "тестове питання", "тестові питання", "тестових питань") + '</span></div></div></div>' +
       '<div class="hero-art"><img src="assets/img/hero.svg" alt=""></div>' +
       '</section>';
 
@@ -190,7 +195,8 @@ window.PSY = window.PSY || {};
       '<div class="tests-stats"><span><b>' + tPassed + '</b> з ' + tAll.length + ' тестів статей</span><span><b>' + gDone + '</b> з ' + gAll + ' тестів тем</span><span><b>' + exDone + '</b> з ' + exAll.length + ' ' + words(exAll.length, "підсумкового", "підсумкових", "підсумкових") + '</span></div></div>' +
       '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
 
-    var played = PSY.Games.list.filter(function (g) { var x = PSY.games.get(g.id); return x && x.best != null; }).length;
+    var gList = PSY.Games.list.filter(function (g) { return !g.hidden; });
+    var played = gList.filter(function (g) { return PSY.games.played(g.id); }).length;
     var ptDone = PSY.PTests.list.filter(function (t) { return PSY.ptests.get(t.id); }).length;
     html += '<h2 class="section-h">Психологічні тести</h2><a class="tests-home pt-home" href="#/ptests">' + tile("mask", "violet", "lg") +
       '<div><h3>Пізнайте себе</h3><p>Науково перевірені опитувальники: «Велика п\'ятірка» рис особистості, тип темпераменту, самооцінка Розенберга, задоволеність життям — і тест логічного мислення.</p>' +
@@ -198,8 +204,8 @@ window.PSY = window.PSY || {};
       '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
 
     html += '<h2 class="section-h">Ігри</h2><a class="tests-home games-home" href="#/games">' + tile("gamepad", "rose", "lg") +
-      '<div><h3>Ігри для уваги й пам\'яті</h3><p>' + PSY.Games.list.length + ' коротких ігор на основі класичних психологічних завдань: реакція, ефект Струпа, таблиця Шульте, робоча пам\'ять та інші.</p>' +
-      '<div class="tests-stats"><span><b>' + played + '</b> з ' + PSY.Games.list.length + ' ігор зіграно</span></div></div>' +
+      '<div><h3>Ігри для уваги й пам\'яті</h3><p>' + gList.length + ' коротких ігор на основі класичних психологічних завдань: реакція, ефект Струпа, таблиця Шульте, робоча пам\'ять та інші.</p>' +
+      '<div class="tests-stats"><span><b>' + played + '</b> з ' + gList.length + ' ігор зіграно</span></div></div>' +
       '<span class="primary-btn">До ігор' + PSY.icon("arrowRight") + '</span></a>';
 
     html += '<h2 class="section-h">Розділи</h2><div class="sec-grid">';
@@ -271,10 +277,10 @@ window.PSY = window.PSY || {};
       '<p class="lead">' + esc(a.lead) + '</p>' +
       '<div class="art-meta"><span>' + PSY.icon("clock") + a.readMinutes + ' хв читання</span>' +
       '<span>' + PSY.icon("link") + (a.sources || []).length + ' ' + words((a.sources || []).length, "джерело", "джерела", "джерел") + '</span>' +
-      '<span>' + PSY.icon("quiz") + (a.quiz || []).length + ' питань у тесті' + (q ? ' · найкраще ' + q.best + '%' : '') + '</span></div>' +
+      '<span>' + PSY.icon("quiz") + (a.quiz || []).length + ' ' + words((a.quiz || []).length, "питання", "питання", "питань") + ' у тесті' + (q ? ' · найкраще ' + q.best + '%' : '') + '</span></div>' +
       '</header>' + hint +
       '<div class="article-body" id="articleBody">' + a.body + '</div>' +
-      '<section class="quiz-cta">' + tile("quiz", "violet", "lg") + '<div><h2>Перевірте себе</h2><p>' + (a.quiz || []).length + ' питань за цією статтею з поясненнями до кожної відповіді.' + (q ? ' Ваш найкращий результат: <b>' + q.best + '%</b>.' : '') + '</p></div>' +
+      '<section class="quiz-cta">' + tile("quiz", "violet", "lg") + '<div><h2>Перевірте себе</h2><p>' + (a.quiz || []).length + ' ' + words((a.quiz || []).length, "питання", "питання", "питань") + ' за цією статтею з поясненнями до кожної відповіді.' + (q ? ' Ваш найкращий результат: <b>' + q.best + '%</b>.' : '') + '</p></div>' +
       '<a class="primary-btn" href="#/q/' + e.section.id + '/' + id + '">Пройти тест' + PSY.icon("arrowRight") + '</a></section>' +
       '<section class="sources" id="sources"><h2>' + PSY.icon("link") + 'Джерела</h2><ol>' +
       (a.sources || []).map(function (s, i) {
@@ -304,7 +310,7 @@ window.PSY = window.PSY || {};
       toc.innerHTML = '<details' + (PSY.settings.get("tocClosed") ? "" : " open") + '><summary>' + PSY.icon("list") + 'Зміст статті<span class="muted"> · ' + heads.length + ' ' + words(heads.length, "розділ", "розділи", "розділів") + '</span>' + PSY.icon("chevron", "chev") + '</summary><ol>' +
         heads.map(function (h, i) { h.id = "part-" + (i + 1); return '<li><a href="#" data-part="' + h.id + '">' + esc(h.textContent) + '</a></li>'; }).join("") + '</ol></details>';
       body.parentNode.insertBefore(toc, body);
-      toc.querySelector("details").addEventListener("toggle", function () { PSY.settings.set("tocClosed", this.open ? 0 : 1); });
+      toc.querySelector("details").addEventListener("toggle", function () { var v = this.open ? 0 : 1; if ((PSY.settings.get("tocClosed") ? 1 : 0) !== v) PSY.settings.set("tocClosed", v); });
       $$("a[data-part]", toc).forEach(function (a) {
         a.addEventListener("click", function (ev) {
           ev.preventDefault();
@@ -374,6 +380,7 @@ window.PSY = window.PSY || {};
     PSY.Quiz.run($("#quiz"), opts);
   }
 
+  function examSize(ents) { return Math.min(25, ents.reduce(function (s, e) { var a = art(e.meta.id); return s + (a && a.quiz ? a.quiz.length : 0); }, 0)); }
   function coverNote(n, total) {
     return n < total ? "Питання з " + n + " з " + total + " " + words(total, "статті", "статей", "статей") + " — тих, тест яких ви вже пройшли." : "";
   }
@@ -389,7 +396,7 @@ window.PSY = window.PSY || {};
       if (sec.soon) return;
       var all = sectionEntries(sec.id), passed = passedEntries(all), exam = PSY.progress.quiz("exam:" + sec.id);
       html += '<section class="tests-sec"><div class="tests-final">' + tile("trophy", "peach", "lg") +
-        '<div><h2>Підсумковий тест: ' + esc(sec.title) + '</h2><p>' + (passed.length ? "25 питань зі статей, тест яких ви вже пройшли (" + passed.length + " з " + all.length + ")." : "Відкриється, коли ви пройдете тест хоча б однієї статті.") + (exam ? ' Найкраще: <b>' + exam.best + '%</b>.' : '') + '</p></div>' +
+        '<div><h2>Підсумковий тест: ' + esc(sec.title) + '</h2><p>' + (passed.length ? examSize(passed) + " " + words(examSize(passed), "питання", "питання", "питань") + " зі статей, тест яких ви вже пройшли (" + passed.length + " з " + all.length + ")." : "Відкриється, коли ви пройдете тест хоча б однієї статті.") + (exam ? ' Найкраще: <b>' + exam.best + '%</b>.' : '') + '</p></div>' +
         (passed.length ? '<a class="primary-btn" href="#/q/' + sec.id + '/_all">' + PSY.icon("trophy") + (exam ? "Ще раз" : "Почати") + '</a>' : '<span class="locked">' + PSY.icon("lock") + 'Закрито</span>') + '</div>';
       // custom mix from passed articles
       html += '<details class="tests-mix" data-sec="' + sec.id + '"' + (passed.length ? "" : " hidden") + '><summary>' + PSY.icon("refresh") + '<b>Свій тест</b><span class="muted"> — оберіть кілька пройдених статей або тем</span>' + PSY.icon("chevron", "chev") + '</summary><div class="mix-body">' +
@@ -439,27 +446,31 @@ window.PSY = window.PSY || {};
   function pageGlossary(focus) {
     renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Словник термінів" }]);
     var list = Object.keys(PSY.glossary).map(function (k) { return PSY.glossary[k]; })
-      .sort(function (a, b) { return a.term.localeCompare(b.term, "uk"); });
+      .sort(function (a, b) { return sortKey(a.term).localeCompare(sortKey(b.term), "uk"); });
     var letters = [];
-    list.forEach(function (t) { var L = t.term[0].toUpperCase(); if (letters.indexOf(L) < 0) letters.push(L); });
+    list.forEach(function (t) { var L = firstLetter(t.term); if (letters.indexOf(L) < 0) letters.push(L); });
     var back = lastArticle && INDEX[lastArticle.aid] ? '<div class="back-bar"><a class="ghost-btn sm" href="' + esc(lastArticle.hash) + '">' + PSY.icon("arrowLeft") + 'Повернутися до статті «' + esc(INDEX[lastArticle.aid].meta.title) + '»</a></div>' : '';
     view.innerHTML = back + '<div class="page-head">' + tile("glossary", "mint", "lg") + '<div><h1>Словник термінів</h1><p>' + list.length + ' ' + words(list.length, "термін", "терміни", "термінів") + ' з усіх статей: загальне значення, приклад і статті, де слово трапляється.</p></div></div>' +
       '<div class="gloss-tools"><div class="search inline">' + PSY.icon("search") + '<input id="glossFilter" type="search" placeholder="Знайти термін…"></div>' +
       '<div class="letters">' + letters.map(function (L) { return '<a href="#" data-letter="' + L + '">' + L + '</a>'; }).join("") + '</div></div>' +
       '<dl class="gloss" id="gloss">' + list.map(function (t) {
-        return '<div class="gloss-item" id="t-' + t.key + '" data-letter="' + t.term[0].toUpperCase() + '" data-text="' + esc((t.term + " " + t.def).toLowerCase()) + '">' +
+        return '<div class="gloss-item" id="t-' + t.key + '" data-letter="' + firstLetter(t.term) + '" data-text="' + esc(lowA(t.term + " " + t.def)) + '">' +
           '<dt>' + esc(t.term) + '</dt><dd><p>' + esc(t.def) + '</p>' + (function (x) { return x ? '<p class="gloss-ex"><b>Приклад:</b> ' + esc(x) + '</p>' : ''; })(firstExample(t)) + '<div class="uses">' + t.uses.map(function (e) {
             return '<a class="chip" href="#/a/' + e.section.id + '/' + e.meta.id + '">' + PSY.icon(e.meta.icon) + esc(e.meta.title) + '</a>';
           }).join("") + '</div></dd></div>';
-      }).join("") + '</dl>';
-    $("#glossFilter").addEventListener("input", function () {
-      var v = this.value.trim().toLowerCase();
-      $$(".gloss-item").forEach(function (it) { it.hidden = v && it.getAttribute("data-text").indexOf(v) < 0; });
+      }).join("") + '</dl><p class="sr-none" id="glossNone" hidden>Нічого не знайдено. Спробуйте інше слово.</p>';
+    var gf = $("#glossFilter");
+    gf.addEventListener("input", function () {
+      var v = lowA(this.value.trim()), shown = 0;
+      $$(".gloss-item").forEach(function (it) { it.hidden = !!v && it.getAttribute("data-text").indexOf(v) < 0; if (!it.hidden) shown++; });
+      $("#glossNone").hidden = shown > 0;
     });
     $$(".letters a").forEach(function (a) {
       a.addEventListener("click", function (ev) {
         ev.preventDefault();
-        var el = $('.gloss-item[data-letter="' + a.getAttribute("data-letter") + '"]');
+        var sel = '.gloss-item[data-letter="' + a.getAttribute("data-letter") + '"]';
+        var el = $(sel + ":not([hidden])");
+        if (!el && gf.value) { gf.value = ""; gf.dispatchEvent(new Event("input")); el = $(sel); }  // the letter was filtered out: show the whole list again
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
@@ -509,7 +520,7 @@ window.PSY = window.PSY || {};
   /* ================= router ================= */
   function parseRoute() {
     var h = (location.hash || "#/").slice(1).split("?"), p = h[0].split("/").filter(Boolean), qs = {};
-    (h[1] || "").split("&").forEach(function (kv) { var x = kv.split("="); if (x[0]) qs[x[0]] = decodeURIComponent(x[1] || ""); });
+    (h[1] || "").split("&").forEach(function (kv) { var x = kv.split("="); if (x[0]) { try { qs[x[0]] = decodeURIComponent(x[1] || ""); } catch (e) { qs[x[0]] = ""; } } });
     if (!p.length) return { name: "home" };
     if (p[0] === "s") return { name: "section", sec: p[1] };
     if (p[0] === "a") return { name: "article", sec: p[1], aid: p[2] };
@@ -540,8 +551,13 @@ window.PSY = window.PSY || {};
     if (restoreCancel) { restoreCancel(); restoreCancel = null; restoring = false; }
     currentRoute = r;
     PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop();
+    if (sBox) sBox.hidden = true;
     closeSidebar();
     document.body.dataset.route = r.name;
+    try { renderRoute(r); } catch (err) { if (window.console) console.error(err); pageNotFound(); }
+    finishRoute(r, prev);
+  }
+  function renderRoute(r) {
     switch (r.name) {
       case "home": pageHome(); break;
       case "section": pageSection(r.sec); break;
@@ -565,6 +581,8 @@ window.PSY = window.PSY || {};
       case "about": pageAbout(); break;
       default: pageNotFound();
     }
+  }
+  function finishRoute(r, prev) {
     renderNav(r);
     renderDrawer();
     updateBadge();
@@ -646,7 +664,9 @@ window.PSY = window.PSY || {};
 
   /* ================= term tooltip ================= */
   var tip = $("#tip"), tipFor = null, tipHide = 0, tipPinned = false;
+  var tipSeq = 0;      // grows with every new tooltip, so a late online answer can tell it is stale
   function showTip(d, pin) {
+    tipSeq++;
     var key = d.getAttribute("data-t"), aid = currentRoute && currentRoute.aid;
     var t = d.classList.contains("demo") ? { term: "Термін", def: "Так виглядає пояснення терміна: спершу загальне значення, нижче — приклад із цієї статті.", ex: "Наведіть курсор на будь-яке підкреслене слово в тексті." } : termFor(key, aid);
     if (!t) return;
@@ -675,7 +695,7 @@ window.PSY = window.PSY || {};
     tip.classList.toggle("below", below);
     tip.style.setProperty("--ax", Math.max(14, Math.min(w - 14, r.left + r.width / 2 - x)) + "px");
   }
-  function hideTip() { tip.hidden = true; tipFor = null; tipPinned = false; }
+  function hideTip() { tip.hidden = true; tipFor = null; tipPinned = false; tipSeq++; }
   function hideTipSoon() { clearTimeout(tipHide); tipHide = setTimeout(function () { if (!tipPinned) hideTip(); }, 180); }
   document.addEventListener("mouseover", function (e) {
     var d = e.target.closest && e.target.closest("dfn.term, dfn.demo");
@@ -757,7 +777,7 @@ window.PSY = window.PSY || {};
     },
     hide: function () { if (!tipFor) hideTip(); },
     show: function (t, box, avoid) {
-      clearTimeout(tipHide); tipFor = null; tipPinned = true;
+      clearTimeout(tipHide); tipFor = null; tipPinned = true; tipSeq++;
       tip.innerHTML = tipHtml(t);
       placeTip(box, avoid);
     },
@@ -771,12 +791,13 @@ window.PSY = window.PSY || {};
           '<a class="tip-more" href="' + esc(sum) + '" target="_blank" rel="noopener noreferrer">Словник української мови' + PSY.icon("arrowRight") + '</a></div>';
       };
       clearTimeout(tipHide); tipFor = null; tipPinned = true;
+      var my = ++tipSeq;
       tip.innerHTML = '<div class="tip-term">' + PSY.icon("glossary") + esc(word) + '</div><p class="tip-wait">Шукаю тлумачення…</p>';
       placeTip(box, avoid);
       var url = "https://uk.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=1&gsrsearch=" +
         encodeURIComponent(word) + "&prop=extracts%7Cinfo&inprop=url&exintro=1&explaintext=1&exsentences=3";
       fetch(url).then(function (r) { return r.json(); }).then(function (d) {
-        if (tip.hidden) return;
+        if (tip.hidden || my !== tipSeq) return;
         var pages = d && d.query && d.query.pages, pg = pages && pages[Object.keys(pages)[0]];
         if (!pg || !pg.extract) {
           tip.innerHTML = '<div class="tip-term">' + PSY.icon("glossary") + esc(word) + '</div><p>Цього слова немає в нашому словнику, і енциклопедія нічого не знайшла.</p>' + links(null);
@@ -787,7 +808,7 @@ window.PSY = window.PSY || {};
         }
         placeTip(box, avoid);
       }).catch(function () {
-        if (tip.hidden) return;
+        if (tip.hidden || my !== tipSeq) return;
         tip.innerHTML = '<div class="tip-term">' + PSY.icon("glossary") + esc(word) + '</div><p>Не вдалося з\'єднатися з інтернетом, щоб знайти тлумачення.</p>' + links(null);
         placeTip(box, avoid);
       });
@@ -818,8 +839,18 @@ window.PSY = window.PSY || {};
   /* ================= summary drawer ================= */
   var drawer = $("#drawer"), scope = "article", colorOnly = null;
   function shown(h) { return !colorOnly || h.c === colorOnly; }
-  function openDrawer() { PSY.HL.hideBar(); drawer.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); document.body.classList.add("drawer-open"); renderDrawer(); }
-  function closeDrawer() { PSY.HL.hideBar(); drawer.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); document.body.classList.remove("drawer-open"); }
+  var drawerFrom = null;
+  function openDrawer() {
+    PSY.HL.hideBar(); drawerFrom = document.activeElement;
+    drawer.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); drawer.inert = false; document.body.classList.add("drawer-open"); renderDrawer();
+    var c = drawer.querySelector("button"); if (c) c.focus({ preventScroll: true });
+  }
+  function closeDrawer() {
+    var was = drawer.classList.contains("open");
+    PSY.HL.hideBar(); drawer.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); drawer.inert = true; document.body.classList.remove("drawer-open");
+    if (was && drawer.contains(document.activeElement) && drawerFrom && document.body.contains(drawerFrom)) drawerFrom.focus({ preventScroll: true });
+  }
+  drawer.inert = true;
   $("#summaryBtn").addEventListener("click", function () { drawer.classList.contains("open") ? closeDrawer() : openDrawer(); });
   $("#drawerClose").addEventListener("click", closeDrawer);
   document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-open-drawer]")) { e.preventDefault(); openDrawer(); } });
@@ -832,13 +863,13 @@ window.PSY = window.PSY || {};
   });
   $("#copySummary").addEventListener("click", function () { copyText(summaryText(effectiveScope())); });
 
-  function effectiveScope() { return scope === "article" && currentRoute && currentRoute.name === "article" ? "article" : "all"; }
+  function effectiveScope() { return scope === "article" && currentRoute && currentRoute.name === "article" && INDEX[currentRoute.aid] ? "article" : "all"; }
 
   function summaryGroups(sc) {
     var all = PSY.store.allHighlights(), out = [];
     var ids = sc === "article" ? [currentRoute.aid] : ORDER.map(function (e) { return e.meta.id; });
     ids.forEach(function (id) {
-      var list = (all[id] || []).slice().sort(function (a, b) { return a.s - b.s; });
+      var list = PSY.store.highlights(id);
       if (list.length) out.push({ id: id, entry: INDEX[id], list: list });
     });
     // highlights of articles that are no longer in the structure
@@ -970,7 +1001,9 @@ window.PSY = window.PSY || {};
     applyTheme();
     var f = PSY.settings.get("font"); if (f) document.documentElement.dataset.font = f;
     var sz = PSY.settings.get("size"); if (sz) document.documentElement.style.setProperty("--read-size", sz + "px");
-    renderNav(currentRoute); rerenderSummaries(); updateBadge();
+    renderNav(currentRoute); updateBadge();
+    var typing = document.activeElement && document.activeElement.classList.contains("note-input");
+    if (!typing) rerenderSummaries();
     if (currentRoute.name === "article") PSY.HL.refresh();
     else if (currentRoute.name === "home" || currentRoute.name === "section" || currentRoute.name === "tests") route();
   });
@@ -1011,17 +1044,17 @@ window.PSY = window.PSY || {};
     ORDER.forEach(function (e) {
       var a = art(e.meta.id); if (!a) return;
       var text = plain(a.body);
-      sIndex.push({ kind: "a", e: e, title: a.title, tl: (a.title + " " + e.meta.title).toLowerCase(), lead: a.lead, text: text, low: (a.lead + " " + text).toLowerCase() });
+      sIndex.push({ kind: "a", e: e, title: a.title, tl: lowA(a.title + " " + e.meta.title), lead: a.lead, text: text, low: lowA(a.lead + " " + text) });
     });
     Object.keys(PSY.glossary).forEach(function (k) {
       var t = PSY.glossary[k];
-      sIndex.push({ kind: "t", t: t, tl: t.term.toLowerCase(), low: t.def.toLowerCase() });
+      sIndex.push({ kind: "t", t: t, tl: lowA(t.term), low: lowA(t.def) });
     });
   }
   var sInput = $("#searchInput"), sBox = $("#searchResults");
   sInput.addEventListener("input", function () {
     if (!sIndex) buildSearch();
-    var v = sInput.value.trim().toLowerCase();
+    var v = lowA(sInput.value.trim().replace(/\s+/g, " "));
     if (v.length < 2) { sBox.hidden = true; return; }
     var arts = [], terms = [];
     sIndex.forEach(function (x) {
@@ -1050,7 +1083,7 @@ window.PSY = window.PSY || {};
   });
   sInput.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { sBox.hidden = true; sInput.blur(); }
-    if (e.key === "Enter") { var f = $(".sr", sBox); if (f) { location.hash = f.getAttribute("href"); sBox.hidden = true; sInput.value = ""; } }
+    if (e.key === "Enter") { var f = $(".sr", sBox); if (f) { var to = f.getAttribute("href"); sBox.hidden = true; sInput.value = ""; if (location.hash === to) route(); else location.hash = to; } }
   });
   document.addEventListener("click", function (e) {
     if (!e.target.closest(".search")) sBox.hidden = true;
@@ -1059,6 +1092,12 @@ window.PSY = window.PSY || {};
 
   /* ================= sidebar (mobile) & settings ================= */
   function closeSidebar() { document.body.classList.remove("nav-open"); }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#/"]');
+    if (!a || a.getAttribute("href") !== location.hash) return;
+    closeSidebar();
+    if (a.closest("#searchResults")) setTimeout(route, 0);
+  });
   $("#menuBtn").addEventListener("click", function () { document.body.classList.toggle("nav-open"); });
   $("#scrim").addEventListener("click", closeSidebar);
 
@@ -1080,14 +1119,13 @@ window.PSY = window.PSY || {};
     b.addEventListener("click", function () {
       var s = PSY.settings.get("size", 18) + (b.getAttribute("data-size") === "+1" ? 1 : -1);
       s = Math.max(15, Math.min(23, s));
-      PSY.settings.set("size", s);
-      document.documentElement.style.setProperty("--read-size", s + "px");
+      keepPlace(function () { PSY.settings.set("size", s); document.documentElement.style.setProperty("--read-size", s + "px"); });
     });
   });
   $$("[data-font]", pop).forEach(function (b) {
     b.addEventListener("click", function () {
       var f = b.getAttribute("data-font");
-      PSY.settings.set("font", f); document.documentElement.dataset.font = f; syncSettings();
+      keepPlace(function () { PSY.settings.set("font", f); document.documentElement.dataset.font = f; }); syncSettings();
     });
   });
 
@@ -1101,7 +1139,13 @@ window.PSY = window.PSY || {};
     b.setAttribute("aria-label", b.title);
     if (on) closeDrawer();
   }
-  $("#focusBtn").addEventListener("click", function () { PSY.settings.set("focus", PSY.settings.get("focus") ? 0 : 1); applyFocus(); PSY.HL.hideBar(); });
+  $("#focusBtn").addEventListener("click", function () { keepPlace(function () { PSY.settings.set("focus", PSY.settings.get("focus") ? 0 : 1); applyFocus(); }); PSY.HL.hideBar(); });
+  /* change the layout without losing the line the reader is on */
+  function keepPlace(change) {
+    var aid = currentRoute && currentRoute.name === "article" && currentRoute.aid, pos = aid && window.scrollY > 0 ? PSY.progress.pos(aid) : null;
+    change();
+    if (pos) { scrollToPos(pos); setTimeout(function () { scrollToPos(pos); }, 0); }
+  }
 
   /* day / night theme */
   function applyTheme() {
@@ -1120,13 +1164,21 @@ window.PSY = window.PSY || {};
   applyTheme();
 
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") {
-      if (document.body.classList.contains("focus") && !document.querySelector(".modal:not([hidden])")) { PSY.settings.set("focus", 0); applyFocus(); }
-      closeDrawer(); hideTip(); pop.hidden = true; lb.hidden = true;
-    }
+    if (e.key !== "Escape") return;
+    if (document.querySelector(".modal:not([hidden])")) return;          // the open window closes itself
+    if (e.target.closest && e.target.closest("textarea, input")) return;  // a note or the search field handles its own Esc
+    var bar = $("#markerBar");
+    if (!lb.hidden) { lb.hidden = true; return; }
+    if (!tip.hidden) { hideTip(); return; }
+    if (bar && !bar.hidden) { PSY.HL.hideBar(); return; }
+    if (!pop.hidden) { pop.hidden = true; return; }
+    if (document.body.classList.contains("drawer-open")) { closeDrawer(); return; }
+    if (document.body.classList.contains("nav-open")) { closeSidebar(); return; }
+    if (document.body.classList.contains("focus")) { keepPlace(function () { PSY.settings.set("focus", 0); applyFocus(); }); }
   });
 
   /* ================= start ================= */
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   PSY.fillIcons();
   view.innerHTML = '<div class="loading">' + PSY.icon("logo") + '<p>Завантаження…</p></div>';
   loadContent(function () {
