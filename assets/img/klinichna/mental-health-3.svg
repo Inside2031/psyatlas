@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Сходинки допомоги</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">що сильніші й триваліші труднощі, то вищий рівень</text>
+
+  <rect x="40" y="320" width="130" height="80" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="105" y="352" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Турбота</text>
+  <text x="105" y="374" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">про себе</text>
+
+  <rect x="180" y="260" width="130" height="140" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="245" y="292" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Підтримка</text>
+  <text x="245" y="314" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">близьких</text>
+
+  <rect x="320" y="200" width="130" height="200" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="385" y="232" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Сімейний</text>
+  <text x="385" y="254" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">лікар,</text>
+  <text x="385" y="276" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">психолог</text>
+
+  <rect x="460" y="140" width="130" height="260" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="525" y="172" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Психотерапія,</text>
+  <text x="525" y="194" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">психіатр</text>
+
+  <rect x="620" y="110" width="140" height="160" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="690" y="142" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Загроза</text>
+  <text x="690" y="164" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">життю?</text>
+  <text x="690" y="204" font-size="24" font-weight="700" fill="#f5a3b8" text-anchor="middle">112</text>
+  <text x="690" y="240" font-size="24" font-weight="700" fill="#f5a3b8" text-anchor="middle">103</text>
+
+  <text x="690" y="300" font-size="15" fill="#9fb0cc" text-anchor="middle">одразу, без</text>
+  <text x="690" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle">сходинок</text>
+
+  <text x="40" y="426" font-size="15" fill="#9fb0cc">Турбота про себе доповнює професійну допомогу, але не замінює її.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" marker460eight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Стабільність порядку з віком</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">кореляція балів тих самих людей з інтервалом 6,7 року (Робертс і Дельвекйо, 2000)</text>
+
+  <line x1="90" y1="130" x2="700" y2="130" stroke="#9fb0cc" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="700" y="122" font-size="15" fill="#9fb0cc" text-anchor="end">1 — повна незмінність порядку</text>
+  <line x1="90" y1="380" x2="700" y2="380" stroke="#26395c" stroke-width="2"/>
+
+  <rect x="120" y="302" width="100" height="78" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="170" y="292" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">0,31</text>
+  <rect x="260" y="245" width="100" height="135" rx="8" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="310" y="235" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">0,54</text>
+  <rect x="400" y="220" width="100" height="160" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="450" y="210" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">0,64</text>
+  <rect x="540" y="195" width="100" height="185" rx="8" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="590" y="185" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">0,74</text>
+
+  <text x="170" y="404" font-size="15" fill="#e8eef9" text-anchor="middle">дитинство</text>
+  <text x="310" y="404" font-size="15" fill="#e8eef9" text-anchor="middle">студентські</text>
+  <text x="310" y="424" font-size="15" fill="#e8eef9" text-anchor="middle">роки</text>
+  <text x="450" y="404" font-size="15" fill="#e8eef9" text-anchor="middle">близько 30</text>
+  <text x="590" y="404" font-size="15" fill="#e8eef9" text-anchor="middle">50–70 років</text>
+  <text x="590" y="424" font-size="15" fill="#ffc98b" text-anchor="middle">плато</text>
+
+  <text x="40" y="450" font-size="15" fill="#9fb0cc">Що довший проміжок між вимірюваннями, то нижча стабільність.</text>
+</svg>

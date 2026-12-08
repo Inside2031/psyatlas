@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Замкнене коло ОКР</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">приклад: нав'язливий сумнів щодо плити</text>
+
+  <rect x="280" y="94" width="240" height="64" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="120" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Обсесія</text>
+  <text x="400" y="144" font-size="15" fill="#b9a4ff" text-anchor="middle">«А раптом не вимкнув?»</text>
+
+  <rect x="540" y="190" width="220" height="64" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="650" y="216" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Тривога</text>
+  <text x="650" y="240" font-size="15" fill="#f5a3b8" text-anchor="middle">сильна, нестерпна</text>
+
+  <rect x="500" y="300" width="260" height="64" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="630" y="326" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Компульсія</text>
+  <text x="630" y="350" font-size="15" fill="#ffc98b" text-anchor="middle">перевірити ще раз</text>
+
+  <rect x="40" y="300" width="260" height="64" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="170" y="326" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">4. Коротке полегшення</text>
+  <text x="170" y="350" font-size="15" fill="#8fb3ff" text-anchor="middle">ритуал підкріплюється</text>
+
+  <rect x="40" y="190" width="220" height="64" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="150" y="216" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">5. Думка «важлива»</text>
+  <text x="150" y="240" font-size="15" fill="#8fb3ff" text-anchor="middle">повертається знову</text>
+
+  <path d="M522 128 Q610 140 640 186" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="650" y1="256" x2="640" y2="296" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="496" y1="332" x2="304" y2="332" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="160" y1="298" x2="155" y2="258" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M170 188 Q200 136 276 126" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="296" y="188" width="208" height="84" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="400" y="214" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Експозиція</text>
+  <text x="400" y="236" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">із запобіганням</text>
+  <text x="400" y="258" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">реакції</text>
+  <line x1="504" y1="262" x2="560" y2="300" stroke="#7fd1c7" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="420" y="300" font-size="15" fill="#7fd1c7" text-anchor="middle">не виконати ритуал</text>
+
+  <text x="40" y="408" font-size="15" fill="#9fb0cc">Без ритуалу тривога спадає сама, а людина дізнається, що страшне не стається.</text>
+  <text x="40" y="432" font-size="15" fill="#9fb0cc">Так коло поступово слабшає. Вправи проводять разом із фахівцем.</text>
+</svg>

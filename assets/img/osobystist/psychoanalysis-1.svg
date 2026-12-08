@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="470" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">«Айсберг» психіки за Фрейдом</text>
+
+  <polygon points="380,92 420,76 468,94 495,170 545,250 560,350 500,430 360,430 300,360 295,250 345,170" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <rect x="20" y="170" width="760" height="275" fill="#26395c" fill-opacity="0.35"/>
+  <line x1="20" y1="170" x2="780" y2="170" stroke="#7fd1c7" stroke-width="2"/>
+  <line x1="20" y1="228" x2="565" y2="228" stroke="#26395c" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <text x="40" y="118" font-size="18" font-weight="700" fill="#e8eef9">Свідомість</text>
+  <text x="40" y="142" font-size="15" fill="#9fb0cc">що усвідомлюю зараз</text>
+  <text x="40" y="196" font-size="18" font-weight="700" fill="#e8eef9">Передсвідоме</text>
+  <text x="40" y="218" font-size="15" fill="#9fb0cc">легко пригадати</text>
+  <text x="40" y="310" font-size="18" font-weight="700" fill="#e8eef9">Несвідоме</text>
+  <text x="40" y="334" font-size="15" fill="#9fb0cc">приховані бажання,</text>
+  <text x="40" y="354" font-size="15" fill="#9fb0cc">спогади і потяги</text>
+
+  <text x="420" y="140" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Я</text>
+  <text x="420" y="206" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Над-Я</text>
+  <text x="428" y="334" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Воно</text>
+
+  <line x1="438" y1="134" x2="576" y2="134" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="456" y1="200" x2="576" y2="252" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="460" y1="328" x2="576" y2="368" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <rect x="580" y="88" width="190" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="675" y="116" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Я (его)</text>
+  <text x="675" y="142" font-size="15" fill="#7fd1c7" text-anchor="middle">принцип реальності</text>
+  <text x="675" y="166" font-size="15" fill="#e8eef9" text-anchor="middle">свідоме і передсвідоме</text>
+
+  <rect x="580" y="204" width="190" height="96" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="675" y="232" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Над-Я</text>
+  <text x="675" y="258" font-size="15" fill="#ffc98b" text-anchor="middle">совість, ідеали</text>
+  <text x="675" y="282" font-size="15" fill="#e8eef9" text-anchor="middle">частково свідоме</text>
+
+  <rect x="580" y="320" width="190" height="96" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="675" y="348" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Воно (ід)</text>
+  <text x="675" y="374" font-size="15" fill="#f5a3b8" text-anchor="middle">принцип задоволення</text>
+  <text x="675" y="398" font-size="15" fill="#e8eef9" text-anchor="middle">повністю несвідоме</text>
+
+  <text x="40" y="456" font-size="15" fill="#9fb0cc">Це метафора Фрейда, а не опис будови мозку.</text>
+</svg>

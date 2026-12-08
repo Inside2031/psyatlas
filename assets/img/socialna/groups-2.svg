@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#26395c"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Групомислення: причини, ознаки, запобіжники</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за Джанісом (1972)</text>
+
+  <rect x="30" y="96" width="230" height="300" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="145" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Причини</text>
+  <g font-size="15" fill="#e8eef9">
+    <text x="50" y="166">• висока згуртованість</text>
+    <text x="50" y="202">• директивний лідер,</text>
+    <text x="64" y="224">який одразу каже</text>
+    <text x="64" y="246">свою думку</text>
+    <text x="50" y="282">• ізоляція від інших</text>
+    <text x="64" y="304">поглядів</text>
+    <text x="50" y="340">• стрес і криза</text>
+  </g>
+
+
+  <rect x="286" y="96" width="230" height="300" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="401" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Ознаки</text>
+  <g font-size="15" fill="#e8eef9">
+    <text x="306" y="166">• ілюзія невразливості</text>
+    <text x="306" y="202">• віра в моральну</text>
+    <text x="320" y="224">правоту групи</text>
+    <text x="306" y="260">• самоцензура</text>
+    <text x="306" y="296">• тиск на інакодумців</text>
+    <text x="306" y="332">• ілюзія одностайності</text>
+    <text x="306" y="368">• стереотипи про чужих</text>
+  </g>
+
+  <rect x="540" y="96" width="230" height="300" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="655" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Запобіжники</text>
+  <g font-size="15" fill="#e8eef9">
+    <text x="560" y="166">• лідер говорить</text>
+    <text x="574" y="188">останнім</text>
+    <text x="560" y="224">• адвокат диявола</text>
+    <text x="560" y="260">• зовнішні експерти</text>
+    <text x="560" y="296">• таємне голосування</text>
+    <text x="560" y="332">• незалежні підгрупи</text>
+    <text x="560" y="368">• зустріч другого шансу</text>
+  </g>
+
+  <text x="400" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">Результат групомислення: група не шукає незручної інформації і ухвалює погане рішення.</text>
+</svg>

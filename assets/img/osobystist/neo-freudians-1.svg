@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Від Фрейда — до різних шкіл</text>
+
+  <g stroke="#26395c" stroke-width="2">
+    <line x1="400" y1="245" x2="140" y2="168"/>
+    <line x1="400" y1="245" x2="400" y2="168"/>
+    <line x1="400" y1="245" x2="660" y2="168"/>
+    <line x1="400" y1="245" x2="140" y2="322"/>
+    <line x1="400" y1="245" x2="400" y2="322"/>
+    <line x1="400" y1="245" x2="660" y2="322"/>
+  </g>
+
+  <rect x="30" y="76" width="220" height="92" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="140" y="104" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Адлер</text>
+  <text x="140" y="128" font-size="15" fill="#e8eef9" text-anchor="middle">неповноцінність і</text>
+  <text x="140" y="150" font-size="15" fill="#e8eef9" text-anchor="middle">соціальний інтерес</text>
+
+  <rect x="290" y="76" width="220" height="92" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="104" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Юнг</text>
+  <text x="400" y="128" font-size="15" fill="#e8eef9" text-anchor="middle">колективне несвідоме,</text>
+  <text x="400" y="150" font-size="15" fill="#e8eef9" text-anchor="middle">архетипи, інтроверсія</text>
+
+  <rect x="550" y="76" width="220" height="92" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="660" y="104" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Горні</text>
+  <text x="660" y="128" font-size="15" fill="#e8eef9" text-anchor="middle">базова тривога;</text>
+  <text x="660" y="150" font-size="15" fill="#e8eef9" text-anchor="middle">культура, не біологія</text>
+
+  <rect x="300" y="214" width="200" height="64" rx="14" fill="#0a1222"/>
+  <rect x="300" y="214" width="200" height="64" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="240" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Фрейд</text>
+  <text x="400" y="263" font-size="15" fill="#ffc98b" text-anchor="middle">психоаналіз</text>
+
+  <rect x="30" y="322" width="220" height="92" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="140" y="350" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Еріксон</text>
+  <text x="140" y="374" font-size="15" fill="#e8eef9" text-anchor="middle">вісім стадій</text>
+  <text x="140" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">протягом усього життя</text>
+
+  <rect x="290" y="322" width="220" height="92" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="350" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Фромм</text>
+  <text x="400" y="374" font-size="15" fill="#e8eef9" text-anchor="middle">особистість —</text>
+  <text x="400" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">продукт культури</text>
+
+  <rect x="550" y="322" width="220" height="92" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="660" y="350" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Кляйн</text>
+  <text x="660" y="374" font-size="15" fill="#e8eef9" text-anchor="middle">об'єктні стосунки,</text>
+  <text x="660" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">аналіз дитячої гри</text>
+
+  <text x="40" y="444" font-size="15" fill="#9fb0cc">Спільне: менше сексуальності — більше стосунків, суспільства і культури.</text>
+</svg>

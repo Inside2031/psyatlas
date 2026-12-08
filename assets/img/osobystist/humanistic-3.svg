@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Три умови Роджерса і результат терапії</text>
+  <text x="40" y="68" font-size="15" fill="#9fb0cc">що показали метааналізи 2018 року</text>
+  <rect x="52" y="292" width="76" height="14" rx="6" fill="#26395c"/>
+  <rect x="162" y="292" width="76" height="14" rx="6" fill="#26395c"/>
+  <circle cx="90" cy="214" r="18" fill="#8fb3ff"/>
+  <rect x="68" y="236" width="44" height="58" rx="18" fill="#8fb3ff"/>
+  <circle cx="200" cy="214" r="18" fill="#ffc98b"/>
+  <rect x="178" y="236" width="44" height="58" rx="18" fill="#ffc98b"/>
+  <path d="M190 180 Q145 140 100 180" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M100 168 Q145 120 190 168" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+  <text x="90" y="336" font-size="15" fill="#e8eef9" text-anchor="middle">терапевт</text>
+  <text x="200" y="336" font-size="15" fill="#e8eef9" text-anchor="middle">клієнт</text>
+  <text x="145" y="376" font-size="15" fill="#9fb0cc" text-anchor="middle">клієнт веде розмову,</text>
+  <text x="145" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">терапевт слухає</text>
+  <text x="145" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">і уточнює</text>
+  <rect x="280" y="92" width="490" height="96" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="302" y="124" font-size="18" font-weight="700" fill="#e8eef9">Емпатія</text>
+  <text x="302" y="148" font-size="15" fill="#e8eef9">розуміти, що переживає клієнт</text>
+  <text x="302" y="170" font-size="15" fill="#9fb0cc">82 вибірки, 6 138 клієнтів</text>
+  <text x="750" y="140" font-size="28" font-weight="700" fill="#ffc98b" text-anchor="end">r = 0,28</text>
+  <text x="750" y="166" font-size="15" fill="#9fb0cc" text-anchor="end">зв'язок з результатом</text>
+  <rect x="280" y="200" width="490" height="96" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="302" y="232" font-size="18" font-weight="700" fill="#e8eef9">Безумовне прийняття</text>
+  <text x="302" y="256" font-size="15" fill="#e8eef9">приймати без оцінок і засудження</text>
+  <text x="302" y="278" font-size="15" fill="#9fb0cc">64 дослідження</text>
+  <text x="750" y="248" font-size="28" font-weight="700" fill="#7fd1c7" text-anchor="end">g = 0,28</text>
+  <text x="750" y="274" font-size="15" fill="#9fb0cc" text-anchor="end">зв'язок з результатом</text>
+  <rect x="280" y="308" width="490" height="96" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="302" y="340" font-size="18" font-weight="700" fill="#e8eef9">Щирість</text>
+  <text x="302" y="364" font-size="15" fill="#e8eef9">бути справжнім, а не грати роль</text>
+  <text x="302" y="386" font-size="15" fill="#9fb0cc">окремого числа тут не наводимо</text>
+  <text x="750" y="356" font-size="28" font-weight="700" fill="#b9a4ff" text-anchor="end">—</text>
+  <text x="280" y="438" font-size="15" fill="#9fb0cc">r — кореляція: 0 — немає зв'язку, 1 — повний збіг. Зв'язок не доводить причину.</text>
+</svg>

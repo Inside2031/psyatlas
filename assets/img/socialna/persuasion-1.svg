@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель імовірності опрацювання</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Петті і Качоппо: два шляхи, якими повідомлення змінює погляди</text>
+
+  <rect x="30" y="196" width="140" height="70" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="100" y="226" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Повідо-</text>
+  <text x="100" y="248" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">млення</text>
+
+  <line x1="172" y1="231" x2="206" y2="231" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="210" y="176" width="200" height="110" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="310" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Чи є мотивація</text>
+  <text x="310" y="228" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">і здатність</text>
+  <text x="310" y="250" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">подумати?</text>
+  <text x="310" y="274" font-size="15" fill="#ffc98b" text-anchor="middle">тема важлива, є час</text>
+
+  <path d="M410 200 L450 150 L478 150" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="434" y="140" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="middle">так</text>
+  <path d="M410 262 L450 318 L478 318" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="434" y="346" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="middle">ні</text>
+
+  <rect x="482" y="96" width="290" height="112" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="500" y="124" font-size="18" font-weight="700" fill="#e8eef9">Центральний шлях</text>
+  <text x="500" y="150" font-size="15" fill="#e8eef9">аналіз аргументів і фактів</text>
+  <text x="500" y="172" font-size="15" fill="#e8eef9">багато зусиль</text>
+  <text x="500" y="196" font-size="15" font-weight="700" fill="#7fd1c7">стійка зміна поглядів</text>
+
+  <rect x="482" y="262" width="290" height="112" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="500" y="290" font-size="18" font-weight="700" fill="#e8eef9">Периферійний шлях</text>
+  <text x="500" y="316" font-size="15" fill="#e8eef9">знаменитість, емоції, музика</text>
+  <text x="500" y="338" font-size="15" fill="#e8eef9">мало зусиль</text>
+  <text x="500" y="362" font-size="15" font-weight="700" fill="#f5a3b8">тимчасова зміна поглядів</text>
+
+  <line x1="40" y1="398" x2="760" y2="398" stroke="#26395c" stroke-width="2"/>
+  <text x="40" y="424" font-size="15" fill="#9fb0cc">Сила аргументів важить на центральному шляху, статус і привабливість джерела — на периферійному.</text>
+</svg>

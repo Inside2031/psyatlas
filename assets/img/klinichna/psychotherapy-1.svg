@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Карта підходів психотерапії</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">на чому зосереджується кожен підхід</text>
+
+  <rect x="40" y="100" width="230" height="150" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="155" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Психодинамічний</text>
+  <text x="155" y="158" font-size="15" fill="#b9a4ff" text-anchor="middle">Фрейд і послідовники</text>
+  <text x="155" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">несвідомі почуття,</text>
+  <text x="155" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">минуле, перенесення</text>
+
+  <rect x="285" y="100" width="230" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Гуманістичний</text>
+  <text x="400" y="158" font-size="15" fill="#7fd1c7" text-anchor="middle">Карл Роджерс</text>
+  <text x="400" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">прийняття, емпатія,</text>
+  <text x="400" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">зростання людини</text>
+
+  <rect x="530" y="100" width="230" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="645" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Поведінковий</text>
+  <text x="645" y="158" font-size="15" fill="#ffc98b" text-anchor="middle">Джонс, Вольпе</text>
+  <text x="645" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">научіння, експозиція,</text>
+  <text x="645" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">підкріплення</text>
+
+  <rect x="40" y="270" width="230" height="150" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="155" y="302" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Когнітивний і КПТ</text>
+  <text x="155" y="328" font-size="15" fill="#8fb3ff" text-anchor="middle">Аарон Бек, Альберт Елліс</text>
+  <text x="155" y="360" font-size="15" fill="#e8eef9" text-anchor="middle">думки, що підтримують</text>
+  <text x="155" y="382" font-size="15" fill="#e8eef9" text-anchor="middle">проблему, + нові дії</text>
+
+  <rect x="285" y="270" width="230" height="150" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="302" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">«Третя хвиля»</text>
+  <text x="400" y="328" font-size="15" fill="#f5a3b8" text-anchor="middle">ACT, DBT, усвідомленість</text>
+  <text x="400" y="360" font-size="15" fill="#e8eef9" text-anchor="middle">ставлення до думок,</text>
+  <text x="400" y="382" font-size="15" fill="#e8eef9" text-anchor="middle">цінності, емоції</text>
+
+  <rect x="530" y="270" width="230" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="645" y="302" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Сімейний і груповий</text>
+  <text x="645" y="328" font-size="15" fill="#7fd1c7" text-anchor="middle">системний підхід</text>
+  <text x="645" y="360" font-size="15" fill="#e8eef9" text-anchor="middle">стосунки, правила,</text>
+  <text x="645" y="382" font-size="15" fill="#e8eef9" text-anchor="middle">підтримка групи</text>
+
+  <text x="400" y="446" font-size="15" fill="#9fb0cc" text-anchor="middle">Спільне для всіх: альянс із терапевтом, емпатія, очікування змін.</text>
+</svg>

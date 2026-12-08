@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Досліди з мінімальними групами (Теджфел, 1970-ті)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">чи потрібен реальний конфлікт, щоб з'явилася прихильність до «своїх»?</text>
+
+  <rect x="40" y="100" width="220" height="230" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="150" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Довільний поділ</text>
+  <g fill="#b9a4ff"><circle cx="90" cy="170" r="11"/><circle cx="120" cy="170" r="11"/><circle cx="105" cy="196" r="11"/></g>
+  <g fill="#7fd1c7"><circle cx="180" cy="170" r="11"/><circle cx="210" cy="170" r="11"/><circle cx="195" cy="196" r="11"/></g>
+  <text x="105" y="232" font-size="15" fill="#b9a4ff" text-anchor="middle">група А</text>
+  <text x="195" y="232" font-size="15" fill="#7fd1c7" text-anchor="middle">група Б</text>
+  <text x="150" y="268" font-size="15" fill="#e8eef9" text-anchor="middle">ознака безглузда,</text>
+  <text x="150" y="290" font-size="15" fill="#e8eef9" text-anchor="middle">учасники не знайомі</text>
+  <text x="150" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">і не спілкуються</text>
+
+  <rect x="290" y="100" width="220" height="230" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Розподіл балів</text>
+  <circle cx="400" cy="172" r="14" fill="#b9a4ff"/>
+  <rect x="384" y="190" width="32" height="40" rx="12" fill="#b9a4ff"/>
+  <text x="335" y="214" font-size="15" fill="#e8eef9" text-anchor="middle">своїм?</text>
+  <text x="465" y="214" font-size="15" fill="#e8eef9" text-anchor="middle">чужим?</text>
+  <text x="400" y="268" font-size="15" fill="#e8eef9" text-anchor="middle">учасник ділить бали</text>
+  <text x="400" y="290" font-size="15" fill="#e8eef9" text-anchor="middle">між іншими людьми,</text>
+  <text x="400" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">собі нічого не бере</text>
+
+  <rect x="540" y="100" width="220" height="230" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="650" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Результат</text>
+  <line x1="580" y1="240" x2="720" y2="240" stroke="#26395c" stroke-width="2"/>
+  <rect x="600" y="160" width="40" height="80" rx="6" fill="#b9a4ff"/>
+  <rect x="660" y="200" width="40" height="40" rx="6" fill="#7fd1c7"/>
+  <text x="620" y="262" font-size="15" fill="#b9a4ff" text-anchor="middle">своїм</text>
+  <text x="680" y="262" font-size="15" fill="#7fd1c7" text-anchor="middle">чужим</text>
+  <text x="650" y="290" font-size="15" fill="#e8eef9" text-anchor="middle">«своїм» систематично</text>
+  <text x="650" y="312" font-size="15" fill="#e8eef9" text-anchor="middle">дістається більше</text>
+
+  <line x1="262" y1="215" x2="286" y2="215" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="512" y1="215" x2="536" y2="215" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="40" y="350" width="720" height="48" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="380" font-size="16" fill="#e8eef9" text-anchor="middle">Висновок: самого поділу на «ми» і «вони» може бути досить для упередженості</text>
+</svg>

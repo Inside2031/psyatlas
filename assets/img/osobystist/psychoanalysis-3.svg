@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Фрейд і сучасна наука</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">що лишилося від психоаналізу, а що не витримало перевірки</text>
+
+  <rect x="40" y="92" width="350" height="300" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="62" y="124" font-size="19" font-weight="700" fill="#e8eef9">Підтверджується</text>
+  <text x="62" y="146" font-size="15" fill="#7fd1c7">у загальному вигляді</text>
+  <circle cx="68" cy="181" r="4" fill="#7fd1c7"/>
+  <text x="82" y="186" font-size="15" fill="#e8eef9">багато процесів іде несвідомо</text>
+  <circle cx="68" cy="221" r="4" fill="#7fd1c7"/>
+  <text x="82" y="226" font-size="15" fill="#e8eef9">ранній досвід важливий</text>
+  <circle cx="68" cy="261" r="4" fill="#7fd1c7"/>
+  <text x="82" y="266" font-size="15" fill="#e8eef9">люди захищаються від тривоги;</text>
+  <text x="82" y="286" font-size="15" fill="#e8eef9">захисти з віком дозрівають</text>
+  <circle cx="68" cy="321" r="4" fill="#7fd1c7"/>
+  <text x="82" y="326" font-size="15" fill="#e8eef9">розмова з терапевтом може</text>
+  <text x="82" y="346" font-size="15" fill="#e8eef9">допомагати</text>
+
+  <rect x="410" y="92" width="350" height="300" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="432" y="124" font-size="19" font-weight="700" fill="#e8eef9">Не підтвердилося</text>
+  <text x="432" y="146" font-size="15" fill="#f5a3b8">або не піддається перевірці</text>
+  <circle cx="438" cy="181" r="4" fill="#f5a3b8"/>
+  <text x="452" y="186" font-size="15" fill="#e8eef9">психосексуальні стадії</text>
+  <circle cx="438" cy="221" r="4" fill="#f5a3b8"/>
+  <text x="452" y="226" font-size="15" fill="#e8eef9">універсальний Едипів комплекс</text>
+  <circle cx="438" cy="261" r="4" fill="#f5a3b8"/>
+  <text x="452" y="266" font-size="15" fill="#e8eef9">сни як замасковані бажання</text>
+  <circle cx="438" cy="301" r="4" fill="#f5a3b8"/>
+  <text x="452" y="306" font-size="15" fill="#e8eef9">обмовки видають таємне</text>
+  <circle cx="438" cy="341" r="4" fill="#f5a3b8"/>
+  <text x="452" y="346" font-size="15" fill="#e8eef9">точне «відновлення» витіснених</text>
+  <text x="452" y="366" font-size="15" fill="#e8eef9">спогадів</text>
+
+  <text x="40" y="422" font-size="15" fill="#9fb0cc">Сучасне несвідоме — автоматичні процеси, а не «підвал» витіснених бажань.</text>
+</svg>

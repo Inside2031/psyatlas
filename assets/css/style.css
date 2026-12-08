@@ -1266,10 +1266,12 @@ html[data-theme="light"] .nav-sec-title .tile-sm { color: #fff; }
 .cat-phil { --c: #d2bd92; } .cat-body { --c: #f59a9a; } .cat-first { --c: #8fb3ff; } .cat-psa { --c: #d79cf0; }
 .cat-gest { --c: #ffc98b; } .cat-learn { --c: #7fd1a0; } .cat-human { --c: #f5a3b8; } .cat-cog { --c: #7fd1c7; }
 .cat-dev { --c: #b9a4ff; } .cat-iq { --c: #e6d36b; } .cat-emo { --c: #9fc3e0; }
+.cat-soc { --c: #a7d86b; } .cat-pers { --c: #f2a65a; } .cat-clin { --c: #5ec8f0; }
 html[data-theme="light"] .cat-phil { --c: #8a6d2f; } html[data-theme="light"] .cat-body { --c: #c24a4a; } html[data-theme="light"] .cat-first { --c: #3a6bd4; }
 html[data-theme="light"] .cat-psa { --c: #9a4bb8; } html[data-theme="light"] .cat-gest { --c: #b9670f; } html[data-theme="light"] .cat-learn { --c: #24895a; }
 html[data-theme="light"] .cat-human { --c: #c24a6c; } html[data-theme="light"] .cat-cog { --c: #22897d; } html[data-theme="light"] .cat-dev { --c: #7a5bd5; }
 html[data-theme="light"] .cat-iq { --c: #8d7b0d; } html[data-theme="light"] .cat-emo { --c: #3f6f94; }
+html[data-theme="light"] .cat-soc { --c: #4f7f17; } html[data-theme="light"] .cat-pers { --c: #b0601a; } html[data-theme="light"] .cat-clin { --c: #1b78a6; }
 .vis-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c, var(--accent)); flex: none; }
 .vis-filter .cf.on { border-color: var(--c, var(--accent)); }
 .vis-cat { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--c); font-weight: 600; }

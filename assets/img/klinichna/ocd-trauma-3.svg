@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">ПТСР і комплексний ПТСР у МКХ-11</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">комплексний ПТСР = ПТСР + порушення самоорганізації</text>
+
+  <text x="200" y="110" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">ПТСР</text>
+  <text x="560" y="110" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Комплексний ПТСР</text>
+
+  <rect x="40" y="126" width="320" height="200" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="200" y="154" font-size="15" fill="#8fb3ff" text-anchor="middle">три основні групи</text>
+  <text x="60" y="194" font-size="16" fill="#e8eef9">• повторне переживання</text>
+  <text x="76" y="216" font-size="15" fill="#9fb0cc">ніби відбувається зараз</text>
+  <text x="60" y="252" font-size="16" fill="#e8eef9">• уникнення нагадувань</text>
+  <text x="60" y="288" font-size="16" fill="#e8eef9">• відчуття постійної загрози</text>
+
+  <rect x="400" y="126" width="360" height="96" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="580" y="160" font-size="16" fill="#e8eef9" text-anchor="middle">ті самі три основні групи</text>
+  <text x="580" y="188" font-size="15" fill="#8fb3ff" text-anchor="middle">усі мають бути</text>
+
+  <text x="580" y="246" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">+</text>
+
+  <rect x="400" y="258" width="360" height="130" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="580" y="284" font-size="15" fill="#b9a4ff" text-anchor="middle">порушення самоорганізації</text>
+  <text x="420" y="314" font-size="16" fill="#e8eef9">• важко регулювати емоції</text>
+  <text x="420" y="340" font-size="16" fill="#e8eef9">• труднощі у стосунках</text>
+  <text x="420" y="366" font-size="16" fill="#e8eef9">• стійко негативний образ себе</text>
+
+  <text x="40" y="364" font-size="15" fill="#9fb0cc">У DSM-5-TR окремого діагнозу</text>
+  <text x="40" y="386" font-size="15" fill="#9fb0cc">«комплексний ПТСР» немає.</text>
+  <text x="40" y="420" font-size="15" fill="#9fb0cc">Діагноз ставить лише фахівець після клінічної розмови.</text>
+</svg>

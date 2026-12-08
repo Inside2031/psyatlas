@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель коваріації Келлі</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">приклад: Богдан сміється з телешоу — у чому причина?</text>
+
+  <rect x="320" y="92" width="210" height="44" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="425" y="120" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Причина в ситуації</text>
+  <rect x="550" y="92" width="210" height="44" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="655" y="120" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Причина в людині</text>
+
+  <rect x="40" y="152" width="260" height="70" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="58" y="181" font-size="17" font-weight="700" fill="#e8eef9">Консенсус</text>
+  <text x="58" y="206" font-size="15" fill="#9fb0cc">чи сміються інші?</text>
+  <rect x="320" y="152" width="210" height="70" rx="12" fill="#7fd1c7" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="425" y="193" font-size="15" fill="#e8eef9" text-anchor="middle">так, майже всі</text>
+  <rect x="550" y="152" width="210" height="70" rx="12" fill="#b9a4ff" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="655" y="193" font-size="15" fill="#e8eef9" text-anchor="middle">ні, майже ніхто</text>
+
+  <rect x="40" y="236" width="260" height="70" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="58" y="265" font-size="17" font-weight="700" fill="#e8eef9">Особливість</text>
+  <text x="58" y="290" font-size="15" fill="#9fb0cc">лише з цього шоу?</text>
+  <rect x="320" y="236" width="210" height="70" rx="12" fill="#7fd1c7" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="425" y="277" font-size="15" fill="#e8eef9" text-anchor="middle">так, з інших — ні</text>
+  <rect x="550" y="236" width="210" height="70" rx="12" fill="#b9a4ff" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="655" y="277" font-size="15" fill="#e8eef9" text-anchor="middle">ні, з усіх підряд</text>
+
+  <rect x="40" y="320" width="260" height="70" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="58" y="349" font-size="17" font-weight="700" fill="#e8eef9">Постійність</text>
+  <text x="58" y="374" font-size="15" fill="#9fb0cc">чи щоразу?</text>
+  <rect x="320" y="320" width="210" height="70" rx="12" fill="#7fd1c7" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="425" y="361" font-size="15" fill="#e8eef9" text-anchor="middle">так, щоразу</text>
+  <rect x="550" y="320" width="210" height="70" rx="12" fill="#b9a4ff" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="655" y="361" font-size="15" fill="#e8eef9" text-anchor="middle">так, щоразу</text>
+
+  <text x="40" y="420" font-size="15" fill="#9fb0cc">Висока постійність потрібна для обох висновків; вирішують консенсус і особливість.</text>
+</svg>

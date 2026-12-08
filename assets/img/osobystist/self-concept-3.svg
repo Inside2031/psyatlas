@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Соціальне порівняння</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">з ким ми себе зіставляємо і що зазвичай відбувається з оцінкою себе</text>
+<rect x="40" y="100" width="300" height="70" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="190" y="130" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Висхідне</text>
+<text x="190" y="154" font-size="15" fill="#e8eef9" text-anchor="middle">з тими, хто здається кращим</text>
+<rect x="40" y="200" width="300" height="70" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="190" y="230" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Бічне</text>
+<text x="190" y="254" font-size="15" fill="#e8eef9" text-anchor="middle">з приблизно рівними</text>
+<rect x="40" y="300" width="300" height="70" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="190" y="330" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Низхідне</text>
+<text x="190" y="354" font-size="15" fill="#e8eef9" text-anchor="middle">з тими, кому гірше</text>
+<circle cx="400" cy="214" r="18" fill="#b9a4ff" fill-opacity="0.5" stroke="#b9a4ff" stroke-width="2"/><rect x="380" y="236" width="40" height="50" rx="16" fill="#b9a4ff" fill-opacity="0.5" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400" y="310" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Я</text>
+<line x1="382" y1="206" x2="344" y2="140" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="378" y1="240" x2="344" y2="236" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="382" y1="270" x2="344" y2="330" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="460" y="92" width="300" height="128" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="610" y="120" font-size="15" fill="#e8eef9" text-anchor="middle">зазвичай: оцінка себе ↓</text>
+<text x="610" y="142" font-size="15" fill="#e8eef9" text-anchor="middle">(ефект контрасту)</text>
+<line x1="480" y1="156" x2="740" y2="156" stroke="#26395c" stroke-width="1"/>
+<text x="610" y="180" font-size="15" fill="#b9a4ff" text-anchor="middle">з близькою людиною може</text>
+<text x="610" y="202" font-size="15" fill="#b9a4ff" text-anchor="middle">надихати (асиміляція)</text>
+<rect x="460" y="300" width="300" height="70" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="610" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">зазвичай: оцінка себе ↑</text>
+<text x="610" y="350" font-size="15" fill="#e8eef9" text-anchor="middle">(ефект контрасту)</text>
+<line x1="342" y1="135" x2="456" y2="135" stroke="#26395c" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="342" y1="335" x2="456" y2="335" stroke="#26395c" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="400" y="410" font-size="15" fill="#9fb0cc" text-anchor="middle">Метааналіз 60+ років: без загрози люди частіше обирають висхідне порівняння.</text>
+</svg>

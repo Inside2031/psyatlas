@@ -3,7 +3,7 @@
    each article lives in content/<section id>/<article id>.js. */
 window.PSY = window.PSY || {};
 /* Bump after editing articles so browsers reload them. */
-PSY.contentVersion = 7;
+PSY.contentVersion = 9;
 PSY.sections = [
   {
     id: "zagalna",
@@ -139,8 +139,160 @@ PSY.sections = [
       }
     ]
   },
-  /* Planned sections (shown as "незабаром"). */
-  { id: "socialna", title: "Соціальна психологія", icon: "people", tagline: "Як люди впливають одне на одного: групи, установки, конформізм.", soon: true, groups: [] },
-  { id: "osobystist", title: "Психологія особистості", icon: "mask", tagline: "Риси, характер, темперамент і теорії особистості.", soon: true, groups: [] },
-  { id: "klinichna", title: "Клінічна психологія", icon: "pulse", tagline: "Психічне здоров'я, розлади, діагностика і допомога.", soon: true, groups: [] }
+  {
+    id: "socialna",
+    title: "Соціальна психологія",
+    icon: "people",
+    tagline: "Як люди впливають одне на одного: пояснення чужої поведінки, установки, конформізм, групи, стосунки, допомога, агресія, упередження і культура.",
+    groups: [
+      {
+        id: "s-myslennya",
+        title: "Соціальне мислення",
+        icon: "bulb",
+        about: "Як ми пояснюємо поведінку інших і чому ситуація важить більше, ніж здається; що таке установки і як вони змінюються.",
+        articles: [
+          { id: "social-intro", title: "Що вивчає соціальна психологія", icon: "people" },
+          { id: "attribution", title: "Як ми пояснюємо поведінку інших", icon: "eye" },
+          { id: "attitudes", title: "Установки і когнітивний дисонанс", icon: "compass" }
+        ]
+      },
+      {
+        id: "s-vplyv",
+        title: "Соціальний вплив",
+        icon: "chat",
+        about: "Як нас переконують, чому ми погоджуємося з більшістю і підкоряємося авторитету, що відбувається з людиною в групі.",
+        articles: [
+          { id: "persuasion", title: "Переконання і вплив", icon: "chat" },
+          { id: "conformity", title: "Конформізм і підкорення", icon: "user" },
+          { id: "groups", title: "Людина в групі", icon: "circles" }
+        ]
+      },
+      {
+        id: "s-stosunky",
+        title: "Стосунки між людьми",
+        icon: "heart",
+        about: "Що зближує людей, чому ми допомагаємо або проходимо повз і звідки береться агресія.",
+        articles: [
+          { id: "attraction", title: "Симпатія, дружба і кохання", icon: "heart" },
+          { id: "prosocial", title: "Допомога, альтруїзм і байдужість", icon: "hands" },
+          { id: "aggression", title: "Агресія", icon: "bolt" }
+        ]
+      },
+      {
+        id: "s-suspilstvo",
+        title: "Групи і суспільство",
+        icon: "columns",
+        about: "Стереотипи й упередження, конфлікти між групами і шляхи до співпраці, вплив культури і норм на поведінку.",
+        articles: [
+          { id: "prejudice", title: "Стереотипи, упередження і дискримінація", icon: "scales" },
+          { id: "conflict", title: "Конфлікт і співпраця", icon: "puzzle" },
+          { id: "culture", title: "Культура, норми і поведінка", icon: "tree" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "osobystist",
+    title: "Психологія особистості",
+    icon: "mask",
+    tagline: "Чим люди відрізняються одне від одного: великі теорії особистості, риси і «Велика п'ятірка», гени і темперамент, самооцінка, самоконтроль і сильні сторони.",
+    groups: [
+      {
+        id: "o-osnovy",
+        title: "Основи",
+        icon: "user",
+        about: "Що таке особистість, які підходи до неї існують і як її вимірюють — від анкет до проєктивних тестів.",
+        articles: [
+          { id: "personality-intro", title: "Що таке особистість", icon: "user" },
+          { id: "assessment", title: "Як вимірюють особистість", icon: "note" }
+        ]
+      },
+      {
+        id: "o-teorii",
+        title: "Класичні теорії",
+        icon: "columns",
+        about: "Фрейд і його послідовники, гуманістичний і соціально-когнітивний погляди: що вони пропонували і що з цього підтвердили дослідження.",
+        articles: [
+          { id: "psychoanalysis", title: "Фрейд і психоаналіз", icon: "moon" },
+          { id: "neo-freudians", title: "Послідовники Фрейда: Адлер, Юнг, Горні та інші", icon: "circles" },
+          { id: "humanistic", title: "Гуманістичний погляд: Роджерс і Маслоу", icon: "sun" },
+          { id: "social-cognitive", title: "Соціально-когнітивний погляд на особистість", icon: "spark" }
+        ]
+      },
+      {
+        id: "o-rysy",
+        title: "Риси, гени і зміни",
+        icon: "grid",
+        about: "Риси і «Велика п'ятірка», роль генів і темпераменту, і як особистість змінюється протягом життя.",
+        articles: [
+          { id: "traits", title: "Риси і «Велика п'ятірка»", icon: "grid" },
+          { id: "biology-personality", title: "Гени, мозок і темперамент", icon: "neuron" },
+          { id: "personality-change", title: "Чи змінюється особистість", icon: "hourglass" }
+        ]
+      },
+      {
+        id: "o-ya",
+        title: "Я і характер",
+        icon: "star",
+        about: "Я-концепція і самооцінка, самоконтроль і сила волі, сильні сторони характеру і позитивна психологія.",
+        articles: [
+          { id: "self-concept", title: "Я-концепція і самооцінка", icon: "mask" },
+          { id: "self-control", title: "Самоконтроль і сила волі", icon: "target" },
+          { id: "strengths", title: "Сильні сторони і позитивна психологія", icon: "star" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "klinichna",
+    title: "Клінічна психологія",
+    icon: "pulse",
+    tagline: "Психічне здоров'я і психічні розлади: як їх визначають і діагностують, тривога, депресія, травма, психози, залежності — і які методи допомоги справді працюють.",
+    groups: [
+      {
+        id: "k-osnovy",
+        title: "Основи",
+        icon: "pulse",
+        about: "Що таке психічний розлад і як його діагностують, що таке психічне здоров'я і коли варто звертатися по допомогу.",
+        articles: [
+          { id: "clinical-intro", title: "Що таке психічний розлад", icon: "book" },
+          { id: "mental-health", title: "Психічне здоров'я і коли звертатися по допомогу", icon: "leaf" }
+        ]
+      },
+      {
+        id: "k-tryvoga",
+        title: "Тривога, настрій і травма",
+        icon: "bolt",
+        about: "Тривожні розлади, ОКР, реакції на травму і ПТСР, депресія і біполярний розлад.",
+        articles: [
+          { id: "anxiety", title: "Тривожні розлади", icon: "bolt" },
+          { id: "ocd-trauma", title: "ОКР і розлади, пов'язані з травмою", icon: "refresh" },
+          { id: "mood", title: "Депресія і біполярний розлад", icon: "moon" }
+        ]
+      },
+      {
+        id: "k-rozlady",
+        title: "Інші розлади",
+        icon: "puzzle",
+        about: "Розлади розвитку, психотичні розлади, розлади особистості, харчової поведінки і залежності.",
+        articles: [
+          { id: "neurodevelopmental", title: "Розлади розвитку: РДУГ, аутизм та інші", icon: "puzzle" },
+          { id: "schizophrenia", title: "Шизофренія та інші психотичні розлади", icon: "eye" },
+          { id: "personality-disorders", title: "Розлади особистості", icon: "mask" },
+          { id: "eating", title: "Розлади харчової поведінки", icon: "drop" },
+          { id: "addiction", title: "Залежності", icon: "lock" }
+        ]
+      },
+      {
+        id: "k-likuvannya",
+        title: "Лікування",
+        icon: "hands",
+        about: "Які види психотерапії існують і що про їхню дієвість кажуть дослідження; ліки та інші біологічні методи.",
+        articles: [
+          { id: "psychotherapy", title: "Психотерапія: які підходи працюють", icon: "chat" },
+          { id: "biomedical", title: "Ліки та інші біологічні методи", icon: "plus" }
+        ]
+      }
+    ]
+  }
 ];

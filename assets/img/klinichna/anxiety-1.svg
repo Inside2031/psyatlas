@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Страх, тривога і тривожний розлад</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">різниця — у силі, тривалості і наслідках</text>
+
+  <rect x="40" y="100" width="225" height="230" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="152" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Страх</text>
+  <text x="152" y="160" font-size="15" fill="#7fd1c7" text-anchor="middle">загроза тут і зараз</text>
+  <text x="60" y="198" font-size="15" fill="#e8eef9">• собака гарчить</text>
+  <text x="60" y="224" font-size="15" fill="#e8eef9">• «бий або тікай»</text>
+  <text x="60" y="250" font-size="15" fill="#e8eef9">• минає з небезпекою</text>
+  <text x="152" y="306" font-size="15" fill="#9fb0cc" text-anchor="middle">корисний</text>
+
+  <rect x="288" y="100" width="225" height="230" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Тривога</text>
+  <text x="400" y="160" font-size="15" fill="#8fb3ff" text-anchor="middle">«а що, як…»</text>
+  <text x="308" y="198" font-size="15" fill="#e8eef9">• іспит наступного тижня</text>
+  <text x="308" y="224" font-size="15" fill="#e8eef9">• спонукає готуватися</text>
+  <text x="308" y="250" font-size="15" fill="#e8eef9">• відповідає загрозі</text>
+  <text x="400" y="306" font-size="15" fill="#9fb0cc" text-anchor="middle">корисна</text>
+
+  <rect x="536" y="100" width="225" height="230" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="648" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Тривожний розлад</text>
+  <text x="648" y="160" font-size="15" fill="#f5a3b8" text-anchor="middle">тривога «зашкалює»</text>
+  <text x="556" y="198" font-size="15" fill="#e8eef9">• надмірна</text>
+  <text x="556" y="224" font-size="15" fill="#e8eef9">• тривала, не минає</text>
+  <text x="556" y="250" font-size="15" fill="#e8eef9">• заважає жити</text>
+  <text x="648" y="306" font-size="15" fill="#9fb0cc" text-anchor="middle">потребує допомоги</text>
+
+  <line x1="60" y1="358" x2="740" y2="358" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle">Діагноз ставить лише фахівець — картки пояснюють поняття, а не перевіряють себе.</text>
+</svg>

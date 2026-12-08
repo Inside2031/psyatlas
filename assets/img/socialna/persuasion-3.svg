@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Психологічне щеплення</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як «вакцина» проти маніпуляцій і дезінформації</text>
+
+  <rect x="30" y="96" width="220" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="140" y="126" font-size="15" fill="#ffc98b" text-anchor="middle">крок 1</text>
+  <text x="140" y="152" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Попередження</text>
+  <text x="140" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">«вас спробують</text>
+  <text x="140" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">обдурити ось так»</text>
+
+  <line x1="254" y1="171" x2="286" y2="171" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="290" y="96" width="220" height="150" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="126" font-size="15" fill="#b9a4ff" text-anchor="middle">крок 2</text>
+  <text x="400" y="152" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Слабка доза</text>
+  <text x="400" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">приклад прийому</text>
+  <text x="400" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">+ його спростування</text>
+
+  <line x1="514" y1="171" x2="546" y2="171" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="550" y="96" width="220" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="660" y="126" font-size="15" fill="#7fd1c7" text-anchor="middle">результат</text>
+  <text x="660" y="152" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Стійкість</text>
+  <text x="660" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">людина впізнає</text>
+  <text x="660" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">прийом наступного разу</text>
+
+  <line x1="40" y1="272" x2="760" y2="272" stroke="#26395c" stroke-width="2"/>
+  <text x="40" y="300" font-size="17" font-weight="700" fill="#e8eef9">Що показали дослідження</text>
+  <circle cx="50" cy="326" r="5" fill="#7fd1c7"/>
+  <text x="66" y="331" font-size="15" fill="#e8eef9">YouTube, 2022: відео-щеплення — прийоми впізнають приблизно на 5 % краще</text>
+  <circle cx="50" cy="356" r="5" fill="#7fd1c7"/>
+  <text x="66" y="361" font-size="15" fill="#e8eef9">Метааналіз 42 досліджень: менше довіри до дезінформації</text>
+  <circle cx="50" cy="386" r="5" fill="#f5a3b8"/>
+  <text x="66" y="391" font-size="15" fill="#e8eef9">Обмеження: у реалістичній стрічці соцмережі ефект може зникати</text>
+</svg>

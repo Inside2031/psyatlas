@@ -207,20 +207,34 @@ window.PSY = window.PSY || {};
   }
   function termName(k) { var g = PSY.glossaryData && PSY.glossaryData[k]; return g ? g.term : k; }
 
-  /* fixed layout: general psychology on a left arc, developmental on a right arc; each topic starts with its title,
-     labels stand outside the arcs, links bend through the middle */
+  /* fixed layout: sections split between a left and a right arc (balanced by size); each section starts with its name,
+     each topic with its title; labels stand outside the arcs, links bend through the middle */
+  function sideLists() {
+    var A = arts(), bySec = [], idx = {};
+    Object.keys(A).sort(function (a, b) { return A[a].i - A[b].i; }).forEach(function (a) {
+      var e = A[a];
+      if (!(e.sec.id in idx)) { idx[e.sec.id] = bySec.length; bySec.push({ sec: e.sec, items: [] }); }
+      var L = bySec[idx[e.sec.id]].items;
+      if (!L.length || L[L.length - 1].g !== e.group) L.push({ head: e.group, g: e.group });
+      L.push({ a: a, g: e.group });
+    });
+    var sides = [[], []];
+    bySec.forEach(function (x, k) {                               // first two sections keep left/right, the rest go to the shorter side
+      var si = k < 2 ? k : (sides[0].length <= sides[1].length ? 0 : 1);
+      sides[si].push({ sec: x.sec }); x.items.forEach(function (it) { sides[si].push(it); });
+    });
+    return sides;
+  }
+  function mapHeight(narrow) {
+    var n = Math.max.apply(null, sideLists().map(function (l) { return l.length; }));
+    return Math.max(narrow ? 1000 : 900, Math.round(n * (narrow ? 34 : 24) / (narrow ? 0.92 : 0.84)));
+  }
   var LAYOUT = {};
   function layout(W, H) {
     var key = W + "x" + H;
     if (LAYOUT[key]) return LAYOUT[key];
-    var A = arts(), sides = [[], []], secs = [], lastG = null;
-    Object.keys(A).sort(function (a, b) { return A[a].i - A[b].i; }).forEach(function (a) {
-      var e = A[a], si = secs.indexOf(e.sec.id); if (si < 0) { secs.push(e.sec.id); si = secs.length - 1; }
-      si = Math.min(si, 1);
-      if (e.group !== lastG) { sides[si].push({ head: e.group }); lastG = e.group; }
-      sides[si].push({ a: a });
-    });
-    var narrow = W < H, cx = W / 2, cy = H / 2 + 14, Rx = W * (narrow ? 0.075 : 0.2), Ry = H * 0.46, pos = {}, heads = [];
+    var sides = sideLists();
+    var narrow = W < H * 0.9 && W < 700, cx = W / 2, cy = H / 2 + 14, Rx = W * (narrow ? 0.075 : 0.2), Ry = H * 0.46, pos = {}, heads = [], secs = [];
     sides.forEach(function (list, si) {
       var dir = si ? 1 : -1, n = list.length, span = narrow ? 1.4 : 1.25;                 // radians above and below the middle
       list.forEach(function (it, i) {
@@ -228,11 +242,12 @@ window.PSY = window.PSY || {};
         var f = n === 1 ? 0 : i / (n - 1) * 2 - 1;                      // -1 at the top, 1 at the bottom
         var x = narrow ? cx + dir * Rx * (1 + 0.6 * (1 - Math.abs(f))) : cx + dir * Math.cos(t) * Rx,
           y = narrow ? cy + f * Ry : cy + Math.sin(t) * Ry;
-        if (it.head) heads.push({ g: it.head, x: x + dir * 2, y: y + 4, ox: dir });
+        if (it.sec) secs.push({ s: it.sec, x: x + dir * 2, y: y + 6, ox: dir });
+        else if (it.head) heads.push({ g: it.head, x: x + dir * 2, y: y + 4, ox: dir });
         else pos[it.a] = { x: x, y: y, ox: dir, oy: 0 };
       });
     });
-    LAYOUT[key] = { pos: pos, groups: heads, cx: cx, cy: cy };
+    LAYOUT[key] = { pos: pos, groups: heads, secs: secs, cx: cx, cy: cy };
     return LAYOUT[key];
   }
   function curve(p, q, cx, cy) {                                  // a line bent towards the middle of the map
@@ -293,7 +308,7 @@ window.PSY = window.PSY || {};
   }
 
   function mapOverview(el, intro) {
-    var narrow = (el.clientWidth || window.innerWidth) < 620, W = narrow ? 640 : 1000, H = narrow ? 1000 : 900;
+    var narrow = (el.clientWidth || window.innerWidth) < 620, W = narrow ? 640 : 1000, H = mapHeight(narrow);
     var A = arts(), ids = Object.keys(A), L = layout(W, H), pos = L.pos, md = mapData();
     var deg = {}; ids.forEach(function (a) { deg[a] = neighbours(a, mState.people).length; });
     var lines = "";
@@ -316,7 +331,7 @@ window.PSY = window.PSY || {};
     el.innerHTML = intro +
       '<div class="cm-bar">' + mapSearch() + '<label class="cm-toggle"><input type="checkbox" id="cmPeople"' + (mState.people ? " checked" : "") + '> Також зв\'язки через учених</label></div>' +
       '<div class="cm-wrap"><svg class="cmap' + (narrow ? ' narrow' : '') + '" id="cmap" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Карта зв\'язків між статтями">' +
-      '<text class="cm-sec" x="' + (W * 0.03) + '" y="30">Загальна психологія</text><text class="cm-sec" x="' + (W * 0.97) + '" y="30" text-anchor="end">Вікова психологія</text>' +
+      L.secs.map(function (x) { return '<text class="cm-sec" x="' + x.x.toFixed(1) + '" y="' + x.y.toFixed(1) + '" text-anchor="' + (x.ox < 0 ? "end" : "start") + '">' + esc(x.s.title) + '</text>'; }).join("") +
       '<g class="cm-ls">' + lines + '</g>' + labels + '<g>' + nodes + '</g></svg></div>' +
       '<div class="cm-panel" id="cmPanel"></div>';
     var svg = $("#cmap", el), panel = $("#cmPanel", el);

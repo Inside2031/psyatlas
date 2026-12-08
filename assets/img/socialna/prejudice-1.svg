@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">«Абетка» міжгрупового упередження</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">три сторони ставлення до групи: думка, почуття, дія</text>
+
+  <rect x="40" y="105" width="210" height="215" rx="16" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="145" y="140" font-size="21" font-weight="700" fill="#e8eef9" text-anchor="middle">Стереотип</text>
+  <text x="145" y="166" font-size="16" fill="#8fb3ff" text-anchor="middle">думка (когнітивне)</text>
+  <line x1="70" y1="184" x2="220" y2="184" stroke="#26395c" stroke-width="2"/>
+  <text x="145" y="216" font-size="16" fill="#e8eef9" text-anchor="middle">«Фанати цієї</text>
+  <text x="145" y="238" font-size="16" fill="#e8eef9" text-anchor="middle">команди</text>
+  <text x="145" y="260" font-size="16" fill="#e8eef9" text-anchor="middle">зарозумілі»</text>
+  <text x="145" y="298" font-size="15" fill="#9fb0cc" text-anchor="middle">узагальнення</text>
+
+  <rect x="295" y="105" width="210" height="215" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="140" font-size="21" font-weight="700" fill="#e8eef9" text-anchor="middle">Упередження</text>
+  <text x="400" y="166" font-size="16" fill="#f5a3b8" text-anchor="middle">почуття (емоційне)</text>
+  <line x1="325" y1="184" x2="475" y2="184" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="216" font-size="16" fill="#e8eef9" text-anchor="middle">«Терпіти не</text>
+  <text x="400" y="238" font-size="16" fill="#e8eef9" text-anchor="middle">можу її</text>
+  <text x="400" y="260" font-size="16" fill="#e8eef9" text-anchor="middle">фанатів»</text>
+  <text x="400" y="298" font-size="15" fill="#9fb0cc" text-anchor="middle">неприязнь</text>
+
+  <rect x="550" y="105" width="210" height="215" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="655" y="140" font-size="21" font-weight="700" fill="#e8eef9" text-anchor="middle">Дискримінація</text>
+  <text x="655" y="166" font-size="16" fill="#ffc98b" text-anchor="middle">дія (поведінкове)</text>
+  <line x1="580" y1="184" x2="730" y2="184" stroke="#26395c" stroke-width="2"/>
+  <text x="655" y="216" font-size="16" fill="#e8eef9" text-anchor="middle">«Не візьму</text>
+  <text x="655" y="238" font-size="16" fill="#e8eef9" text-anchor="middle">такого фаната</text>
+  <text x="655" y="260" font-size="16" fill="#e8eef9" text-anchor="middle">на роботу»</text>
+  <text x="655" y="298" font-size="15" fill="#9fb0cc" text-anchor="middle">нерівне ставлення</text>
+
+  <line x1="254" y1="212" x2="290" y2="212" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="509" y1="212" x2="545" y2="212" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="40" y="340" width="720" height="40" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="366" font-size="16" fill="#e8eef9" text-anchor="middle">Часто йдуть разом, але не завжди: можна знати стереотип і не поділяти його</text>
+</svg>

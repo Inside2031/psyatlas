@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що відбувається після травматичної події</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">чотири типові траєкторії симптомів (метааналіз 54 досліджень, 2018)</text>
+
+  <line x1="90" y1="110" x2="90" y2="370" stroke="#26395c" stroke-width="2"/>
+  <line x1="90" y1="370" x2="545" y2="370" stroke="#26395c" stroke-width="2"/>
+  <text x="80" y="124" font-size="15" fill="#9fb0cc" text-anchor="end">багато</text>
+  <text x="80" y="366" font-size="15" fill="#9fb0cc" text-anchor="end">мало</text>
+  <text x="58" y="250" font-size="15" fill="#9fb0cc" text-anchor="middle" transform="rotate(-90 58 250)">симптоми</text>
+  <line x1="130" y1="110" x2="130" y2="370" stroke="#26395c" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="130" y="394" font-size="15" fill="#ffc98b" text-anchor="middle">подія</text>
+  <text x="530" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">згодом</text>
+  <text x="330" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">час</text>
+
+  <path d="M100 340 L130 340 C160 320 200 330 250 336 L540 338" fill="none" stroke="#7fd1c7" stroke-width="4"/>
+  <path d="M100 340 L130 340 C150 160 200 150 260 230 C320 300 400 330 540 334" fill="none" stroke="#8fb3ff" stroke-width="4"/>
+  <path d="M100 340 L130 340 C150 150 200 140 260 150 L540 150" fill="none" stroke="#f5a3b8" stroke-width="4"/>
+  <path d="M100 340 L130 340 C200 330 280 320 330 260 C380 200 450 190 540 188" fill="none" stroke="#b9a4ff" stroke-width="4"/>
+
+  <rect x="560" y="110" width="210" height="58" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="574" y="134" font-size="16" font-weight="700" fill="#e8eef9">Резильєнтність</text>
+  <text x="574" y="156" font-size="15" fill="#7fd1c7">≈ 65,7%</text>
+
+  <rect x="560" y="180" width="210" height="58" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="574" y="204" font-size="16" font-weight="700" fill="#e8eef9">Відновлення</text>
+  <text x="574" y="226" font-size="15" fill="#8fb3ff">≈ 20,8%</text>
+
+  <rect x="560" y="250" width="210" height="58" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="574" y="274" font-size="16" font-weight="700" fill="#e8eef9">Хронічні симптоми</text>
+  <text x="574" y="296" font-size="15" fill="#f5a3b8">≈ 10,6%</text>
+
+  <rect x="560" y="320" width="210" height="58" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="574" y="344" font-size="16" font-weight="700" fill="#e8eef9">Відстрочений початок</text>
+  <text x="574" y="366" font-size="15" fill="#b9a4ff">≈ 8,9%</text>
+
+  <text x="40" y="430" font-size="15" fill="#9fb0cc">Відсотки — середні оцінки з різних досліджень, тому в сумі не дають рівно 100%; лінії схематичні.</text>
+</svg>

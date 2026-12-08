@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+    <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель ABC Елліса і трикутник КПТ</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">почуття залежать не лише від події, а й від того, як ми її пояснюємо</text>
+
+  <rect x="40" y="100" width="300" height="74" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="130" font-size="18" font-weight="700" fill="#e8eef9">A — подія</text>
+  <text x="60" y="156" font-size="15" fill="#e8eef9">друг не відповів на повідомлення</text>
+  <line x1="190" y1="176" x2="190" y2="200" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="40" y="204" width="300" height="74" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="60" y="234" font-size="18" font-weight="700" fill="#e8eef9">B — переконання</text>
+  <text x="60" y="260" font-size="15" fill="#e8eef9">«я нікому не потрібен»</text>
+  <line x1="190" y1="280" x2="190" y2="304" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="40" y="308" width="300" height="74" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="60" y="338" font-size="18" font-weight="700" fill="#e8eef9">C — наслідки</text>
+  <text x="60" y="364" font-size="15" fill="#e8eef9">смуток, людина замикається</text>
+  <text x="40" y="410" font-size="15" fill="#9fb0cc">Змінюємо B («він, мабуть, зайнятий») — змінюється C.</text>
+
+  <rect x="510" y="104" width="180" height="62" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="600" y="142" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Думки</text>
+  <rect x="380" y="300" width="170" height="62" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="465" y="338" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Почуття</text>
+  <rect x="610" y="300" width="160" height="62" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="690" y="338" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Поведінка</text>
+  <line x1="560" y1="172" x2="490" y2="292" stroke="#9fb0cc" stroke-width="2" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+  <line x1="640" y1="172" x2="680" y2="292" stroke="#9fb0cc" stroke-width="2" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+  <line x1="556" y1="331" x2="604" y2="331" stroke="#9fb0cc" stroke-width="2" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+  <text x="600" y="220" font-size="15" fill="#9fb0cc" text-anchor="middle">впливають</text>
+  <text x="600" y="240" font-size="15" fill="#9fb0cc" text-anchor="middle">одне на одне</text>
+  <text x="585" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">КПТ: перевіряємо думки</text>
+  <text x="585" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">і пробуємо нові дії</text>
+</svg>

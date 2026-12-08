@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дослід Фестінгера і Карлсміта (1959)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за що людина бреше — те й визначає, чи змінить вона думку</text>
+
+  <rect x="40" y="92" width="220" height="80" rx="14" fill="#9fb0cc" fill-opacity="0.12" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="150" y="124" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Година нудного</text>
+  <text x="150" y="148" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">завдання</text>
+  <line x1="262" y1="132" x2="286" y2="132" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="290" y="92" width="220" height="80" rx="14" fill="#9fb0cc" fill-opacity="0.12" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="400" y="124" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Сказати іншому:</text>
+  <text x="400" y="148" font-size="15" fill="#e8eef9" text-anchor="middle">«було цікаво»</text>
+  <line x1="512" y1="132" x2="536" y2="132" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="540" y="92" width="220" height="80" rx="14" fill="#9fb0cc" fill-opacity="0.12" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="650" y="124" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Оцінити, чи</text>
+  <text x="650" y="148" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">сподобалося</text>
+
+  <text x="40" y="208" font-size="15" fill="#9fb0cc">плата за брехню:</text>
+
+  <rect x="40" y="220" width="160" height="80" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="120" y="267" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">20 доларів</text>
+  <line x1="202" y1="260" x2="236" y2="260" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="240" y="220" width="270" height="80" rx="14" fill="#8fb3ff" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="375" y="254" font-size="15" fill="#e8eef9" text-anchor="middle">є вагоме зовнішнє</text>
+  <text x="375" y="276" font-size="15" fill="#e8eef9" text-anchor="middle">виправдання: «за гроші»</text>
+  <line x1="512" y1="260" x2="536" y2="260" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="540" y="220" width="220" height="80" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="650" y="267" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">«нудно»</text>
+
+  <rect x="40" y="325" width="160" height="80" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="120" y="372" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">1 долар</text>
+  <line x1="202" y1="365" x2="236" y2="365" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="240" y="325" width="270" height="80" rx="14" fill="#ffc98b" fill-opacity="0.08" stroke="#26395c" stroke-width="2"/>
+  <text x="375" y="359" font-size="15" fill="#e8eef9" text-anchor="middle">виправдання немає —</text>
+  <text x="375" y="381" font-size="15" fill="#ffc98b" text-anchor="middle">виникає дисонанс</text>
+  <line x1="512" y1="365" x2="536" y2="365" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="540" y="325" width="220" height="80" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="650" y="359" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">«досить</text>
+  <text x="650" y="381" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">цікаво»</text>
+
+  <text x="40" y="440" font-size="15" fill="#9fb0cc">Мала винагорода — більша зміна установки.</text>
+</svg>

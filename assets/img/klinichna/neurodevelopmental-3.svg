@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <linearGradient id="sp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fd1c7"/><stop offset="0.5" stop-color="#8fb3ff"/><stop offset="1" stop-color="#b9a4ff"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Розлад аутистичного спектра</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">дві групи ознак за DSM-5 і дуже різні прояви</text>
+
+  <rect x="40" y="96" width="340" height="170" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="126" font-size="18" font-weight="700" fill="#e8eef9">Соціальна комунікація</text>
+  <text x="60" y="156" font-size="15" fill="#e8eef9">• інший зоровий контакт</text>
+  <text x="60" y="182" font-size="15" fill="#e8eef9">• не відгукується на ім'я</text>
+  <text x="60" y="208" font-size="15" fill="#e8eef9">• важко вести розмову по черзі</text>
+  <text x="60" y="234" font-size="15" fill="#e8eef9">• важко читати соціальні сигнали</text>
+
+  <rect x="420" y="96" width="340" height="170" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="440" y="126" font-size="18" font-weight="700" fill="#e8eef9">Інтереси і поведінка</text>
+  <text x="440" y="156" font-size="15" fill="#e8eef9">• повторювані рухи, фрази</text>
+  <text x="440" y="182" font-size="15" fill="#e8eef9">• глибокі вузькі інтереси</text>
+  <text x="440" y="208" font-size="15" fill="#e8eef9">• потреба в незмінному</text>
+  <text x="452" y="230" font-size="15" fill="#e8eef9">розпорядку</text>
+
+  <text x="40" y="304" font-size="17" font-weight="700" fill="#e8eef9">Спектр: прояви і потреба в підтримці</text>
+  <rect x="40" y="320" width="720" height="22" rx="11" fill="url(#sp)" fill-opacity="0.7"/>
+  <text x="40" y="366" font-size="15" fill="#7fd1c7">менша потреба в підтримці</text>
+  <text x="760" y="366" font-size="15" fill="#b9a4ff" text-anchor="end">більша потреба в підтримці</text>
+
+  <text x="40" y="404" font-size="15" fill="#9fb0cc">Сильні сторони, які часто згадують: увага до деталей, довга пам'ять,</text>
+  <text x="40" y="428" font-size="15" fill="#9fb0cc">зорове навчання, хист до математики, науки, музики чи мистецтва.</text>
+</svg>

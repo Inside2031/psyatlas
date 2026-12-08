@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Три групи симптомів шизофренії</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">позитивні «додають», негативні «забирають», когнітивні заважають думати</text>
+  <rect x="30" y="100" width="240" height="260" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="150" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Позитивні</text>
+  <text x="150" y="158" font-size="15" fill="#8fb3ff" text-anchor="middle">щось додається</text>
+  <line x1="60" y1="174" x2="240" y2="174" stroke="#26395c" stroke-width="2"/>
+  <text x="150" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">галюцинації</text>
+  <text x="150" y="226" font-size="15" fill="#e8eef9" text-anchor="middle">(найчастіше голоси)</text>
+  <text x="150" y="250" font-size="15" fill="#e8eef9" text-anchor="middle">марення</text>
+  <text x="150" y="274" font-size="15" fill="#e8eef9" text-anchor="middle">дезорганізоване</text>
+  <text x="150" y="298" font-size="15" fill="#e8eef9" text-anchor="middle">мислення і мовлення</text>
+  <text x="150" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">кататонія</text>
+  <rect x="280" y="100" width="240" height="260" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Негативні</text>
+  <text x="400" y="158" font-size="15" fill="#b9a4ff" text-anchor="middle">щось зникає</text>
+  <line x1="310" y1="174" x2="490" y2="174" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">бідна емоційна</text>
+  <text x="400" y="226" font-size="15" fill="#e8eef9" text-anchor="middle">експресія</text>
+  <text x="400" y="250" font-size="15" fill="#e8eef9" text-anchor="middle">абулія — брак спонукань</text>
+  <text x="400" y="274" font-size="15" fill="#e8eef9" text-anchor="middle">алогія — скупе мовлення</text>
+  <text x="400" y="298" font-size="15" fill="#e8eef9" text-anchor="middle">асоціальність</text>
+  <text x="400" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">ангедонія</text>
+  <rect x="530" y="100" width="240" height="260" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="650" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Когнітивні</text>
+  <text x="650" y="158" font-size="15" fill="#7fd1c7" text-anchor="middle">важко думати</text>
+  <line x1="560" y1="174" x2="740" y2="174" stroke="#26395c" stroke-width="2"/>
+  <text x="650" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">труднощі з увагою</text>
+  <text x="650" y="226" font-size="15" fill="#e8eef9" text-anchor="middle">проблеми з пам'яттю</text>
+  <text x="650" y="250" font-size="15" fill="#e8eef9" text-anchor="middle">важко планувати</text>
+  <text x="650" y="274" font-size="15" fill="#e8eef9" text-anchor="middle">і розв'язувати задачі</text>
+  <text x="650" y="298" font-size="15" fill="#e8eef9" text-anchor="middle">заважають навчанню</text>
+  <text x="650" y="322" font-size="15" fill="#e8eef9" text-anchor="middle">і роботі</text>
+  <text x="400" y="398" font-size="15" fill="#ffc98b" text-anchor="middle">Антипсихотики найкраще діють на позитивні симптоми, значно гірше — на інші дві групи</text>
+</svg>

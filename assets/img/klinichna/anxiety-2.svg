@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+    <marker id="arm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7fd1c7"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Замкнене коло уникнення</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як тривожний розлад підтримує сам себе</text>
+
+  <rect x="290" y="96" width="220" height="60" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="122" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Тригер</text>
+  <text x="400" y="144" font-size="15" fill="#ffc98b" text-anchor="middle">нарада, метро, собака</text>
+
+  <rect x="540" y="196" width="220" height="60" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="650" y="222" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Тривога</text>
+  <text x="650" y="244" font-size="15" fill="#f5a3b8" text-anchor="middle">«станеться біда»</text>
+
+  <rect x="500" y="306" width="260" height="60" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="630" y="332" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Уникнення</text>
+  <text x="630" y="354" font-size="15" fill="#b9a4ff" text-anchor="middle">або поведінка безпеки</text>
+
+  <rect x="40" y="306" width="260" height="60" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="170" y="332" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Швидке полегшення</text>
+  <text x="170" y="354" font-size="15" fill="#8fb3ff" text-anchor="middle">негативне підкріплення</text>
+
+  <rect x="40" y="196" width="220" height="60" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="150" y="222" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Страх не перевірено</text>
+  <text x="150" y="244" font-size="15" fill="#8fb3ff" text-anchor="middle">наступного разу сильніше</text>
+
+  <path d="M512 130 Q600 140 640 190" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="650" y1="258" x2="640" y2="302" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="496" y1="336" x2="304" y2="336" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="160" y1="304" x2="155" y2="260" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M170 194 Q200 140 286 128" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="300" y="190" width="200" height="72" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="400" y="218" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Експозиція</text>
+  <text x="400" y="242" font-size="15" fill="#7fd1c7" text-anchor="middle">залишитися і перевірити</text>
+  <line x1="400" y1="264" x2="400" y2="326" stroke="#7fd1c7" stroke-width="2" marker-end="url(#arm)"/>
+  <text x="414" y="300" font-size="15" fill="#7fd1c7">розриває коло</text>
+
+  <text x="40" y="410" font-size="15" fill="#9fb0cc">Полегшення після уникнення приходить швидко, тому уникнення закріплюється.</text>
+  <text x="40" y="434" font-size="15" fill="#9fb0cc">Але людина так і не дізнається, що страшне не стається, — і страх зберігається.</text>
+</svg>

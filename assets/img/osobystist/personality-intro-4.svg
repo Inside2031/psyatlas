@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що пов'язано з розлученням</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">кореляції за метааналізом Робертса і співавторів (2007)</text>
+  <rect x="400" y="104" width="255" height="34" rx="8" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="388" y="127" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="end">Нейротизм</text>
+  <text x="665.0" y="127" font-size="15" font-weight="700" fill="#f5a3b8">+0,17</text>
+  <rect x="130" y="162" width="270" height="34" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="412" y="185" font-size="15" font-weight="700" fill="#e8eef9">Доброзичливість</text>
+  <text x="120.0" y="185" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="end">−0,18</text>
+  <rect x="205" y="220" width="195" height="34" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="412" y="243" font-size="15" font-weight="700" fill="#e8eef9">Сумлінність</text>
+  <text x="195.0" y="243" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="end">−0,13</text>
+  <rect x="325" y="278" width="75" height="34" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="412" y="301" font-size="15" font-weight="700" fill="#e8eef9">Соціально-економічний статус</text>
+  <text x="315.0" y="301" font-size="15" font-weight="700" fill="#8fb3ff" text-anchor="end">−0,05</text>
+  <line x1="400" y1="94" x2="400" y2="336" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="400" y="356" font-size="15" fill="#9fb0cc" text-anchor="middle">0</text>
+  <text x="60" y="356" font-size="15" fill="#7fd1c7">← знижує ймовірність</text>
+  <text x="740" y="356" font-size="15" fill="#f5a3b8" text-anchor="end">підвищує ймовірність →</text>
+  <text x="400" y="386" font-size="15" fill="#9fb0cc" text-anchor="middle">Риси пов'язані з розлученням сильніше, ніж статус; але це кореляції, а не вирок.</text>
+</svg>

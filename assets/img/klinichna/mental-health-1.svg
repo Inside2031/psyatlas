@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="470" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель двох континуумів (Кіз)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">розлад і психічне здоров'я — дві різні шкали</text>
+
+  <rect x="150" y="100" width="290" height="140" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="170" y="130" font-size="17" font-weight="700" fill="#e8eef9">Розлад, але процвітання</text>
+  <text x="170" y="156" font-size="15" fill="#e8eef9">людина з діагнозом, яка</text>
+  <text x="170" y="178" font-size="15" fill="#e8eef9">має сенс, стосунки,</text>
+  <text x="170" y="200" font-size="15" fill="#e8eef9">функціонує краще</text>
+
+  <rect x="470" y="100" width="290" height="140" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="490" y="130" font-size="17" font-weight="700" fill="#e8eef9">Повне психічне здоров'я</text>
+  <text x="490" y="156" font-size="15" fill="#e8eef9">немає розладу +</text>
+  <text x="490" y="178" font-size="15" fill="#e8eef9">процвітання</text>
+  <text x="490" y="200" font-size="15" fill="#7fd1c7">лише 16,8 % (США, 1995)</text>
+
+  <rect x="150" y="262" width="290" height="140" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="170" y="292" font-size="17" font-weight="700" fill="#e8eef9">Розлад і згасання</text>
+  <text x="170" y="318" font-size="15" fill="#e8eef9">найтяжчий стан:</text>
+  <text x="170" y="340" font-size="15" fill="#e8eef9">потрібна допомога</text>
+  <text x="170" y="362" font-size="15" fill="#e8eef9">і з розладом, і з життям</text>
+
+  <rect x="470" y="262" width="290" height="140" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="490" y="292" font-size="17" font-weight="700" fill="#e8eef9">Без розладу, але згасання</text>
+  <text x="490" y="318" font-size="15" fill="#e8eef9">мало радості й сенсу;</text>
+  <text x="490" y="340" font-size="15" fill="#e8eef9">функціонує майже як</text>
+  <text x="490" y="362" font-size="15" fill="#e8eef9">людина з розладом</text>
+
+  <line x1="150" y1="430" x2="760" y2="430" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="150" y="456" font-size="15" fill="#9fb0cc">є розлад</text>
+  <text x="760" y="456" font-size="15" fill="#9fb0cc" text-anchor="end">немає розладу</text>
+
+  <line x1="120" y1="402" x2="120" y2="104" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="104" y="250" font-size="15" fill="#9fb0cc" text-anchor="middle" transform="rotate(-90 104 250)">згасання → процвітання</text>
+</svg>

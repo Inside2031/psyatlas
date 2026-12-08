@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що важить для результату терапії</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">величина ефекту (d Коена) за оглядом метааналізів Вамполда, 2015</text>
+
+  <line x1="300" y1="92" x2="300" y2="372" stroke="#26395c" stroke-width="2"/>
+  <line x1="420" y1="92" x2="420" y2="372" stroke="#26395c" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="540" y1="92" x2="540" y2="372" stroke="#26395c" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="660" y1="92" x2="660" y2="372" stroke="#26395c" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="285" y="122" font-size="15" fill="#e8eef9" text-anchor="end">Терапевтичний альянс</text>
+  <rect x="300" y="104" width="342" height="26" rx="6" fill="#7fd1c7" fill-opacity="0.6" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="652" y="122" font-size="15" fill="#7fd1c7">0,57</text>
+
+  <text x="285" y="167" font-size="15" fill="#e8eef9" text-anchor="end">Відмінності між терапевтами</text>
+  <rect x="300" y="149" width="210" height="26" rx="6" fill="#7fd1c7" fill-opacity="0.6" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="520" y="167" font-size="15" fill="#7fd1c7">0,35</text>
+
+  <text x="285" y="212" font-size="15" fill="#e8eef9" text-anchor="end">Відмінності між методами</text>
+  <rect x="300" y="194" width="120" height="26" rx="6" fill="#ffc98b" fill-opacity="0.6" stroke="#ffc98b" stroke-width="2"/>
+  <text x="430" y="212" font-size="15" fill="#ffc98b">≤ 0,20</text>
+
+  <text x="285" y="257" font-size="15" fill="#e8eef9" text-anchor="end">Компетентність у методі</text>
+  <rect x="300" y="239" width="84" height="26" rx="6" fill="#ffc98b" fill-opacity="0.6" stroke="#ffc98b" stroke-width="2"/>
+  <text x="394" y="257" font-size="15" fill="#ffc98b">0,14</text>
+
+  <text x="285" y="302" font-size="15" fill="#e8eef9" text-anchor="end">Дотримання протоколу</text>
+  <rect x="300" y="284" width="24" height="26" rx="6" fill="#f5a3b8" fill-opacity="0.6" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="334" y="302" font-size="15" fill="#f5a3b8">0,04</text>
+
+  <text x="285" y="347" font-size="15" fill="#e8eef9" text-anchor="end">Вилучення складника</text>
+  <rect x="300" y="329" width="6" height="26" rx="2" fill="#f5a3b8" fill-opacity="0.6" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="316" y="347" font-size="15" fill="#f5a3b8">0,01</text>
+
+  <text x="300" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">0</text>
+  <text x="420" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">0,2 малий</text>
+  <text x="540" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">0,4</text>
+  <text x="660" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">0,6</text>
+  <text x="40" y="424" font-size="15" fill="#9fb0cc">Бірюзові — спільні чинники, рожеві й помаранчеві — специфічні складники методу.</text>
+</svg>

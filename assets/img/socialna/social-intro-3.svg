@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Перевірка 100 досліджень (2015)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">частка статистично значущих результатів</text>
+
+  <line x1="80" y1="330" x2="520" y2="330" stroke="#26395c" stroke-width="2"/>
+  <line x1="80" y1="110" x2="520" y2="110" stroke="#26395c" stroke-width="1" stroke-dasharray="4 6"/>
+  <text x="72" y="115" font-size="15" fill="#9fb0cc" text-anchor="end">100%</text>
+  <text x="72" y="335" font-size="15" fill="#9fb0cc" text-anchor="end">0</text>
+
+  <rect x="130" y="117" width="140" height="213" rx="8" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="200" y="104" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">97%</text>
+  <text x="200" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">оригінальні статті</text>
+
+  <rect x="330" y="251" width="140" height="79" rx="8" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="238" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">36%</text>
+  <text x="400" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">повторення</text>
+
+  <rect x="560" y="130" width="210" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="665" y="166" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Середній ефект</text>
+  <text x="665" y="192" font-size="15" fill="#e8eef9" text-anchor="middle">у повтореннях</text>
+  <text x="665" y="218" font-size="15" fill="#e8eef9" text-anchor="middle">удвічі менший,</text>
+  <text x="665" y="244" font-size="15" fill="#ffc98b" text-anchor="middle">ніж в оригіналах</text>
+  <text x="40" y="388" font-size="15" fill="#9fb0cc">Open Science Collaboration, Science, 2015</text>
+</svg>

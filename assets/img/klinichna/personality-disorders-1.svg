@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Розлади особистості в DSM-5-TR: три кластери</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">10 розладів, згрупованих за схожими рисами</text>
+  <rect x="30" y="100" width="240" height="280" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="150" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Кластер A</text>
+  <text x="150" y="160" font-size="15" fill="#8fb3ff" text-anchor="middle">незвичні,</text>
+  <text x="150" y="180" font-size="15" fill="#8fb3ff" text-anchor="middle">ексцентричні</text>
+  <line x1="60" y1="194" x2="240" y2="194" stroke="#26395c" stroke-width="2"/>
+  <text x="150" y="226" font-size="16" fill="#e8eef9" text-anchor="middle">параноїдний</text>
+  <text x="150" y="256" font-size="16" fill="#e8eef9" text-anchor="middle">шизоїдний</text>
+  <text x="150" y="286" font-size="16" fill="#e8eef9" text-anchor="middle">шизотиповий</text>
+  <rect x="280" y="100" width="240" height="280" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Кластер B</text>
+  <text x="400" y="160" font-size="15" fill="#f5a3b8" text-anchor="middle">драматичні, емоційні,</text>
+  <text x="400" y="180" font-size="15" fill="#f5a3b8" text-anchor="middle">імпульсивні</text>
+  <line x1="310" y1="194" x2="490" y2="194" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="226" font-size="16" fill="#e8eef9" text-anchor="middle">антисоціальний</text>
+  <text x="400" y="256" font-size="16" fill="#e8eef9" text-anchor="middle">пограничний</text>
+  <text x="400" y="286" font-size="16" fill="#e8eef9" text-anchor="middle">гістріонний</text>
+  <text x="400" y="316" font-size="16" fill="#e8eef9" text-anchor="middle">нарцисичний</text>
+  <rect x="530" y="100" width="240" height="280" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="650" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Кластер C</text>
+  <text x="650" y="160" font-size="15" fill="#7fd1c7" text-anchor="middle">тривожні,</text>
+  <text x="650" y="180" font-size="15" fill="#7fd1c7" text-anchor="middle">боязкі</text>
+  <line x1="560" y1="194" x2="740" y2="194" stroke="#26395c" stroke-width="2"/>
+  <text x="650" y="226" font-size="16" fill="#e8eef9" text-anchor="middle">уникаючий</text>
+  <text x="650" y="256" font-size="16" fill="#e8eef9" text-anchor="middle">залежний</text>
+  <text x="650" y="286" font-size="16" fill="#e8eef9" text-anchor="middle">обсесивно-</text>
+  <text x="650" y="316" font-size="16" fill="#e8eef9" text-anchor="middle">компульсивний</text>
+  <text x="400" y="412" font-size="15" fill="#ffc98b" text-anchor="middle">Більшість пацієнтів відповідають критеріям більш ніж одного розладу</text>
+</svg>

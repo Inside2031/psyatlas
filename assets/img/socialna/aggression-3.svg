@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="32" y="44" font-size="24" font-weight="700" fill="#e8eef9">Чи допомагає «випустити пару»?</text>
+
+  <text x="32" y="92" font-size="17" font-weight="700" fill="#e8eef9">Бушмен, 2002: 600 розсерджених студентів</text>
+  <text x="32" y="128" font-size="15" fill="#e8eef9">груша + думки про кривдника</text>
+  <rect x="32" y="138" width="380" height="30" rx="8" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="32" y="198" font-size="15" fill="#e8eef9">груша + думки про фізичну форму</text>
+  <rect x="32" y="208" width="250" height="30" rx="8" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="32" y="268" font-size="15" fill="#e8eef9">просто тихо посидіти 2 хвилини</text>
+  <rect x="32" y="278" width="130" height="30" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="32" y="338" font-size="15" fill="#9fb0cc">довжина смуги — порядок агресії,</text>
+  <text x="32" y="360" font-size="15" fill="#9fb0cc">а не точні значення</text>
+
+  <line x1="446" y1="80" x2="446" y2="360" stroke="#26395c" stroke-width="2"/>
+
+  <text x="470" y="92" font-size="17" font-weight="700" fill="#e8eef9">Огляд 2024: 154 дослідження</text>
+  <rect x="470" y="110" width="298" height="104" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="490" y="138" font-size="16" font-weight="700" fill="#e8eef9">Знижують збудження</text>
+  <text x="490" y="162" font-size="15" fill="#e8eef9">дихання, релаксація,</text>
+  <text x="490" y="184" font-size="15" fill="#e8eef9">медитація, йога</text>
+  <text x="490" y="206" font-size="15" fill="#7fd1c7">гнів і агресія ↓ (g = −0,63)</text>
+  <rect x="470" y="230" width="298" height="104" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="490" y="258" font-size="16" font-weight="700" fill="#e8eef9">Підвищують збудження</text>
+  <text x="490" y="282" font-size="15" fill="#e8eef9">груша, біг, велосипед</text>
+  <text x="490" y="304" font-size="15" fill="#f5a3b8">у середньому без ефекту</text>
+  <text x="490" y="326" font-size="15" fill="#f5a3b8">(g = −0,02)</text>
+
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">Найкраще працює те, що заспокоює, а не те, що «випускає пару».</text>
+</svg>

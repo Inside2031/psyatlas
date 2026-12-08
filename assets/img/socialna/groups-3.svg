@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Прихований профіль (Штассер і Тітус, 1985)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">частка груп, які обрали кращого з двох кандидатів</text>
+
+  <line x1="90" y1="330" x2="470" y2="330" stroke="#26395c" stroke-width="2"/>
+  <line x1="90" y1="110" x2="470" y2="110" stroke="#26395c" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="80" y="115" font-size="15" fill="#9fb0cc" text-anchor="end">100 %</text>
+  <text x="80" y="335" font-size="15" fill="#9fb0cc" text-anchor="end">0</text>
+
+  <rect x="130" y="147" width="120" height="183" rx="8" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="190" y="136" font-size="22" font-weight="700" fill="#7fd1c7" text-anchor="middle">83 %</text>
+  <text x="190" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">усі знають</text>
+  <text x="190" y="378" font-size="15" fill="#e8eef9" text-anchor="middle">усе</text>
+
+  <rect x="310" y="290" width="120" height="40" rx="8" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="370" y="279" font-size="22" font-weight="700" fill="#f5a3b8" text-anchor="middle">18 %</text>
+  <text x="370" y="356" font-size="15" fill="#e8eef9" text-anchor="middle">факти розподілені</text>
+  <text x="370" y="378" font-size="15" fill="#e8eef9" text-anchor="middle">між членами</text>
+
+  <rect x="510" y="110" width="260" height="226" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="530" y="142" font-size="17" font-weight="700" fill="#e8eef9">Чому так?</text>
+  <g font-size="15" fill="#e8eef9">
+    <text x="530" y="176">Група обговорює те,</text>
+    <text x="530" y="198">що знають усі,</text>
+    <text x="530" y="230">а факти, відомі лише</text>
+    <text x="530" y="252">одному, так і не</text>
+    <text x="530" y="274">звучать.</text>
+  </g>
+  <text x="530" y="300" font-size="15" fill="#8fb3ff">Що допомагає: питати,</text>
+  <text x="530" y="320" font-size="15" fill="#8fb3ff">хто знає щось інше.</text>
+</svg>

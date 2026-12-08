@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Логіка близнюкового методу</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">порівнюємо, наскільки схожі близнюки двох видів</text>
+  <rect x="40" y="96" width="330" height="184" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="205" y="124" font-size="18" font-weight="700" fill="#8fb3ff" text-anchor="middle">Однояйцеві</text>
+  <circle cx="165" cy="158" r="16.0" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <path d="M141.0 210.0 Q141.0 180.0 165 180.0 Q189.0 180.0 189.0 210.0 Z" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="245" cy="158" r="16.0" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <path d="M221.0 210.0 Q221.0 180.0 245 180.0 Q269.0 180.0 269.0 210.0 Z" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="205" y="242" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">≈ 100% спільних генів</text>
+  <text x="205" y="266" font-size="15" fill="#9fb0cc" text-anchor="middle">з однієї заплідненої клітини</text>
+  <rect x="430" y="96" width="330" height="184" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="595" y="124" font-size="18" font-weight="700" fill="#7fd1c7" text-anchor="middle">Різнояйцеві</text>
+  <circle cx="555" cy="158" r="16.0" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <path d="M531.0 210.0 Q531.0 180.0 555 180.0 Q579.0 180.0 579.0 210.0 Z" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="635" cy="158" r="16.0" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <path d="M611.0 210.0 Q611.0 180.0 635 180.0 Q659.0 180.0 659.0 210.0 Z" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="595" y="242" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">≈ 50% спільних генів</text>
+  <text x="595" y="266" font-size="15" fill="#9fb0cc" text-anchor="middle">як у звичайних братів і сестер</text>
+  <text x="400" y="316" font-size="15" fill="#e8eef9" text-anchor="middle">Однояйцеві схожіші за рисами → частина відмінностей пов'язана з генами</text>
+  <text x="40" y="356" font-size="15" fill="#9fb0cc">Успадковуваність рис за метааналізом:</text>
+  <rect x="40" y="372" width="230" height="80" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="155" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">близнюкові дослідження</text>
+  <text x="155" y="434" font-size="24" font-weight="700" fill="#8fb3ff" text-anchor="middle">0,47</text>
+  <rect x="285" y="372" width="230" height="80" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">родинні і прийомні</text>
+  <text x="400" y="434" font-size="24" font-weight="700" fill="#7fd1c7" text-anchor="middle">0,22</text>
+  <rect x="530" y="372" width="230" height="80" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="645" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">усі разом</text>
+  <text x="645" y="434" font-size="24" font-weight="700" fill="#ffc98b" text-anchor="middle">≈ 0,40</text>
+</svg>

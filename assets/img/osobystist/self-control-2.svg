@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Его-виснаження: що показали великі перевірки</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">розмір ефекту d: що ближче до нуля, то слабший ефект</text>
+<line x1="330" y1="100" x2="330" y2="330" stroke="#9fb0cc" stroke-width="2"/>
+<text x="330" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">0</text>
+<line x1="450.0" y1="100" x2="450.0" y2="330" stroke="#26395c" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="450.0" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">0,2 малий</text>
+<line x1="570.0" y1="100" x2="570.0" y2="330" stroke="#26395c" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="570.0" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">0,4</text>
+<text x="40" y="136" font-size="17" font-weight="700" fill="#e8eef9">Ранні дослідження</text>
+<text x="40" y="158" font-size="15" fill="#9fb0cc">середній ефект</text>
+<rect x="330" y="124" width="300" height="34" rx="6" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<text x="644.0" y="147" font-size="15" font-weight="700" fill="#e8eef9">≈ середній</text>
+<text x="40" y="208" font-size="17" font-weight="700" fill="#e8eef9">Повторення 2016</text>
+<text x="40" y="230" font-size="15" fill="#9fb0cc">23 лаб., 2141 учасник</text>
+<rect x="330" y="196" width="24" height="34" rx="6" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+<line x1="288.0" y1="213" x2="420.0" y2="213" stroke="#e8eef9" stroke-width="2"/>
+<line x1="288.0" y1="204" x2="288.0" y2="222" stroke="#e8eef9" stroke-width="2"/>
+<line x1="420.0" y1="204" x2="420.0" y2="222" stroke="#e8eef9" stroke-width="2"/>
+<text x="434.0" y="219" font-size="15" font-weight="700" fill="#e8eef9">d = 0,04</text>
+<text x="40" y="280" font-size="17" font-weight="700" fill="#e8eef9">Повторення 2021</text>
+<text x="40" y="302" font-size="15" fill="#9fb0cc">36 лаб., 3531 учасник</text>
+<rect x="330" y="268" width="36" height="34" rx="6" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+<text x="380.0" y="291" font-size="15" font-weight="700" fill="#e8eef9">d = 0,06</text>
+<text x="40" y="390" font-size="15" fill="#9fb0cc">Риска в 2016 році — довірчий інтервал: він перетинає нуль, тобто ефекту може не бути зовсім.</text>
+</svg>

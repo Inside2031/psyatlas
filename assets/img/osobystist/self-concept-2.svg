@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Три способи ставитися до себе</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">що відбувається, коли щось пішло не так</text>
+<rect x="40" y="96" width="230" height="316" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="155" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Здорова самооцінка</text>
+<text x="155" y="162" font-size="15" fill="#7fd1c7" text-anchor="middle">Суть</text>
+<text x="155" y="186" font-size="15" fill="#e8eef9" text-anchor="middle">«Я цінний,</text>
+<text x="155" y="207" font-size="15" fill="#e8eef9" text-anchor="middle">як і інші»</text>
+<text x="155" y="250" font-size="15" fill="#7fd1c7" text-anchor="middle">Після невдачі</text>
+<text x="155" y="274" font-size="15" fill="#e8eef9" text-anchor="middle">болить, але</text>
+<text x="155" y="295" font-size="15" fill="#e8eef9" text-anchor="middle">можна обміркувати</text>
+<text x="155" y="340" font-size="15" fill="#7fd1c7" text-anchor="middle">Що підживлює</text>
+<text x="155" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">теплота батьків</text>
+<rect x="285" y="96" width="230" height="316" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="400" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Нарцисизм</text>
+<text x="400" y="162" font-size="15" fill="#f5a3b8" text-anchor="middle">Суть</text>
+<text x="400" y="186" font-size="15" fill="#e8eef9" text-anchor="middle">«Я кращий</text>
+<text x="400" y="207" font-size="15" fill="#e8eef9" text-anchor="middle">за інших»</text>
+<text x="400" y="250" font-size="15" fill="#f5a3b8" text-anchor="middle">Після невдачі</text>
+<text x="400" y="274" font-size="15" fill="#e8eef9" text-anchor="middle">приниження, гнів,</text>
+<text x="400" y="295" font-size="15" fill="#e8eef9" text-anchor="middle">знецінення інших</text>
+<text x="400" y="340" font-size="15" fill="#f5a3b8" text-anchor="middle">Що підживлює</text>
+<text x="400" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">переоцінювання</text>
+<text x="400" y="385" font-size="15" fill="#e8eef9" text-anchor="middle">дитини батьками</text>
+<rect x="530" y="96" width="230" height="316" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="645" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Самоспівчуття</text>
+<text x="645" y="162" font-size="15" fill="#b9a4ff" text-anchor="middle">Суть</text>
+<text x="645" y="186" font-size="15" fill="#e8eef9" text-anchor="middle">«Мені важко, і так</text>
+<text x="645" y="207" font-size="15" fill="#e8eef9" text-anchor="middle">буває з усіма»</text>
+<text x="645" y="250" font-size="15" fill="#b9a4ff" text-anchor="middle">Після невдачі</text>
+<text x="645" y="274" font-size="15" fill="#e8eef9" text-anchor="middle">доброта до себе</text>
+<text x="645" y="295" font-size="15" fill="#e8eef9" text-anchor="middle">і наступний крок</text>
+<text x="645" y="340" font-size="15" fill="#b9a4ff" text-anchor="middle">Що підживлює</text>
+<text x="645" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">вправи і курси</text>
+<text x="645" y="385" font-size="15" fill="#e8eef9" text-anchor="middle">(можна навчитися)</text>
+</svg>

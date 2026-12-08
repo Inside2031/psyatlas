@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Терези психічного здоров'я</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">жоден чинник окремо не вирішує долю — важить баланс</text>
+
+  <line x1="400" y1="120" x2="400" y2="380" stroke="#26395c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M360 390 L440 390 L400 360 Z" fill="#26395c"/>
+  <line x1="170" y1="130" x2="630" y2="130" stroke="#9fb0cc" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="400" cy="130" r="8" fill="#9fb0cc"/>
+  <line x1="170" y1="130" x2="170" y2="160" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="630" y1="130" x2="630" y2="160" stroke="#9fb0cc" stroke-width="2"/>
+
+  <rect x="40" y="160" width="260" height="220" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="170" y="190" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Чинники ризику</text>
+  <text x="62" y="222" font-size="15" fill="#e8eef9">• бідність, нерівність</text>
+  <text x="62" y="248" font-size="15" fill="#e8eef9">• насильство, війна</text>
+  <text x="62" y="274" font-size="15" fill="#e8eef9">• булінг</text>
+  <text x="62" y="300" font-size="15" fill="#e8eef9">• жорстке виховання</text>
+  <text x="62" y="326" font-size="15" fill="#e8eef9">• ізоляція</text>
+  <text x="62" y="352" font-size="15" fill="#e8eef9">• вживання речовин</text>
+
+  <rect x="500" y="160" width="260" height="220" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="630" y="190" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Захисні чинники</text>
+  <text x="522" y="222" font-size="15" fill="#e8eef9">• теплі стосунки</text>
+  <text x="522" y="248" font-size="15" fill="#e8eef9">• емоційні навички</text>
+  <text x="522" y="274" font-size="15" fill="#e8eef9">• якісна освіта</text>
+  <text x="522" y="300" font-size="15" fill="#e8eef9">• гідна робота</text>
+  <text x="522" y="326" font-size="15" fill="#e8eef9">• безпечна громада</text>
+  <text x="522" y="352" font-size="15" fill="#e8eef9">• сон, рух, відпочинок</text>
+
+  <text x="400" y="420" font-size="15" fill="#ffc98b" text-anchor="middle">Більшість людей резильєнтні: вони відновлюються навіть після важких подій</text>
+</svg>

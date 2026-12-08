@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як змінювалися погляди на психічні розлади</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">від надприродних пояснень до сучасних класифікацій</text>
+
+  <line x1="60" y1="210" x2="740" y2="210" stroke="#26395c" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="100" cy="210" r="10" fill="#f5a3b8"/>
+  <circle cx="220" cy="210" r="10" fill="#ffc98b"/>
+  <circle cx="340" cy="210" r="10" fill="#7fd1c7"/>
+  <circle cx="460" cy="210" r="10" fill="#8fb3ff"/>
+  <circle cx="580" cy="210" r="10" fill="#b9a4ff"/>
+  <circle cx="700" cy="210" r="10" fill="#7fd1c7"/>
+
+  <rect x="40" y="96" width="140" height="92" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="110" y="122" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">До XVIII ст.</text>
+  <text x="110" y="146" font-size="15" fill="#e8eef9" text-anchor="middle">«одержимість»,</text>
+  <text x="110" y="168" font-size="15" fill="#e8eef9" text-anchor="middle">екзорцизм</text>
+
+  <rect x="280" y="96" width="140" height="92" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="350" y="122" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">1795</text>
+  <text x="350" y="146" font-size="15" fill="#e8eef9" text-anchor="middle">Пінель знімає</text>
+  <text x="350" y="168" font-size="15" fill="#e8eef9" text-anchor="middle">ланцюги</text>
+
+  <rect x="520" y="96" width="140" height="92" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="590" y="122" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">1963</text>
+  <text x="590" y="146" font-size="15" fill="#e8eef9" text-anchor="middle">закриття великих</text>
+  <text x="590" y="168" font-size="15" fill="#e8eef9" text-anchor="middle">лікарень (США)</text>
+
+  <rect x="150" y="232" width="140" height="92" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="220" y="258" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">XVIII ст.</text>
+  <text x="220" y="282" font-size="15" fill="#e8eef9" text-anchor="middle">притулки для</text>
+  <text x="220" y="304" font-size="15" fill="#e8eef9" text-anchor="middle">ізоляції</text>
+
+  <rect x="390" y="232" width="140" height="92" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="460" y="258" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">1952–1954</text>
+  <text x="460" y="282" font-size="15" fill="#e8eef9" text-anchor="middle">перший DSM,</text>
+  <text x="460" y="304" font-size="15" fill="#e8eef9" text-anchor="middle">антипсихотики</text>
+
+  <rect x="630" y="232" width="140" height="92" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="700" y="258" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">2022</text>
+  <text x="700" y="282" font-size="15" fill="#e8eef9" text-anchor="middle">DSM-5-TR</text>
+  <text x="700" y="304" font-size="15" fill="#e8eef9" text-anchor="middle">і МКХ-11</text>
+
+  <line x1="110" y1="188" x2="102" y2="200" stroke="#26395c" stroke-width="2"/>
+  <line x1="350" y1="188" x2="342" y2="200" stroke="#26395c" stroke-width="2"/>
+  <line x1="590" y1="188" x2="582" y2="200" stroke="#26395c" stroke-width="2"/>
+  <line x1="220" y1="220" x2="220" y2="232" stroke="#26395c" stroke-width="2"/>
+  <line x1="460" y1="220" x2="460" y2="232" stroke="#26395c" stroke-width="2"/>
+  <line x1="700" y1="220" x2="700" y2="232" stroke="#26395c" stroke-width="2"/>
+
+  <text x="40" y="370" font-size="15" fill="#9fb0cc">Сьогодні: біопсихосоціальний підхід, допомога в громаді,</text>
+  <text x="40" y="394" font-size="15" fill="#9fb0cc">боротьба зі стигмою і захист прав людей з психічними розладами.</text>
+</svg>

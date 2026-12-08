@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="490" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чотири джерела даних про особистість</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">жоден метод не ідеальний, тому їх поєднують</text>
+  <rect x="40" y="96" width="350" height="164" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="128" font-size="18" font-weight="700" fill="#8fb3ff">Самозвіт</text>
+  <text x="62" y="158" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="84" y="158" font-size="15" fill="#e8eef9">швидко і дешево</text>
+  <text x="62" y="182" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="84" y="182" font-size="15" fill="#e8eef9">людина знає свої думки</text>
+  <text x="64" y="206" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="84" y="206" font-size="15" fill="#9fb0cc">можна прикрасити себе</text>
+  <text x="64" y="230" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="84" y="230" font-size="15" fill="#9fb0cc">не всі бачать себе точно</text>
+  <rect x="410" y="96" width="350" height="164" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="430" y="128" font-size="18" font-weight="700" fill="#7fd1c7">Оцінка інформанта</text>
+  <text x="432" y="158" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="454" y="158" font-size="15" fill="#e8eef9">погляд збоку, як у житті</text>
+  <text x="432" y="182" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="454" y="182" font-size="15" fill="#e8eef9">кілька оцінок можна усереднити</text>
+  <text x="434" y="206" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="454" y="206" font-size="15" fill="#9fb0cc">близькі бачать не все</text>
+  <text x="434" y="230" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="454" y="230" font-size="15" fill="#9fb0cc">стосунки впливають на оцінку</text>
+  <rect x="40" y="276" width="350" height="164" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="60" y="308" font-size="18" font-weight="700" fill="#ffc98b">Спостереження</text>
+  <text x="62" y="338" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="84" y="338" font-size="15" fill="#e8eef9">видно реальну поведінку</text>
+  <text x="62" y="362" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="84" y="362" font-size="15" fill="#e8eef9">не залежить від слів людини</text>
+  <text x="64" y="386" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="84" y="386" font-size="15" fill="#9fb0cc">дорого і довго</text>
+  <text x="64" y="410" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="84" y="410" font-size="15" fill="#9fb0cc">одна ситуація — не вся людина</text>
+  <rect x="410" y="276" width="350" height="164" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="430" y="308" font-size="18" font-weight="700" fill="#b9a4ff">Проєктивні тести</text>
+  <text x="432" y="338" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="454" y="338" font-size="15" fill="#e8eef9">важко вгадати «гарну» відповідь</text>
+  <text x="432" y="362" font-size="17" font-weight="700" fill="#7fd1c7">+</text>
+  <text x="454" y="362" font-size="15" fill="#e8eef9">можуть допомогти почати розмову</text>
+  <text x="434" y="386" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="454" y="386" font-size="15" fill="#9fb0cc">тлумачення залежить від оцінювача</text>
+  <text x="434" y="410" font-size="17" font-weight="700" fill="#f5a3b8">–</text>
+  <text x="454" y="410" font-size="15" fill="#9fb0cc">валідність часто сумнівна</text>
+  <text x="400" y="474" font-size="15" fill="#9fb0cc" text-anchor="middle">Найточніша картина — коли кілька джерел збігаються.</text>
+</svg>

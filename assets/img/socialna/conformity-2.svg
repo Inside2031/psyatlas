@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Два види соціального впливу</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за Дойчем і Джерардом (1955)</text>
+
+  <rect x="30" y="92" width="360" height="286" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="50" y="124" font-size="19" font-weight="700" fill="#e8eef9">Інформаційний вплив</text>
+  <text x="50" y="156" font-size="15" fill="#7fd1c7">мотив</text>
+  <text x="50" y="178" font-size="15" fill="#e8eef9">«хочу мати рацію»</text>
+  <text x="50" y="210" font-size="15" fill="#7fd1c7">коли сильніший</text>
+  <text x="50" y="232" font-size="15" fill="#e8eef9">ситуація неоднозначна</text>
+  <text x="50" y="264" font-size="15" fill="#7fd1c7">результат</text>
+  <text x="50" y="286" font-size="15" fill="#e8eef9">змінюється сама думка</text>
+  <text x="50" y="318" font-size="15" fill="#7fd1c7">класичний приклад</text>
+  <text x="50" y="340" font-size="15" fill="#e8eef9">оцінки світла в досліді Шерифа</text>
+
+  <rect x="410" y="92" width="360" height="286" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="430" y="124" font-size="19" font-weight="700" fill="#e8eef9">Нормативний вплив</text>
+  <text x="430" y="156" font-size="15" fill="#f5a3b8">мотив</text>
+  <text x="430" y="178" font-size="15" fill="#e8eef9">«хочу, щоб мене прийняли»</text>
+  <text x="430" y="210" font-size="15" fill="#f5a3b8">коли сильніший</text>
+  <text x="430" y="232" font-size="15" fill="#e8eef9">відповідати треба на людях</text>
+  <text x="430" y="264" font-size="15" fill="#f5a3b8">результат</text>
+  <text x="430" y="286" font-size="15" fill="#e8eef9">змінюється лише поведінка</text>
+  <text x="430" y="318" font-size="15" fill="#f5a3b8">класичний приклад</text>
+  <text x="430" y="340" font-size="15" fill="#e8eef9">відповіді в досліді Аша</text>
+
+  <text x="400" y="410" font-size="15" fill="#9fb0cc" text-anchor="middle">У житті обидва мотиви часто діють разом.</text>
+</svg>

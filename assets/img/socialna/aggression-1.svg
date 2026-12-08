@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="32" y="44" font-size="24" font-weight="700" fill="#e8eef9">Види агресії</text>
+  <text x="32" y="70" font-size="15" fill="#9fb0cc">навіщо (мета) і як (форма)</text>
+  <rect x="216" y="86" width="268" height="62" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="350" y="112" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Ворожа (імпульсивна)</text>
+  <text x="350" y="135" font-size="15" fill="#9fb0cc" text-anchor="middle">гнів, бажання завдати болю</text>
+  <rect x="500" y="86" width="268" height="62" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="634" y="112" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Інструментальна</text>
+  <text x="634" y="135" font-size="15" fill="#9fb0cc" text-anchor="middle">спланована, шкода як засіб</text>
+  <rect x="32" y="158" width="168" height="68" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="116" y="198" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Фізична</text>
+  <rect x="216" y="158" width="268" height="68" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="350" y="187" font-size="15" fill="#e8eef9" text-anchor="middle">вдарити того,</text>
+  <text x="350" y="209" font-size="15" fill="#e8eef9" text-anchor="middle">хто штовхнув у черзі</text>
+  <rect x="500" y="158" width="268" height="68" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="634" y="187" font-size="15" fill="#e8eef9" text-anchor="middle">побити, щоб</text>
+  <text x="634" y="209" font-size="15" fill="#e8eef9" text-anchor="middle">відібрати телефон</text>
+  <rect x="32" y="236" width="168" height="68" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="116" y="276" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Словесна</text>
+  <rect x="216" y="236" width="268" height="68" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="350" y="265" font-size="15" fill="#e8eef9" text-anchor="middle">накричати й образити</text>
+  <text x="350" y="287" font-size="15" fill="#e8eef9" text-anchor="middle">у сварці</text>
+  <rect x="500" y="236" width="268" height="68" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="634" y="265" font-size="15" fill="#e8eef9" text-anchor="middle">погрожувати, щоб</text>
+  <text x="634" y="287" font-size="15" fill="#e8eef9" text-anchor="middle">виграти суперечку</text>
+  <rect x="32" y="314" width="168" height="68" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="116" y="354" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Стосункова</text>
+  <rect x="216" y="314" width="268" height="68" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="350" y="343" font-size="15" fill="#e8eef9" text-anchor="middle">зі злості розпустити</text>
+  <text x="350" y="365" font-size="15" fill="#e8eef9" text-anchor="middle">плітку про подругу</text>
+  <rect x="500" y="314" width="268" height="68" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="634" y="343" font-size="15" fill="#e8eef9" text-anchor="middle">зіпсувати репутацію</text>
+  <text x="634" y="365" font-size="15" fill="#e8eef9" text-anchor="middle">конкурента заради посади</text>
+  <text x="400" y="406" font-size="15" fill="#9fb0cc" text-anchor="middle">У житті мотиви часто змішуються: в одному вчинку може бути і гнів, і розрахунок.</text>
+</svg>

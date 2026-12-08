@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="32" y="44" font-size="24" font-weight="700" fill="#e8eef9">Трикутник кохання Стернберга</text>
+  <text x="32" y="70" font-size="15" fill="#9fb0cc">три складники і їхня типова динаміка</text>
+
+  <path d="M205 120 L60 330 L350 330 Z" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <circle cx="205" cy="120" r="7" fill="#8fb3ff"/>
+  <circle cx="60" cy="330" r="7" fill="#f5a3b8"/>
+  <circle cx="350" cy="330" r="7" fill="#7fd1c7"/>
+  <text x="205" y="104" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Інтимність</text>
+  <text x="80" y="358" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">Пристрасть</text>
+  <text x="330" y="358" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Зобов'язання</text>
+  <text x="122" y="222" font-size="15" fill="#e8eef9" text-anchor="end">романтичне</text>
+  <text x="290" y="222" font-size="15" fill="#e8eef9">дружнє</text>
+  <text x="205" y="358" font-size="15" fill="#e8eef9" text-anchor="middle">безглузде</text>
+  <text x="205" y="262" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">довершене</text>
+  <text x="205" y="284" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">кохання</text>
+
+  <line x1="410" y1="100" x2="410" y2="380" stroke="#26395c" stroke-width="2"/>
+
+  <line x1="450" y1="330" x2="760" y2="330" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="450" y1="330" x2="450" y2="120" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="458" y="116" font-size="15" fill="#9fb0cc">сила складника</text>
+  <text x="605" y="354" font-size="15" fill="#9fb0cc" text-anchor="middle">роки стосунків →</text>
+  <path d="M452 150 C 520 158, 560 236, 758 252" fill="none" stroke="#f5a3b8" stroke-width="3"/>
+  <path d="M452 262 C 520 206, 600 186, 758 176" fill="none" stroke="#8fb3ff" stroke-width="3"/>
+  <path d="M452 304 C 540 268, 640 178, 758 146" fill="none" stroke="#7fd1c7" stroke-width="3"/>
+
+  <line x1="450" y1="386" x2="476" y2="386" stroke="#f5a3b8" stroke-width="3"/>
+  <text x="482" y="391" font-size="15" fill="#e8eef9">пристрасть</text>
+  <line x1="574" y1="386" x2="600" y2="386" stroke="#8fb3ff" stroke-width="3"/>
+  <text x="606" y="391" font-size="15" fill="#e8eef9">інтимність</text>
+  <line x1="450" y1="410" x2="476" y2="410" stroke="#7fd1c7" stroke-width="3"/>
+  <text x="482" y="415" font-size="15" fill="#e8eef9">зобов'язання</text>
+  <text x="32" y="392" font-size="15" fill="#9fb0cc">Права частина — схема</text>
+  <text x="32" y="414" font-size="15" fill="#9fb0cc">за теорією, а не виміряні дані.</text>
+</svg>

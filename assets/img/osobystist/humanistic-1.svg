@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Ієрархія потреб Маслоу (1943)</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">потреби дефіциту і потреба зростання</text>
+  <rect x="190" y="86" width="180" height="40" rx="12" fill="#b9a4ff" fill-opacity="0.12" stroke="#b9a4ff" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="280" y="111" font-size="15" fill="#e8eef9" text-anchor="middle">самотрансценденція</text>
+  <text x="386" y="104" font-size="15" fill="#9fb0cc">6-й рівень, який додають</text>
+  <text x="386" y="122" font-size="15" fill="#9fb0cc">деякі теоретики</text>
+  <path d="M219.0 138 L341.0 138 L371.0 198 L189.0 198 Z" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2" stroke-linejoin="round"/>
+  <text x="280" y="174" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Самоактуалізація</text>
+  <path d="M187.0 202 L373.0 202 L403.0 262 L157.0 262 Z" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2" stroke-linejoin="round"/>
+  <text x="280" y="238" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Повага</text>
+  <path d="M155.0 266 L405.0 266 L435.0 326 L125.0 326 Z" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2" stroke-linejoin="round"/>
+  <text x="280" y="302" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Любов і належність</text>
+  <path d="M123.0 330 L437.0 330 L467.0 390 L93.0 390 Z" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2" stroke-linejoin="round"/>
+  <text x="280" y="366" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Безпека</text>
+  <path d="M91.0 394 L469.0 394 L499.0 454 L61.0 454 Z" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2" stroke-linejoin="round"/>
+  <text x="280" y="430" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Фізіологічні потреби</text>
+  <path d="M512 140 H522 V196 H512" fill="none" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="538" y="162" font-size="17" font-weight="700" fill="#7fd1c7">потреба зростання</text>
+  <text x="538" y="184" font-size="15" fill="#9fb0cc">розкрити свої можливості</text>
+  <path d="M512 204 H522 V452 H512" fill="none" stroke="#ffc98b" stroke-width="2"/>
+  <text x="538" y="292" font-size="17" font-weight="700" fill="#ffc98b">потреби дефіциту</text>
+  <text x="538" y="314" font-size="15" fill="#9fb0cc">заповнюють те, чого бракує;</text>
+  <text x="538" y="334" font-size="15" fill="#9fb0cc">незадоволені — джерело</text>
+  <text x="538" y="354" font-size="15" fill="#9fb0cc">багатьох проблем</text>
+  <text x="538" y="412" font-size="15" fill="#e8eef9">Сам Маслоу: порядок</text>
+  <text x="538" y="432" font-size="15" fill="#e8eef9">не жорсткий</text>
+</svg>

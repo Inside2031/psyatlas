@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чотири розлади харчової поведінки</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">головні відмінності за DSM-5-TR</text>
+  <rect x="24" y="96" width="180" height="300" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="114" y="132" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Анорексія</text>
+  <line x1="44" y1="152" x2="184" y2="152" stroke="#26395c" stroke-width="2"/>
+  <text x="114" y="176" font-size="15" fill="#e8eef9" text-anchor="middle">суворе обмеження</text>
+  <text x="114" y="200" font-size="15" fill="#e8eef9" text-anchor="middle">їжі, низька вага</text>
+  <text x="114" y="224" font-size="15" fill="#e8eef9" text-anchor="middle">страх поправитися</text>
+  <text x="114" y="248" font-size="15" fill="#e8eef9" text-anchor="middle">викривлений</text>
+  <text x="114" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">образ тіла</text>
+  <rect x="214" y="96" width="180" height="300" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="304" y="132" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Булімія</text>
+  <line x1="234" y1="152" x2="374" y2="152" stroke="#26395c" stroke-width="2"/>
+  <text x="304" y="176" font-size="15" fill="#e8eef9" text-anchor="middle">переїдання</text>
+  <text x="304" y="200" font-size="15" fill="#e8eef9" text-anchor="middle">+ компенсація</text>
+  <text x="304" y="224" font-size="15" fill="#e8eef9" text-anchor="middle">(блювання, голод,</text>
+  <text x="304" y="248" font-size="15" fill="#e8eef9" text-anchor="middle">тренування)</text>
+  <text x="304" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">вага зазвичай</text>
+  <text x="304" y="296" font-size="15" fill="#e8eef9" text-anchor="middle">не низька</text>
+  <rect x="404" y="96" width="180" height="300" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="494" y="124" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Компульсивне</text>
+  <text x="494" y="146" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">переїдання</text>
+  <line x1="424" y1="152" x2="564" y2="152" stroke="#26395c" stroke-width="2"/>
+  <text x="494" y="176" font-size="15" fill="#e8eef9" text-anchor="middle">переїдання</text>
+  <text x="494" y="200" font-size="15" fill="#e8eef9" text-anchor="middle">без компенсації</text>
+  <text x="494" y="224" font-size="15" fill="#e8eef9" text-anchor="middle">сильні сором</text>
+  <text x="494" y="248" font-size="15" fill="#e8eef9" text-anchor="middle">і провина</text>
+  <text x="494" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">вага часто</text>
+  <text x="494" y="296" font-size="15" fill="#e8eef9" text-anchor="middle">підвищена</text>
+  <rect x="594" y="96" width="180" height="300" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="684" y="132" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">ARFID</text>
+  <line x1="614" y1="152" x2="754" y2="152" stroke="#26395c" stroke-width="2"/>
+  <text x="684" y="176" font-size="15" fill="#e8eef9" text-anchor="middle">обмеження через</text>
+  <text x="684" y="200" font-size="15" fill="#e8eef9" text-anchor="middle">текстуру, страх</text>
+  <text x="684" y="224" font-size="15" fill="#e8eef9" text-anchor="middle">чи низький апетит</text>
+  <text x="684" y="248" font-size="15" fill="#e8eef9" text-anchor="middle">без страху</text>
+  <text x="684" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">поправитися</text>
+  <text x="684" y="296" font-size="15" fill="#e8eef9" text-anchor="middle">частіше в дітей</text>
+  <text x="400" y="424" font-size="15" fill="#9fb0cc" text-anchor="middle">Діагноз ставить лише фахівець після медичного і психологічного обстеження</text>
+</svg>

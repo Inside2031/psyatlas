@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="30" y="44" font-size="24" font-weight="700" fill="#e8eef9">П'ять кроків до допомоги</text>
+  <text x="30" y="70" font-size="15" fill="#9fb0cc">модель Латане і Дарлі: збій на будь-якому кроці — і допомоги немає</text>
+
+  <rect x="30" y="92" width="140" height="112" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="100" y="124" font-size="20" font-weight="700" fill="#8fb3ff" text-anchor="middle">1</text>
+  <text x="100" y="156" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Помітити,</text>
+  <text x="100" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">що щось не так</text>
+
+  <rect x="180" y="92" width="140" height="112" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="250" y="124" font-size="20" font-weight="700" fill="#8fb3ff" text-anchor="middle">2</text>
+  <text x="250" y="156" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Визнати</text>
+  <text x="250" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">надзвичайною</text>
+
+  <rect x="330" y="92" width="140" height="112" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="124" font-size="20" font-weight="700" fill="#8fb3ff" text-anchor="middle">3</text>
+  <text x="400" y="156" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Взяти</text>
+  <text x="400" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">відповідальність</text>
+
+  <rect x="480" y="92" width="140" height="112" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="550" y="124" font-size="20" font-weight="700" fill="#8fb3ff" text-anchor="middle">4</text>
+  <text x="550" y="156" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Обрати</text>
+  <text x="550" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">спосіб</text>
+
+  <rect x="630" y="92" width="140" height="112" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="700" y="124" font-size="20" font-weight="700" fill="#7fd1c7" text-anchor="middle">5</text>
+  <text x="700" y="156" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Діяти</text>
+  <text x="700" y="180" font-size="15" fill="#e8eef9" text-anchor="middle">і допомогти</text>
+
+  <line x1="40" y1="226" x2="756" y2="226" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="30" y="262" font-size="15" fill="#9fb0cc">що заважає:</text>
+
+  <rect x="30" y="276" width="140" height="74" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="100" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">подія мало</text>
+  <text x="100" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">помітна</text>
+  <rect x="180" y="276" width="140" height="74" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="250" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">плюралістичне</text>
+  <text x="250" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">невідання</text>
+  <rect x="330" y="276" width="140" height="74" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">дифузія</text>
+  <text x="400" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">відповідальності</text>
+  <rect x="480" y="276" width="140" height="74" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="550" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">не знаю,</text>
+  <text x="550" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">що робити</text>
+  <rect x="630" y="276" width="140" height="74" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="700" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">страх,</text>
+  <text x="700" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">високі витрати</text>
+  <text x="400" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">Присутність інших найсильніше діє на кроках 2 і 3.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="32" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що зближує людей</text>
+  <text x="32" y="72" font-size="15" fill="#9fb0cc">чотири чинники симпатії і роль зовнішності</text>
+
+  <rect x="32" y="96" width="172" height="150" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="118" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Близькість</text>
+  <text x="118" y="162" font-size="15" fill="#e8eef9" text-anchor="middle">частіше бачимось —</text>
+  <text x="118" y="184" font-size="15" fill="#e8eef9" text-anchor="middle">більше нагод</text>
+  <text x="118" y="206" font-size="15" fill="#e8eef9" text-anchor="middle">заговорити</text>
+
+  <rect x="220" y="96" width="172" height="150" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="306" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Знайомість</text>
+  <text x="306" y="162" font-size="15" fill="#e8eef9" text-anchor="middle">повторні зустрічі</text>
+  <text x="306" y="184" font-size="15" fill="#e8eef9" text-anchor="middle">підвищують</text>
+  <text x="306" y="206" font-size="15" fill="#e8eef9" text-anchor="middle">симпатію (до межі)</text>
+
+  <rect x="408" y="96" width="172" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="494" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Схожість</text>
+  <text x="494" y="162" font-size="15" fill="#e8eef9" text-anchor="middle">спільні погляди,</text>
+  <text x="494" y="184" font-size="15" fill="#e8eef9" text-anchor="middle">походження,</text>
+  <text x="494" y="206" font-size="15" fill="#e8eef9" text-anchor="middle">спосіб життя</text>
+
+  <rect x="596" y="96" width="172" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="682" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Взаємність</text>
+  <text x="682" y="162" font-size="15" fill="#e8eef9" text-anchor="middle">подобаються ті,</text>
+  <text x="682" y="184" font-size="15" fill="#e8eef9" text-anchor="middle">кому подобаємося</text>
+  <text x="682" y="206" font-size="15" fill="#e8eef9" text-anchor="middle">ми самі</text>
+
+  <line x1="40" y1="276" x2="756" y2="276" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="40" y="302" font-size="15" fill="#9fb0cc">шанс зустрітися</text>
+  <text x="760" y="302" font-size="15" fill="#9fb0cc" text-anchor="end">тривала дружба чи кохання</text>
+
+  <rect x="32" y="322" width="736" height="76" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="52" y="352" font-size="17" font-weight="700" fill="#e8eef9">Зовнішність</text>
+  <text x="170" y="352" font-size="15" fill="#e8eef9">важить для першого враження і створює ефект ореолу,</text>
+  <text x="170" y="378" font-size="15" fill="#e8eef9">але сама по собі не тримає стосунки довго</text>
+</svg>

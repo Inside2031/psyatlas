@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Кого вивчає психологія: проблема WEIRD</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">дослідження в шести провідних журналах APA (Арнетт, 2008)</text>
+
+  <text x="40" y="118" font-size="16" fill="#e8eef9">Частка досліджень із вибірками із західних індустріальних країн</text>
+  <rect x="40" y="130" width="600" height="38" rx="10" fill="#26395c"/>
+  <rect x="40" y="130" width="576" height="38" rx="10" fill="#f5a3b8" fill-opacity="0.75"/>
+  <text x="660" y="157" font-size="22" font-weight="700" fill="#f5a3b8">96%</text>
+
+  <text x="40" y="208" font-size="16" fill="#e8eef9">Частка досліджень із вибірками зі США</text>
+  <rect x="40" y="220" width="600" height="38" rx="10" fill="#26395c"/>
+  <rect x="40" y="220" width="408" height="38" rx="10" fill="#ffc98b" fill-opacity="0.75"/>
+  <text x="660" y="247" font-size="22" font-weight="700" fill="#ffc98b">68%</text>
+
+  <text x="40" y="298" font-size="16" fill="#e8eef9">Частка цих західних країн у населенні світу</text>
+  <rect x="40" y="310" width="600" height="38" rx="10" fill="#26395c"/>
+  <rect x="40" y="310" width="72" height="38" rx="10" fill="#7fd1c7" fill-opacity="0.85"/>
+  <text x="660" y="337" font-size="22" font-weight="700" fill="#7fd1c7">≈12%</text>
+
+  <text x="40" y="382" font-size="15" fill="#9fb0cc">У журналі Psychological Science у 2014 році західні вибірки становили 94%.</text>
+</svg>

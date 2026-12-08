@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дитячий самоконтроль і життя в 32 роки</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">Данідінське дослідження: п'ята частина з найвищим і найнижчим самоконтролем, %</text>
+<line x1="60" y1="370" x2="760" y2="370" stroke="#26395c" stroke-width="2"/>
+<rect x="90" y="333" width="52" height="37" rx="6" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="116" y="324.6" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">11%</text>
+<rect x="152" y="278" width="52" height="92" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="178" y="270.2" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">27%</text>
+<text x="147" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">кілька проблем</text>
+<text x="147" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">зі здоров'ям</text>
+<rect x="262" y="336" width="52" height="34" rx="6" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="288" y="328.0" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">10%</text>
+<rect x="324" y="261" width="52" height="109" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="350" y="253.2" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">32%</text>
+<text x="319" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">дохід до</text>
+<text x="319" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">20 000 NZD</text>
+<rect x="434" y="282" width="52" height="88" rx="6" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="460" y="273.6" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">26%</text>
+<rect x="496" y="173" width="52" height="197" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="522" y="164.8" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">58%</text>
+<text x="491" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">дитина</text>
+<text x="491" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">без партнера</text>
+<rect x="606" y="326" width="52" height="44" rx="6" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="632" y="317.8" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">13%</text>
+<rect x="668" y="224" width="52" height="146" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="694" y="215.8" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">43%</text>
+<text x="663" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">судимість</text>
+<rect x="440" y="96" width="18" height="18" rx="4" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="466" y="111" font-size="15" fill="#e8eef9">найвищий самоконтроль</text>
+<rect x="440" y="124" width="18" height="18" rx="4" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="466" y="139" font-size="15" fill="#e8eef9">найнижчий самоконтроль</text>
+<text x="400" y="438" font-size="15" fill="#9fb0cc" text-anchor="middle">1037 дітей, оцінки у 3–11 років; зв'язок зберігався з урахуванням IQ і походження.</text>
+</svg>

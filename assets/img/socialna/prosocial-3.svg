@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="32" y="44" font-size="24" font-weight="700" fill="#e8eef9">Притча і дані</text>
+  <text x="32" y="70" font-size="15" fill="#9fb0cc">що розповідали про свідків і що побачили камери</text>
+
+  <rect x="32" y="92" width="350" height="290" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="207" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Газетна історія (1964)</text>
+  <text x="207" y="176" font-size="34" font-weight="700" fill="#f5a3b8" text-anchor="middle">38 свідків</text>
+  <text x="207" y="208" font-size="16" fill="#e8eef9" text-anchor="middle">«і ніхто не допоміг»</text>
+  <line x1="62" y1="234" x2="352" y2="234" stroke="#26395c" stroke-width="2"/>
+  <text x="207" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">архіви: 38 очевидців</text>
+  <text x="207" y="286" font-size="15" fill="#e8eef9" text-anchor="middle">не підтверджено</text>
+  <text x="207" y="316" font-size="15" fill="#e8eef9" text-anchor="middle">сусіди дзвонили в поліцію,</text>
+  <text x="207" y="338" font-size="15" fill="#e8eef9" text-anchor="middle">подруга прибігла на допомогу</text>
+
+  <rect x="418" y="92" width="350" height="290" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="593" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Камери спостереження (2020)</text>
+  <text x="593" y="176" font-size="34" font-weight="700" fill="#7fd1c7" text-anchor="middle">9 з 10</text>
+  <text x="593" y="208" font-size="16" fill="#e8eef9" text-anchor="middle">конфліктів — хтось втрутився</text>
+  <line x1="448" y1="234" x2="738" y2="234" stroke="#26395c" stroke-width="2"/>
+  <text x="593" y="264" font-size="15" fill="#e8eef9" text-anchor="middle">219 конфліктів у 3 країнах</text>
+  <text x="593" y="286" font-size="15" fill="#e8eef9" text-anchor="middle">майже 4 помічники на випадок</text>
+  <text x="593" y="308" font-size="15" fill="#e8eef9" text-anchor="middle">більше людей — більший шанс</text>
+  <circle cx="462" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="494" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="526" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="558" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="590" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="622" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="654" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="686" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/><circle cx="718" cy="340" r="11" fill="#7fd1c7" fill-opacity="0.9"/>
+  <circle cx="750" cy="340" r="11" fill="none" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="406" font-size="15" fill="#9fb0cc" text-anchor="middle">Кожен окремий свідок у натовпі діє рідше, але хтось із багатьох — майже завжди.</text>
+</svg>

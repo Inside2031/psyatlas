@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Процесна модель самоконтролю</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">п'ять етапів, на яких можна втрутитися, поки росте спокусливий імпульс</text>
+<path d="M40 112 L760 96 L760 128 Z" fill="#f5a3b8" fill-opacity="0.3" stroke="#f5a3b8" stroke-width="2"/>
+<text x="400" y="152" font-size="15" fill="#f5a3b8" text-anchor="middle">сила імпульсу зростає з часом →</text>
+<rect x="40" y="176" width="136" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="108" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Вибір</text>
+<text x="108" y="227" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">ситуації</text>
+<text x="108" y="268" font-size="15" fill="#9fb0cc" text-anchor="middle">бібліотека,</text>
+<text x="108" y="289" font-size="15" fill="#9fb0cc" text-anchor="middle">а не гуртожиток</text>
+<line x1="177" y1="251" x2="185" y2="251" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="186" y="176" width="136" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="254" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Зміна</text>
+<text x="254" y="227" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">ситуації</text>
+<text x="254" y="268" font-size="15" fill="#9fb0cc" text-anchor="middle">телефон</text>
+<text x="254" y="289" font-size="15" fill="#9fb0cc" text-anchor="middle">на кухні</text>
+<line x1="323" y1="251" x2="331" y2="251" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="332" y="176" width="136" height="150" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="400" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Спрямування</text>
+<text x="400" y="227" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">уваги</text>
+<text x="400" y="268" font-size="15" fill="#9fb0cc" text-anchor="middle">дивитися</text>
+<text x="400" y="289" font-size="15" fill="#9fb0cc" text-anchor="middle">убік</text>
+<line x1="469" y1="251" x2="477" y2="251" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="478" y="176" width="136" height="150" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="546" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Когнітивна</text>
+<text x="546" y="227" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">зміна</text>
+<text x="546" y="268" font-size="15" fill="#9fb0cc" text-anchor="middle">думати про</text>
+<text x="546" y="289" font-size="15" fill="#9fb0cc" text-anchor="middle">наслідки</text>
+<line x1="615" y1="251" x2="623" y2="251" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="624" y="176" width="136" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="692" y="206" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Модуляція</text>
+<text x="692" y="227" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">реакції</text>
+<text x="692" y="268" font-size="15" fill="#9fb0cc" text-anchor="middle">стриматися</text>
+<text x="692" y="289" font-size="15" fill="#9fb0cc" text-anchor="middle">силоміць</text>
+<line x1="40" y1="344" x2="322" y2="344" stroke="#7fd1c7" stroke-width="3"/>
+<text x="181" y="368" font-size="15" fill="#7fd1c7" text-anchor="middle">ситуаційні стратегії</text>
+<line x1="332" y1="344" x2="760" y2="344" stroke="#8fb3ff" stroke-width="3"/>
+<text x="546" y="368" font-size="15" fill="#8fb3ff" text-anchor="middle">внутрішньопсихічні стратегії</text>
+<line x1="40" y1="402" x2="760" y2="402" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="40" y="430" font-size="15" fill="#7fd1c7">менше зусиль</text>
+<text x="760" y="430" font-size="15" fill="#ffc98b" text-anchor="end">більше зусиль</text>
+<text x="400" y="430" font-size="15" fill="#9fb0cc" text-anchor="middle">що раніше, то легше</text>
+</svg>

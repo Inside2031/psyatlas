@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель «діатез — стрес»</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">потрібні обидва: схильність і несприятливі події</text>
+
+  <path d="M110 110 C 210 300, 400 350, 560 368 L 560 380 L 110 380 Z" fill="#7fd1c7" fill-opacity="0.12"/>
+  <path d="M110 110 C 210 300, 400 350, 560 368 L 560 110 Z" fill="#f5a3b8" fill-opacity="0.12"/>
+  <path d="M110 110 C 210 300, 400 350, 560 368" fill="none" stroke="#ffc98b" stroke-width="3"/>
+
+  <line x1="110" y1="380" x2="575" y2="380" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="110" y1="380" x2="110" y2="96" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="335" y="410" font-size="15" fill="#9fb0cc" text-anchor="middle">сила схильності (діатез) →</text>
+  <text x="80" y="245" font-size="15" fill="#9fb0cc" text-anchor="middle" transform="rotate(-90 80 245)">рівень стресу →</text>
+
+  <text x="430" y="160" font-size="16" font-weight="700" fill="#f5a3b8" text-anchor="middle">розлад</text>
+  <text x="430" y="182" font-size="16" font-weight="700" fill="#f5a3b8" text-anchor="middle">розвивається</text>
+  <text x="200" y="350" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="middle">без розладу</text>
+  <text x="372" y="348" font-size="15" fill="#ffc98b" text-anchor="middle">поріг</text>
+
+  <line x1="110" y1="250" x2="500" y2="250" stroke="#26395c" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="170" cy="250" r="11" fill="#7fd1c7"/>
+  <text x="170" y="255" font-size="13" font-weight="700" fill="#060b15" text-anchor="middle">А</text>
+  <circle cx="470" cy="250" r="11" fill="#f5a3b8"/>
+  <text x="470" y="255" font-size="13" font-weight="700" fill="#060b15" text-anchor="middle">Б</text>
+
+  <rect x="600" y="110" width="170" height="122" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="616" y="138" font-size="16" font-weight="700" fill="#e8eef9">Людина А</text>
+  <text x="616" y="162" font-size="15" fill="#e8eef9">слабка схильність:</text>
+  <text x="616" y="184" font-size="15" fill="#e8eef9">стрес нижче</text>
+  <text x="616" y="206" font-size="15" fill="#e8eef9">порогу</text>
+
+  <rect x="600" y="250" width="170" height="122" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="616" y="278" font-size="16" font-weight="700" fill="#e8eef9">Людина Б</text>
+  <text x="616" y="302" font-size="15" fill="#e8eef9">сильна схильність:</text>
+  <text x="616" y="324" font-size="15" fill="#e8eef9">той самий стрес</text>
+  <text x="616" y="346" font-size="15" fill="#e8eef9">вище порогу</text>
+
+  <text x="40" y="444" font-size="15" fill="#9fb0cc">Пунктир — однаковий стрес для обох. Що сильніша схильність, то нижчий поріг.</text>
+</svg>

@@ -79,7 +79,10 @@ window.PSY = window.PSY || {};
     return '<span class="tile tone-' + (tone || "blue") + (size ? " tile-" + size : "") + '">' + PSY.icon(icon) + '</span>';
   }
   var GROUP_TONE = { osnovy: "blue", teorii: "violet", dytynstvo: "peach", pidlitky: "rose", doroslist: "mint",
-    vstup: "blue", piznannya: "violet", svidomist: "mint", nauchinnya: "peach", motyvatsiya: "rose" };
+    vstup: "blue", piznannya: "violet", svidomist: "mint", nauchinnya: "peach", motyvatsiya: "rose",
+    "s-myslennya": "blue", "s-vplyv": "violet", "s-stosunky": "rose", "s-suspilstvo": "peach",
+    "o-osnovy": "blue", "o-teorii": "violet", "o-rysy": "mint", "o-ya": "peach",
+    "k-osnovy": "blue", "k-tryvoga": "violet", "k-rozlady": "rose", "k-likuvannya": "mint" };
   function tone(g) { return GROUP_TONE[g && g.id] || "blue"; }
   PSY.groupTone = tone;
   function safeUrl(u) { return /^https?:\/\//i.test(String(u || "")) ? u : "#"; }
@@ -130,12 +133,14 @@ window.PSY = window.PSY || {};
       });
       html += '</div>';
     });
-    html += '<div class="nav-soon"><div class="nav-label">Незабаром</div>';
-    PSY.sections.forEach(function (sec) {
-      if (!sec.soon) return;
-      html += '<div class="soon-item" title="' + esc(sec.tagline) + '">' + PSY.icon(sec.icon) + '<span>' + esc(sec.title) + '</span></div>';
-    });
-    html += '</div>';
+    if (PSY.sections.some(function (sec) { return sec.soon; })) {
+      html += '<div class="nav-soon"><div class="nav-label">Незабаром</div>';
+      PSY.sections.forEach(function (sec) {
+        if (!sec.soon) return;
+        html += '<div class="soon-item" title="' + esc(sec.tagline) + '">' + PSY.icon(sec.icon) + '<span>' + esc(sec.title) + '</span></div>';
+      });
+      html += '</div>';
+    }
     var nav = $("#nav"), keep = nav.scrollTop;
     nav.innerHTML = html;
     nav.scrollTop = keep;

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" marker440eight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Взаємний детермінізм Бандури</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">три чинники постійно впливають одне на одне</text>
+
+  <rect x="170" y="100" width="220" height="96" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="280" y="130" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Особистісні</text>
+  <text x="280" y="152" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">чинники</text>
+  <text x="280" y="178" font-size="15" fill="#b9a4ff" text-anchor="middle">переконання, очікування</text>
+
+  <rect x="40" y="300" width="200" height="96" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="140" y="338" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Поведінка</text>
+  <text x="140" y="366" font-size="15" fill="#8fb3ff" text-anchor="middle">що людина робить</text>
+
+  <rect x="320" y="300" width="200" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="420" y="330" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Середовище</text>
+  <text x="420" y="356" font-size="15" fill="#7fd1c7" text-anchor="middle">люди, обставини,</text>
+  <text x="420" y="376" font-size="15" fill="#7fd1c7" text-anchor="middle">наслідки</text>
+
+  <line x1="226" y1="204" x2="168" y2="292" stroke="#9fb0cc" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="334" y1="204" x2="392" y2="292" stroke="#9fb0cc" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="248" y1="348" x2="312" y2="348" stroke="#9fb0cc" stroke-width="2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+
+  <rect x="555" y="100" width="210" height="296" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="575" y="132" font-size="18" font-weight="700" fill="#e8eef9">Приклад</text>
+  <text x="575" y="164" font-size="15" fill="#e8eef9">«Я погано виступаю»</text>
+  <text x="575" y="194" font-size="15" fill="#e8eef9">→ уникає семінарів</text>
+  <text x="575" y="224" font-size="15" fill="#e8eef9">→ її рідко кличуть</text>
+  <text x="575" y="254" font-size="15" fill="#e8eef9">→ переконання</text>
+  <text x="575" y="276" font-size="15" fill="#e8eef9">    міцнішає</text>
+  <line x1="575" y1="296" x2="745" y2="296" stroke="#26395c" stroke-width="2"/>
+  <text x="575" y="324" font-size="15" font-weight="700" fill="#ffc98b">Вихід:</text>
+  <text x="575" y="348" font-size="15" fill="#e8eef9">малий успіх змінює</text>
+  <text x="575" y="372" font-size="15" fill="#e8eef9">усе коло</text>
+
+  <text x="40" y="426" font-size="15" fill="#9fb0cc">Жоден чинник не головний: змінити коло можна з будь-якого боку.</text>
+</svg>

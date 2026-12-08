@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Ефект Барнума</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">усі отримують той самий «особистий» опис</text>
+  <rect x="40" y="104" width="300" height="236" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="60" y="134" font-size="17" font-weight="700" fill="#b9a4ff">«Ваш опис»</text>
+  <circle cx="66" cy="179" r="4" fill="#b9a4ff"/>
+  <text x="80" y="184" font-size="15" fill="#e8eef9">Вам важливо подобатися людям.</text>
+  <circle cx="66" cy="229" r="4" fill="#b9a4ff"/>
+  <text x="80" y="234" font-size="15" fill="#e8eef9">Інколи ви сумніваєтеся в собі.</text>
+  <circle cx="66" cy="279" r="4" fill="#b9a4ff"/>
+  <text x="80" y="284" font-size="15" fill="#e8eef9">У вас є нерозкриті здібності.</text>
+  <line x1="346" y1="222" x2="466" y2="130" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="500" cy="118" r="10.88" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <path d="M483.68 153.36 Q483.68 132.96 500 132.96 Q516.32 132.96 516.32 153.36 Z" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <rect x="548" y="110" width="200" height="40" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="648" y="136" font-size="15" fill="#e8eef9" text-anchor="middle">«Точно про мене!»</text>
+  <line x1="346" y1="222" x2="466" y2="190" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="500" cy="178" r="10.88" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <path d="M483.68 213.36 Q483.68 192.96 500 192.96 Q516.32 192.96 516.32 213.36 Z" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <rect x="548" y="170" width="200" height="40" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="648" y="196" font-size="15" fill="#e8eef9" text-anchor="middle">«Точно про мене!»</text>
+  <line x1="346" y1="222" x2="466" y2="250" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="500" cy="238" r="10.88" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <path d="M483.68 273.36 Q483.68 252.96 500 252.96 Q516.32 252.96 516.32 273.36 Z" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <rect x="548" y="230" width="200" height="40" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="648" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">«Точно про мене!»</text>
+  <line x1="346" y1="222" x2="466" y2="310" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <circle cx="500" cy="298" r="10.88" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <path d="M483.68 333.36 Q483.68 312.96 500 312.96 Q516.32 312.96 516.32 333.36 Z" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="548" y="290" width="200" height="40" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="648" y="316" font-size="15" fill="#e8eef9" text-anchor="middle">«Точно про мене!»</text>
+  <text x="400" y="396" font-size="16" fill="#9fb0cc" text-anchor="middle">Опис, що підходить усім, нічого не каже про вас.</text>
+</svg>

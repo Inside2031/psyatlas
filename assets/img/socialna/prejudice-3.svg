@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Гіпотеза контакту Олпорта</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">чотири умови, за яких спілкування найкраще зменшує упередження</text>
+
+  <line x1="160" y1="155" x2="270" y2="250" stroke="#26395c" stroke-width="2"/>
+  <line x1="380" y1="155" x2="270" y2="250" stroke="#26395c" stroke-width="2"/>
+  <line x1="160" y1="345" x2="270" y2="250" stroke="#26395c" stroke-width="2"/>
+  <line x1="380" y1="345" x2="270" y2="250" stroke="#26395c" stroke-width="2"/>
+
+  <rect x="50" y="105" width="200" height="70" rx="14" fill="#0a1222"/>
+  <rect x="290" y="105" width="200" height="70" rx="14" fill="#0a1222"/>
+  <rect x="50" y="325" width="200" height="70" rx="14" fill="#0a1222"/>
+  <rect x="290" y="325" width="200" height="70" rx="14" fill="#0a1222"/>
+  <circle cx="270" cy="250" r="52" fill="#0a1222"/>
+  <rect x="50" y="105" width="200" height="70" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="150" y="136" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Рівний статус</text>
+  <text x="150" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">у самій ситуації</text>
+
+  <rect x="290" y="105" width="200" height="70" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="390" y="136" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спільні цілі</text>
+  <text x="390" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">одна мета на всіх</text>
+
+  <rect x="50" y="325" width="200" height="70" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="150" y="356" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Співпраця</text>
+  <text x="150" y="378" font-size="15" fill="#9fb0cc" text-anchor="middle">а не змагання</text>
+
+  <rect x="290" y="325" width="200" height="70" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="390" y="356" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Підтримка</text>
+  <text x="390" y="378" font-size="15" fill="#9fb0cc" text-anchor="middle">влади, закону, звичаю</text>
+
+  <circle cx="270" cy="250" r="52" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="270" y="256" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Контакт</text>
+
+  <rect x="530" y="105" width="230" height="290" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="645" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Метааналіз 2006</text>
+  <text x="645" y="160" font-size="15" fill="#9fb0cc" text-anchor="middle">Петтігрю і Тропп</text>
+  <text x="645" y="200" font-size="26" font-weight="700" fill="#b9a4ff" text-anchor="middle">515</text>
+  <text x="645" y="222" font-size="15" fill="#e8eef9" text-anchor="middle">досліджень</text>
+  <text x="645" y="258" font-size="26" font-weight="700" fill="#b9a4ff" text-anchor="middle">713</text>
+  <text x="645" y="280" font-size="15" fill="#e8eef9" text-anchor="middle">вибірок</text>
+  <line x1="560" y1="300" x2="730" y2="300" stroke="#26395c" stroke-width="2"/>
+  <text x="645" y="326" font-size="15" fill="#e8eef9" text-anchor="middle">контакт зазвичай</text>
+  <text x="645" y="346" font-size="15" fill="#e8eef9" text-anchor="middle">зменшує упередження;</text>
+  <text x="645" y="366" font-size="15" fill="#e8eef9" text-anchor="middle">умови посилюють ефект,</text>
+  <text x="645" y="386" font-size="15" fill="#e8eef9" text-anchor="middle">але не обов'язкові</text>
+  <text x="40" y="424" font-size="15" fill="#9fb0cc">Ефект поширюється на всю групу, а не лише на знайомих її членів.</text>
+</svg>

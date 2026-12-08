@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Норми і енергія: дослід Шульца і колег (2007)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">домівкам повідомляли, скільки енергії в середньому витрачають сусіди</text>
+
+  <text x="210" y="106" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">Лише описова норма</text>
+  <text x="590" y="106" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">Описова + приписова норма</text>
+  <line x1="400" y1="90" x2="400" y2="350" stroke="#26395c" stroke-width="2"/>
+
+  <line x1="50" y1="230" x2="750" y2="230" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="400" y="248" font-size="15" fill="#9fb0cc" text-anchor="middle">середнє</text>
+
+  <rect x="60" y="122" width="300" height="74" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="210" y="152" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Витрачали більше</text>
+  <text x="210" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">почали заощаджувати</text>
+  <line x1="210" y1="198" x2="210" y2="223" stroke="#ffc98b" stroke-width="3" marker-end="url(#ar)"/>
+
+  <rect x="60" y="264" width="300" height="74" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="210" y="294" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Витрачали менше</text>
+  <text x="210" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">почали витрачати більше</text>
+  <line x1="210" y1="262" x2="210" y2="237" stroke="#f5a3b8" stroke-width="3" marker-end="url(#ar)"/>
+
+  <rect x="440" y="122" width="300" height="74" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="590" y="152" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Витрачали більше</text>
+  <text x="590" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">почали заощаджувати</text>
+  <line x1="590" y1="198" x2="590" y2="223" stroke="#ffc98b" stroke-width="3" marker-end="url(#ar)"/>
+
+  <rect x="440" y="264" width="300" height="74" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="590" y="294" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Витрачали менше</text>
+  <text x="590" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">бумеранга немає</text>
+
+  <rect x="40" y="362" width="720" height="70" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="391" font-size="16" fill="#e8eef9" text-anchor="middle">Описова норма тягне до середнього з обох боків (ефект бумеранга);</text>
+  <text x="400" y="415" font-size="16" fill="#e8eef9" text-anchor="middle">схвалення економії (приписова норма) прибирає бумеранг</text>
+</svg>

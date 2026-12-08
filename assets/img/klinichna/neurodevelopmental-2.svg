@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">РДУГ: дві групи ознак і умови діагнозу</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за DSM-5-TR; діагноз ставить лише фахівець</text>
+
+  <rect x="40" y="96" width="340" height="190" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="126" font-size="18" font-weight="700" fill="#e8eef9">Неуважність</text>
+  <text x="60" y="156" font-size="15" fill="#e8eef9">• важко втримати увагу</text>
+  <text x="60" y="182" font-size="15" fill="#e8eef9">• пропускає деталі</text>
+  <text x="60" y="208" font-size="15" fill="#e8eef9">• губить речі, забуває</text>
+  <text x="60" y="234" font-size="15" fill="#e8eef9">• легко відволікається</text>
+  <text x="60" y="260" font-size="15" fill="#e8eef9">• неорганізованість</text>
+
+  <rect x="420" y="96" width="340" height="190" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="440" y="126" font-size="16" font-weight="700" fill="#e8eef9">Гіперактивність-імпульсивність</text>
+  <text x="440" y="156" font-size="15" fill="#e8eef9">• вовтузиться, встає з місця</text>
+  <text x="440" y="182" font-size="15" fill="#e8eef9">• внутрішній неспокій</text>
+  <text x="440" y="208" font-size="15" fill="#e8eef9">• надмірна балакучість</text>
+  <text x="440" y="234" font-size="15" fill="#e8eef9">• перебиває, вигукує</text>
+  <text x="440" y="260" font-size="15" fill="#e8eef9">• важко чекати черги</text>
+
+  <text x="400" y="318" font-size="16" font-weight="700" fill="#ffc98b" text-anchor="middle">і всі чотири умови:</text>
+
+  <rect x="40" y="336" width="170" height="90" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="125" y="370" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">≥ 6 місяців</text>
+  <text x="125" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">тривалість</text>
+
+  <rect x="223" y="336" width="170" height="90" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="308" y="370" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">до 12 років</text>
+  <text x="308" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">початок</text>
+
+  <rect x="406" y="336" width="170" height="90" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="491" y="370" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">2+ середовища</text>
+  <text x="491" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">дім, школа, робота</text>
+
+  <rect x="589" y="336" width="171" height="90" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="674" y="370" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">заважає жити</text>
+  <text x="674" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">навчання, стосунки</text>
+</svg>

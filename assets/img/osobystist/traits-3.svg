@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" marker420eight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Шкала чи типи?</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">екстраверсія розподілена неперервно, як зріст</text>
+
+  <rect x="40" y="88" width="350" height="290" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="114" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Як є насправді</text>
+  <path d="M60 320 C150 318 170 150 215 150 C260 150 280 318 370 320 Z" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="140" font-size="15" fill="#7fd1c7" text-anchor="middle">більшість — посередині</text>
+  <line x1="60" y1="320" x2="370" y2="320" stroke="#26395c" stroke-width="2"/>
+  <text x="60" y="346" font-size="15" fill="#9fb0cc">низька</text>
+  <text x="370" y="346" font-size="15" fill="#9fb0cc" text-anchor="end">висока</text>
+
+  <rect x="410" y="88" width="350" height="290" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="585" y="114" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Поділ на два типи</text>
+  <path d="M430 320 C520 318 540 150 585 150 L585 320 Z" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+  <path d="M585 150 C630 150 650 318 740 320 L585 320 Z" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+  <line x1="585" y1="130" x2="585" y2="330" stroke="#f5a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="430" y1="320" x2="740" y2="320" stroke="#26395c" stroke-width="2"/>
+  <circle cx="571" cy="300" r="7" fill="#e8eef9"/>
+  <circle cx="599" cy="300" r="7" fill="#e8eef9"/>
+  <text x="563" y="292" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="end">А</text>
+  <text x="607" y="292" font-size="15" font-weight="700" fill="#e8eef9">Б</text>
+  <text x="505" y="350" font-size="15" fill="#8fb3ff" text-anchor="middle">«інтроверти»</text>
+  <text x="665" y="350" font-size="15" fill="#ffc98b" text-anchor="middle">«екстраверти»</text>
+
+  <text x="40" y="404" font-size="15" fill="#9fb0cc">А і Б майже однакові, але поділ на типи розводить їх у різні групи.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Чи впливає порядок народження на риси?</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">США, Велика Британія, Німеччина — понад 20 тисяч людей (Рорер і колеги, 2015)</text>
+
+  <line x1="40" y1="300" x2="768" y2="300" stroke="#26395c" stroke-width="2"/>
+
+  <rect x="62" y="210" width="60" height="90" rx="8" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="92" y="196" font-size="15" fill="#ffc98b" text-anchor="middle">малий</text>
+  <rect x="166" y="244" width="60" height="56" rx="8" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="196" y="230" font-size="15" fill="#ffc98b" text-anchor="middle">≈0,1 SD</text>
+
+  <g fill="#7fd1c7">
+    <rect x="270" y="297" width="60" height="4" rx="2"/>
+    <rect x="374" y="297" width="60" height="4" rx="2"/>
+    <rect x="478" y="297" width="60" height="4" rx="2"/>
+    <rect x="582" y="297" width="60" height="4" rx="2"/>
+    <rect x="686" y="297" width="60" height="4" rx="2"/>
+  </g>
+  <g font-size="15" fill="#7fd1c7" text-anchor="middle">
+    <text x="300" y="284">0</text>
+    <text x="404" y="284">0</text>
+    <text x="508" y="284">0</text>
+    <text x="612" y="284">0</text>
+    <text x="716" y="284">0</text>
+  </g>
+
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="92" y="326">Інтелект</text>
+    <text x="92" y="346">(тести)</text>
+    <text x="196" y="326">Оцінка</text>
+    <text x="196" y="346">інтелекту</text>
+    <text x="300" y="326">Екстра-</text>
+    <text x="300" y="346">версія</text>
+    <text x="404" y="326">Емоційна</text>
+    <text x="404" y="346">стабільність</text>
+    <text x="508" y="326">Доброзич-</text>
+    <text x="508" y="346">ливість</text>
+    <text x="612" y="326">Сумлін-</text>
+    <text x="612" y="346">ність</text>
+    <text x="716" y="326">Уява</text>
+  </g>
+
+  <text x="40" y="390" font-size="16" fill="#e8eef9">На широкі риси особистості порядок народження не впливає.</text>
+  <text x="40" y="416" font-size="15" fill="#9fb0cc">Схема: висота стовпчиків умовна; SD — стандартне відхилення.</text>
+</svg>

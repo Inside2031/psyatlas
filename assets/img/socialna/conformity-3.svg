@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="470" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Варіанти експерименту Мілгрема</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">частка учасників, які дійшли до 450 вольт</text>
+
+  <line x1="330" y1="92" x2="330" y2="394" stroke="#26395c" stroke-width="2"/>
+  <line x1="590" y1="92" x2="590" y2="394" stroke="#26395c" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="318" y="122" font-size="15" fill="#e8eef9" text-anchor="end">Бачив, як інший дійшов до кінця</text>
+  <rect x="330" y="104" width="368" height="24" rx="6" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="708" y="122" font-size="15" font-weight="700" fill="#f5a3b8">92 %</text>
+
+  <text x="318" y="164" font-size="15" fill="#e8eef9" text-anchor="end">Базовий варіант, Єль</text>
+  <rect x="330" y="146" width="260" height="24" rx="6" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="600" y="164" font-size="15" font-weight="700" fill="#8fb3ff">65 %</text>
+
+  <text x="318" y="206" font-size="15" fill="#e8eef9" text-anchor="end">Офіс у Бриджпорті</text>
+  <rect x="330" y="188" width="192" height="24" rx="6" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="532" y="206" font-size="15" font-weight="700" fill="#7fd1c7">48 %</text>
+
+  <text x="318" y="248" font-size="15" fill="#e8eef9" text-anchor="end">Учень в одній кімнаті</text>
+  <rect x="330" y="230" width="160" height="24" rx="6" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="500" y="248" font-size="15" font-weight="700" fill="#7fd1c7">40 %</text>
+
+  <text x="318" y="290" font-size="15" fill="#e8eef9" text-anchor="end">Треба тримати руку учня</text>
+  <rect x="330" y="272" width="120" height="24" rx="6" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="460" y="290" font-size="15" font-weight="700" fill="#7fd1c7">30 %</text>
+
+  <text x="318" y="332" font-size="15" fill="#e8eef9" text-anchor="end">Накази по телефону</text>
+  <rect x="330" y="314" width="88" height="24" rx="6" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="428" y="332" font-size="15" font-weight="700" fill="#7fd1c7">20–23 %</text>
+
+  <text x="318" y="374" font-size="15" fill="#e8eef9" text-anchor="end">Інші «вчителі» відмовилися</text>
+  <rect x="330" y="356" width="40" height="24" rx="6" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="380" y="374" font-size="15" font-weight="700" fill="#7fd1c7">10 %</text>
+
+  <text x="40" y="424" font-size="15" fill="#9fb0cc">Психіатри до досліду прогнозували близько 1 %.</text>
+  <text x="40" y="448" font-size="15" fill="#9fb0cc">Покора падала, коли жертва була ближче, а авторитет — слабший.</text>
+</svg>

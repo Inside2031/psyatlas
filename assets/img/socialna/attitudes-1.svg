@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель ABC: з чого складається установка</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">приклад: ставлення до сортування сміття</text>
+
+  <line x1="400" y1="182" x2="400" y2="208" stroke="#26395c" stroke-width="3"/>
+  <line x1="282" y1="300" x2="330" y2="268" stroke="#26395c" stroke-width="3"/>
+  <line x1="518" y1="300" x2="470" y2="268" stroke="#26395c" stroke-width="3"/>
+
+  <rect x="290" y="92" width="220" height="90" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="120" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">A — афективний</text>
+  <text x="400" y="143" font-size="15" fill="#f5a3b8" text-anchor="middle">почуття</text>
+  <text x="400" y="167" font-size="15" fill="#e8eef9" text-anchor="middle">«мені приємно»</text>
+
+  <ellipse cx="400" cy="244" rx="120" ry="36" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="240" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Об'єкт установки</text>
+  <text x="400" y="262" font-size="15" fill="#ffc98b" text-anchor="middle">сортування сміття</text>
+
+  <rect x="60" y="300" width="230" height="90" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="175" y="328" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">B — поведінковий</text>
+  <text x="175" y="351" font-size="15" fill="#7fd1c7" text-anchor="middle">дії</text>
+  <text x="175" y="375" font-size="15" fill="#e8eef9" text-anchor="middle">«сортую щодня»</text>
+
+  <rect x="510" y="300" width="230" height="90" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="625" y="328" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">C — когнітивний</text>
+  <text x="625" y="351" font-size="15" fill="#8fb3ff" text-anchor="middle">думки, знання</text>
+  <text x="625" y="375" font-size="15" fill="#e8eef9" text-anchor="middle">«це корисно довкіллю»</text>
+
+  <text x="40" y="424" font-size="15" fill="#9fb0cc">Коли три складники узгоджені, установка сильніша і краще передбачає дії.</text>
+</svg>
