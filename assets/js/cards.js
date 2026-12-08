@@ -203,6 +203,7 @@ window.PSY = window.PSY || {};
     var b = document.getElementById("cardsBadge"); if (!b) return;
     var n = Object.keys(D.c).length ? todayCount() : 0;
     b.textContent = n; b.hidden = !n;
+    var s = document.getElementById("cardsBadgeSum"); if (s) { s.textContent = n; s.hidden = !n; }
   }
   function streak() {
     var t = today(), d = (D.log[t] && D.log[t].r) ? t : t - 1, n = 0;

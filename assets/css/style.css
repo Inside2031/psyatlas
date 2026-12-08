@@ -1698,3 +1698,17 @@ html[data-theme="light"] .cd-actions kbd { background: rgba(255, 255, 255, .25);
   .quiz-case p { font-size: 15.5px; }
 }
 .ap-ref + .ap-ref::before { content: ","; margin-right: 1px; }
+
+/* collapsible sidebar lists «Перевірити себе» / «Наочно» */
+.side-grp > summary.side-h { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; margin: 4px 0 2px; padding: 8px 12px; border-radius: 10px; user-select: none; opacity: 1; transition: background .15s ease, color .15s ease; }
+.side-grp > summary.side-h::-webkit-details-marker { display: none; }
+.side-grp > summary.side-h:hover { background: var(--panel); color: var(--text); }
+.side-grp > summary .chev { margin-left: auto; width: 14px; height: 14px; display: inline-flex; transition: transform .2s; }
+.side-grp > summary .chev svg { width: 14px; height: 14px; }
+.side-grp[open] > summary .chev { transform: rotate(90deg); }
+.side-grp[open] .side-sum-badge { display: none; }
+.side-sum-badge { font-size: 10.5px; letter-spacing: 0; text-transform: none; }
+.side-grp + .side-grp > summary.side-h { margin-top: 2px; }
+.sidebar-foot .side-grp:first-child > summary.side-h { margin-top: 0; }
+.sidebar-foot .side-link.active { background: var(--panel); color: var(--text); font-weight: 600; }
+.sidebar-foot { max-height: 52%; overflow-y: auto; overscroll-behavior: contain; flex: none; }

@@ -152,6 +152,28 @@ window.PSY = window.PSY || {};
     setTimeout(function () { var m = PSY.settings.get("navOpen", {}); m[d.getAttribute("data-g")] = d.open ? 1 : 0; PSY.settings.set("navOpen", m); }, 0);
   });
 
+  // «Перевірити себе» / «Наочно»: lists that open and close; the reader's choice is remembered,
+  // and the list holding the current page opens by itself
+  var sideGrps = document.querySelectorAll(".side-grp");
+  (function () {
+    var m = PSY.settings.get("sideOpen", {});
+    sideGrps.forEach(function (d) {
+      d.open = !!m[d.getAttribute("data-sg")];
+      d.querySelector("summary").addEventListener("click", function () {
+        setTimeout(function () { var o = PSY.settings.get("sideOpen", {}), k = d.getAttribute("data-sg"); o[k] = d.open ? 1 : 0; PSY.settings.set("sideOpen", o); }, 0);
+      });
+    });
+  })();
+  function sideMark() {
+    var h = (location.hash || "#/").split("?")[0];
+    document.querySelectorAll(".sidebar-foot .side-link").forEach(function (a) {
+      var t = a.getAttribute("href"), on = h === t || h.indexOf(t + "/") === 0 ||
+        (t === "#/people" && h.indexOf("#/person/") === 0) || (t === "#/demos" && h.indexOf("#/demo/") === 0) || (t === "#/games" && h.indexOf("#/game/") === 0);
+      a.classList.toggle("active", on);
+      if (on) { var d = a.closest(".side-grp"); if (d && !d.open) d.open = true; }
+    });
+  }
+
   function renderCrumbs(parts) {
     $("#crumbs").innerHTML = parts.map(function (p, i) {
       var last = i === parts.length - 1;
@@ -587,6 +609,7 @@ window.PSY = window.PSY || {};
     if (sBox) sBox.hidden = true;
     closeSidebar();
     document.body.dataset.route = r.name;
+    sideMark();
     try { renderRoute(r); } catch (err) { if (window.console) console.error(err); pageNotFound(); }
     finishRoute(r, prev);
   }

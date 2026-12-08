@@ -10,7 +10,7 @@
 <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/literata-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css?v=1">
-<link rel="stylesheet" href="assets/css/style.css?v=32">
+<link rel="stylesheet" href="assets/css/style.css?v=33">
 <script src="assets/js/boot.js?v=1"></script>
 </head>
 <body>
@@ -22,18 +22,20 @@
     </a>
     <nav class="nav" id="nav"></nav>
     <div class="sidebar-foot">
-      <div class="side-h">Перевірити себе</div>
+      <details class="side-grp" data-sg="check"><summary class="side-h">Перевірити себе<span class="badge side-badge side-sum-badge" id="cardsBadgeSum" hidden></span><span class="chev" data-icon="chevron"></span></summary>
       <a href="#/cards" class="side-link"><span data-icon="layers"></span>Повторення<span class="badge side-badge" id="cardsBadge" hidden></span></a>
       <a href="#/tests" class="side-link"><span data-icon="quiz"></span>Тести</a>
       <a href="#/situations" class="side-link"><span data-icon="signpost"></span>Ситуації з життя</a>
       <a href="#/myths" class="side-link"><span data-icon="quest"></span>Міфи і факти</a>
       <a href="#/ptests" class="side-link"><span data-icon="mask"></span>Психологічні тести</a>
       <a href="#/games" class="side-link"><span data-icon="gamepad"></span>Ігри</a>
-      <div class="side-h">Наочно</div>
+      </details>
+      <details class="side-grp" data-sg="vis"><summary class="side-h">Наочно<span class="chev" data-icon="chevron"></span></summary>
       <a href="#/timeline" class="side-link"><span data-icon="timeline"></span>Стрічка історії</a>
       <a href="#/people" class="side-link"><span data-icon="people"></span>Учені</a>
       <a href="#/map" class="side-link"><span data-icon="circles"></span>Карта понять</a>
       <a href="#/demos" class="side-link"><span data-icon="eye"></span>Демонстрації</a>
+      </details>
       <div class="side-h">Довідка</div>
       <a href="#/glossary" class="side-link"><span data-icon="glossary"></span>Словник термінів</a>
       <a href="#/summary" class="side-link"><span data-icon="list"></span>Моя вижимка</a>
@@ -119,9 +121,9 @@
 <script src="assets/js/visual.js?v=2"></script>
 <script src="content/applied.js?v=2"></script>
 <script src="assets/js/applied.js?v=1"></script>
-<script src="assets/js/cards.js?v=2"></script>
+<script src="assets/js/cards.js?v=3"></script>
 <script src="assets/js/demos.js?v=1"></script>
 <script src="assets/js/account.js?v=7"></script>
-<script src="assets/js/app.js?v=28"></script>
+<script src="assets/js/app.js?v=29"></script>
 </body>
 </html>
