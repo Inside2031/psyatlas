@@ -168,7 +168,7 @@ window.PSY = window.PSY || {};
     var h = (location.hash || "#/").split("?")[0];
     document.querySelectorAll(".sidebar-foot .side-link").forEach(function (a) {
       var t = a.getAttribute("href"), on = h === t || h.indexOf(t + "/") === 0 ||
-        (t === "#/people" && h.indexOf("#/person/") === 0) || (t === "#/demos" && h.indexOf("#/demo/") === 0) || (t === "#/games" && h.indexOf("#/game/") === 0);
+        (t === "#/people" && h.indexOf("#/person/") === 0) || (t === "#/demos" && h.indexOf("#/demo/") === 0) || (t === "#/games" && h.indexOf("#/game/") === 0) || (t === "#/paths" && h.indexOf("#/path/") === 0);
       a.classList.toggle("active", on);
       if (on) { var d = a.closest(".side-grp"); if (d && !d.open) d.open = true; }
     });
@@ -214,6 +214,7 @@ window.PSY = window.PSY || {};
       feature("quiz", "violet", "Перевіряйте себе", "Після кожної статті — тест із розбором помилок. А в кінці розділу — підсумковий.") +
       '</div>';
 
+    if (PSY.Study) html += '<h2 class="section-h">Маршрути навчання</h2>' + PSY.Study.homeBlock();
     var tAll = ORDER.filter(function (e) { return art(e.meta.id); }), tPassed = passedEntries(tAll).length;
     var gDone = 0, gAll = 0;
     PSY.sections.forEach(function (sec) { (sec.groups || []).forEach(function (g) { gAll++; if (PSY.progress.quiz("group:" + g.id)) gDone++; }); });
@@ -318,8 +319,12 @@ window.PSY = window.PSY || {};
       '<div class="art-meta"><span>' + PSY.icon("clock") + a.readMinutes + ' хв читання</span>' +
       '<span>' + PSY.icon("link") + (a.sources || []).length + ' ' + words((a.sources || []).length, "джерело", "джерела", "джерел") + '</span>' +
       '<span>' + PSY.icon("quiz") + (a.quiz || []).length + ' ' + words((a.quiz || []).length, "питання", "питання", "питань") + ' у тесті' + (q ? ' · найкраще ' + q.best + '%' : '') + '</span></div>' +
+      '<div class="art-actions">' + (PSY.Study ? PSY.Study.favButton(id) : '') +
+      '<button class="ghost-btn sm" id="artPrint" title="Надрукувати статтю або зберегти її як PDF">' + PSY.icon("print") + '<span>Друк / PDF</span></button></div>' +
+      '<p class="print-only print-src">Психоатлас · ' + esc(e.section.title) + ' · inside2031.github.io/psyatlas/#/a/' + e.section.id + '/' + id + '</p>' +
       '</header>' + hint +
       '<div class="article-body" id="articleBody">' + a.body + '</div>' +
+      (PSY.Study ? PSY.Study.articleBlock(id) : '') +
       (PSY.Cards ? PSY.Cards.articleBlock(id) : '') +
       (PSY.Applied ? PSY.Applied.articleBlock(id) : '') +
       (PSY.Visual ? PSY.Visual.articleBlock(id) : '') +
@@ -364,6 +369,7 @@ window.PSY = window.PSY || {};
     }
     PSY.HL.attach(body, id);
     readBlocks = $$("h2,h3,p,li,figure,.table-wrap,.callout,.keypoints", body);
+    var pb = $("#artPrint"); if (pb) pb.addEventListener("click", function () { window.print(); });
     var hc = $("#hintClose"); if (hc) hc.addEventListener("click", function () { PSY.settings.set("hintClosed", 1); $("#hint").remove(); });
   }
 
@@ -589,6 +595,9 @@ window.PSY = window.PSY || {};
     if (p[0] === "map") return { name: "map", a: qs.a, t: qs.t };
     if (p[0] === "demos") return { name: "demos" };
     if (p[0] === "demo") return { name: "demo", id: p[1] };
+    if (p[0] === "fav") return { name: "fav" };
+    if (p[0] === "paths") return { name: "paths" };
+    if (p[0] === "path") return { name: "path", id: p[1] };
     return { name: "404" };
   }
   var currentRoute = null, currentHash = null, lastArticle = null, skipRestore = false;
@@ -605,7 +614,7 @@ window.PSY = window.PSY || {};
     if (prev && prev.name === "article" && r.name !== "article" && INDEX[prev.aid]) lastArticle = { aid: prev.aid, hash: "#/a/" + INDEX[prev.aid].section.id + "/" + prev.aid };
     if (restoreCancel) { restoreCancel(); restoreCancel = null; restoring = false; }
     currentRoute = r;
-    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop(); if (PSY.Demos) PSY.Demos.stop(); if (PSY.Cards) PSY.Cards.stop(); if (PSY.Applied) PSY.Applied.stop();
+    PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop(); if (PSY.Demos) PSY.Demos.stop(); if (PSY.Cards) PSY.Cards.stop(); if (PSY.Study) PSY.Study.stop(); if (PSY.Applied) PSY.Applied.stop();
     if (sBox) sBox.hidden = true;
     closeSidebar();
     document.body.dataset.route = r.name;
@@ -652,6 +661,13 @@ window.PSY = window.PSY || {};
         var mA = r.a && INDEX[r.a] ? INDEX[r.a].meta.title : null, mT = !mA && r.t && PSY.glossaryData && PSY.glossaryData[r.t] ? PSY.glossaryData[r.t].term : null;
         renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Карта понять", href: "#/map" }].concat(mA || mT ? [{ t: mA || mT }] : []));
         PSY.Visual.renderMap(view, r.a, r.t); break;
+      case "fav": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Обране" }]); PSY.Study.renderFav(view); break;
+      case "paths": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Маршрути навчання" }]); PSY.Study.renderPaths(view); break;
+      case "path": {
+        var sp = PSY.Study.paths.find(function (x) { return x.id === r.id; });
+        renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Маршрути навчання", href: "#/paths" }, { t: sp ? sp.title : "Маршрут" }]);
+        PSY.Study.renderPath(view, r.id); break;
+      }
       case "demos": renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Демонстрації" }]); PSY.Demos.renderList(view); break;
       case "demo":
         var dm = PSY.Demos.list.find(function (x) { return x.id === r.id; });

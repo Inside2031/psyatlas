@@ -150,6 +150,7 @@ window.PSY = window.PSY || {};
   PSY.progress = {
     markRead: function (aid) { if (!P.read[aid]) { P.read[aid] = Date.now(); save("psy.progress", P); } },
     isRead: function (aid) { return !!own(P.read, aid); },
+    readTime: function (aid) { var v = own(P.read, aid); return typeof v === "number" ? v : 0; },
     markStarted: function (aid) { if (!P.started[aid]) { P.started[aid] = Date.now(); save("psy.progress", P); return true; } return false; },
     isStarted: function (aid) { return !!own(P.started, aid) || !!own(P.read, aid); },
     /* reading position: index of the first visible block in the article body + pixels into it */

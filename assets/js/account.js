@@ -8,7 +8,7 @@ window.PSY = window.PSY || {};
   "use strict";
   var C = PSY.CLOUD || {};
   var ON = !!(C.url && C.key && /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(C.url));
-  var KEYS = ["psy.progress", "psy.highlights", "psy.markers", "psy.settings", "psy.sync", "psy.games", "psy.ptests", "psy.cards", "psy.applied"];
+  var KEYS = ["psy.progress", "psy.highlights", "psy.markers", "psy.settings", "psy.sync", "psy.games", "psy.ptests", "psy.cards", "psy.applied", "psy.study"];
   var SITE = location.origin + location.pathname;          // where e-mail links bring the reader back
   var session = read("psy.session");
   var busy = false, again = false, timer = 0, lastSync = 0, modal = null, view = "login", note = "";
@@ -135,6 +135,13 @@ window.PSY = window.PSY || {};
       var ss = {}, ls2 = la2.s || {}, rs2 = ra2.s || {}, lg2 = la2.g || {}, rg2 = ra2.g || {};
       Object.keys(Object.assign({}, ls2, rs2)).forEach(function (k) { var a = ls2[k], b = rs2[k]; ss[k] = !a ? b : !b ? a : ((b.t || 0) > (a.t || 0) ? b : a); });
       out["psy.applied"] = { s: ss, g: { best: Math.max(lg2.best || 0, rg2.best || 0), tries: Math.max(lg2.tries || 0, rg2.tries || 0), t: Math.max(lg2.t || 0, rg2.t || 0) } };
+    }
+    /* bookmarks and learning paths: each article's star and each path from the side that changed it later */
+    var lsd = L["psy.study"], rsd = R["psy.study"];
+    if (lsd || rsd) {
+      lsd = lsd || {}; rsd = rsd || {};
+      var later = function (x, y) { var o = {}; x = x || {}; y = y || {}; Object.keys(Object.assign({}, x, y)).forEach(function (k) { var a = x[k], b = y[k]; o[k] = !a ? b : !b ? a : ((b.t || 0) > (a.t || 0) ? b : a); }); return o; };
+      out["psy.study"] = { f: later(lsd.f, rsd.f), p: later(lsd.p, rsd.p) };
     }
     out["psy.sync"] = sy;
     return out;
@@ -330,7 +337,7 @@ window.PSY = window.PSY || {};
         var tk = session.access_token;
         if (tk) call("/auth/v1/logout", "POST", {}, tk).catch(function () { });
         session = null; write("psy.session", null);
-        ["psy.progress", "psy.highlights", "psy.markers", "psy.sync", "psy.games", "psy.ptests", "psy.cards", "psy.applied"].forEach(function (k) { write(k, null); });
+        ["psy.progress", "psy.highlights", "psy.markers", "psy.sync", "psy.games", "psy.ptests", "psy.cards", "psy.applied", "psy.study"].forEach(function (k) { write(k, null); });
         if (PSY.store && PSY.store.reload) PSY.store.reload();
         close(); paint(); toast("Ви вийшли з облікового запису");
       });
