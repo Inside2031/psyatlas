@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Двічі виняткові учні: три види маскування</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">високі здібності і труднощі навчання приховують одне одного</text>
+
+  <rect x="28" y="100" width="236" height="220" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="146" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Видно труднощі</text>
+  <text x="146" y="156" font-size="15" fill="#8fb3ff" text-anchor="middle">здібності сховані</text>
+  <text x="46" y="196" font-size="15" fill="#e8eef9">• виявили дислексію</text>
+  <text x="46" y="222" font-size="15" fill="#e8eef9">• сильні сторони</text>
+  <text x="58" y="244" font-size="15" fill="#e8eef9">не помічають</text>
+  <text x="46" y="270" font-size="15" fill="#e8eef9">• вчать як «слабкого»</text>
+
+  <rect x="282" y="100" width="236" height="220" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Видно здібності</text>
+  <text x="400" y="156" font-size="15" fill="#b9a4ff" text-anchor="middle">труднощі сховані</text>
+  <text x="300" y="196" font-size="15" fill="#e8eef9">• визнали обдарованим</text>
+  <text x="300" y="222" font-size="15" fill="#e8eef9">• проблеми з письмом</text>
+  <text x="312" y="244" font-size="15" fill="#e8eef9">списують на лінощі</text>
+  <text x="300" y="270" font-size="15" fill="#e8eef9">• допомоги не дають</text>
+
+  <rect x="536" y="100" width="236" height="220" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="654" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Не видно нічого</text>
+  <text x="654" y="156" font-size="15" fill="#f5a3b8" text-anchor="middle">обидва сховані</text>
+  <text x="554" y="196" font-size="15" fill="#e8eef9">• риси «гасять»</text>
+  <text x="566" y="218" font-size="15" fill="#e8eef9">одна одну</text>
+  <text x="554" y="244" font-size="15" fill="#e8eef9">• учень здається</text>
+  <text x="566" y="266" font-size="15" fill="#e8eef9">«середнім»</text>
+
+  <line x1="60" y1="346" x2="740" y2="346" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="374" font-size="15" fill="#9fb0cc" text-anchor="middle">Порада дослідників: дивитися на весь профіль дитини, а не лише на загальний бал.</text>
+</svg>

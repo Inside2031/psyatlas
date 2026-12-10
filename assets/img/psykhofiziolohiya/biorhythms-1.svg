@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" marker440eight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Молекулярний годинник клітини</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">петля зворотного зв'язку годинникових генів (ссавці)</text>
+
+  <rect x="40" y="100" width="300" height="100" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="190" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">CLOCK + BMAL1</text>
+  <text x="190" y="158" font-size="15" fill="#7fd1c7" text-anchor="middle">білки-активатори</text>
+  <text x="190" y="182" font-size="15" fill="#e8eef9" text-anchor="middle">вмикають гени</text>
+
+  <rect x="460" y="100" width="300" height="100" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="610" y="132" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Гени PER і CRY</text>
+  <text x="610" y="158" font-size="15" fill="#8fb3ff" text-anchor="middle">працюють і виробляють</text>
+  <text x="610" y="182" font-size="15" fill="#e8eef9" text-anchor="middle">білки-«гальма»</text>
+
+  <rect x="460" y="270" width="300" height="100" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="610" y="302" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Білки PER і CRY</text>
+  <text x="610" y="328" font-size="15" fill="#b9a4ff" text-anchor="middle">поступово</text>
+  <text x="610" y="352" font-size="15" fill="#e8eef9" text-anchor="middle">накопичуються</text>
+
+  <rect x="40" y="270" width="300" height="100" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="190" y="302" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">«Гальма» вимикають</text>
+  <text x="190" y="328" font-size="15" fill="#f5a3b8" text-anchor="middle">активатори, а потім</text>
+  <text x="190" y="352" font-size="15" fill="#e8eef9" text-anchor="middle">руйнуються</text>
+
+  <line x1="344" y1="150" x2="454" y2="150" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="610" y1="204" x2="610" y2="264" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="456" y1="320" x2="346" y2="320" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="190" y1="266" x2="190" y2="206" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <circle cx="400" cy="235" r="50" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="232" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">≈ 24</text>
+  <text x="400" y="254" font-size="15" fill="#ffc98b" text-anchor="middle">години</text>
+
+  <line x1="60" y1="392" x2="740" y2="392" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">У мушки: CLK, CYC, PER і TIM; затримку створює фермент DOUBLETIME.</text>
+</svg>

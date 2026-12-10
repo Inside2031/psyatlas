@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Довготривала потенціація</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">синапс посилюється, коли активність нейронів збігається в часі</text>
+
+  <rect x="30" y="95" width="235" height="250" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="147" y="124" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Лише слабкий сигнал</text>
+  <circle cx="70" cy="200" r="16" fill="#8fb3ff" fill-opacity="0.6"/>
+  <line x1="86" y1="200" x2="150" y2="200" stroke="#8fb3ff" stroke-width="3"/>
+  <circle cx="156" cy="200" r="7" fill="#8fb3ff"/>
+  <circle cx="210" cy="200" r="30" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="147" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">синапс не змінюється</text>
+  <text x="147" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">сила зв'язку та сама</text>
+
+  <rect x="283" y="95" width="235" height="250" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="124" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Слабкий сигнал +</text>
+  <text x="400" y="146" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">сильне збудження</text>
+  <circle cx="323" cy="200" r="16" fill="#7fd1c7" fill-opacity="0.6"/>
+  <line x1="339" y1="200" x2="401" y2="200" stroke="#7fd1c7" stroke-width="3"/>
+  <circle cx="410" cy="200" r="12" fill="#7fd1c7"/>
+  <circle cx="465" cy="200" r="30" fill="#7fd1c7" fill-opacity="0.6" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="250" font-size="15" fill="#7fd1c7" text-anchor="middle">у межах ~100 мс</text>
+  <text x="400" y="280" font-size="15" fill="#e8eef9" text-anchor="middle">синапс посилюється</text>
+  <text x="400" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">на дні й тижні</text>
+
+  <rect x="536" y="95" width="235" height="250" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="653" y="124" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Сусідній синапс,</text>
+  <text x="653" y="146" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">який мовчав</text>
+  <circle cx="576" cy="200" r="16" fill="#ffc98b" fill-opacity="0.25" stroke="#ffc98b" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="592" y1="200" x2="656" y2="200" stroke="#ffc98b" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="662" cy="200" r="7" fill="#ffc98b" fill-opacity="0.6"/>
+  <circle cx="716" cy="200" r="30" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+  <text x="653" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">не змінюється</text>
+  <text x="653" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">це вибірковість</text>
+
+  <line x1="60" y1="368" x2="740" y2="368" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">Так працює правило Гебба: що активне разом — те й зв'язується міцніше.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b9a4ff"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дві частини метапізнання</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">що я знаю про навчання — і як я ним керую</text>
+
+  <rect x="40" y="96" width="330" height="270" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="205" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Метакогнітивні знання</text>
+  <rect x="62" y="148" width="286" height="58" rx="10" fill="#0a1222" stroke="#26395c" stroke-width="2"/>
+  <text x="80" y="172" font-size="16" font-weight="700" fill="#8fb3ff">Про себе</text>
+  <text x="80" y="194" font-size="15" fill="#e8eef9">«Дати я забуваю швидко»</text>
+  <rect x="62" y="216" width="286" height="58" rx="10" fill="#0a1222" stroke="#26395c" stroke-width="2"/>
+  <text x="80" y="240" font-size="16" font-weight="700" fill="#8fb3ff">Про завдання</text>
+  <text x="80" y="262" font-size="15" fill="#e8eef9">«Тест вимагає пригадати»</text>
+  <rect x="62" y="284" width="286" height="58" rx="10" fill="#0a1222" stroke="#26395c" stroke-width="2"/>
+  <text x="80" y="308" font-size="16" font-weight="700" fill="#8fb3ff">Про стратегії</text>
+  <text x="80" y="330" font-size="15" fill="#e8eef9">«Самоперевірка діє краще»</text>
+
+  <rect x="430" y="96" width="330" height="270" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="595" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Метакогнітивна регуляція</text>
+  <circle cx="595" cy="172" r="30" fill="#0a1222" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="595" y="178" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">План</text>
+  <circle cx="510" cy="300" r="34" fill="#0a1222" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="510" y="306" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Оцінка</text>
+  <circle cx="676" cy="300" r="50" fill="#0a1222" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="676" y="306" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Моніторинг</text>
+  <line x1="614" y1="196" x2="648" y2="254" stroke="#b9a4ff" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="624" y1="304" x2="550" y2="304" stroke="#b9a4ff" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="526" y1="268" x2="576" y2="198" stroke="#b9a4ff" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="595" y="242" font-size="15" fill="#9fb0cc" text-anchor="middle">цикл</text>
+
+  <line x1="40" y1="388" x2="760" y2="388" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="416" font-size="15" fill="#9fb0cc" text-anchor="middle">Знання підказують, яку стратегію обрати; регуляція перевіряє, чи вона працює.</text>
+</svg>

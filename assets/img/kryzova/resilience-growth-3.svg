@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чи справжнє відчуте зростання?</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">схема проспективного дослідження Фрейзер і колег (2009)</text>
+
+  <rect x="40" y="100" width="190" height="80" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="135" y="134" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">1-ше вимірювання</text>
+  <text x="135" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">до події</text>
+  <line x1="236" y1="140" x2="286" y2="140" stroke="#9fb0cc" stroke-width="2"/>
+  <polygon points="298,140 284,132 284,148" fill="#9fb0cc"/>
+  <rect x="305" y="100" width="190" height="80" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="134" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Тяжка подія</text>
+  <text x="400" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">у 122 студентів</text>
+  <line x1="501" y1="140" x2="551" y2="140" stroke="#9fb0cc" stroke-width="2"/>
+  <polygon points="563,140 549,132 549,148" fill="#9fb0cc"/>
+  <rect x="570" y="100" width="190" height="80" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="665" y="134" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">2-ге вимірювання</text>
+  <text x="665" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">через 2 місяці</text>
+
+  <rect x="40" y="210" width="350" height="124" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="240" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Реальна зміна</text>
+  <text x="215" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">різниця між двома</text>
+  <text x="215" y="288" font-size="15" fill="#e8eef9" text-anchor="middle">вимірюваннями</text>
+  <text x="215" y="316" font-size="15" fill="#7fd1c7" text-anchor="middle">іде разом з меншим дистресом</text>
+
+  <rect x="410" y="210" width="350" height="124" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="585" y="240" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Відчуте зростання</text>
+  <text x="585" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">бали PTGI:</text>
+  <text x="585" y="288" font-size="15" fill="#e8eef9" text-anchor="middle">«наскільки я змінився»</text>
+  <text x="585" y="316" font-size="15" fill="#ffc98b" text-anchor="middle">іде разом з більшим дистресом</text>
+
+  <rect x="40" y="352" width="720" height="48" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="382" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Висновок: відчуте і реальне зростання майже не пов'язані</text>
+  <text x="400" y="434" font-size="15" fill="#9fb0cc" text-anchor="middle">Самозвіт заднім числом не замінює вимірювань «до» і «після».</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Нейропсихологічне обстеження</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">п'ять кроків — від документів до рекомендацій</text>
+
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <circle cx="104" cy="108" r="15" fill="#8fb3ff"/><text x="104" y="113" font-weight="700" fill="#0a1222">1</text>
+    <rect x="36" y="130" width="136" height="150" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+    <text x="104" y="162" font-size="17" font-weight="700">Документи</text>
+    <text x="104" y="196">історія,</text>
+    <text x="104" y="218">ліки, знімки</text>
+
+    <circle cx="252" cy="108" r="15" fill="#b9a4ff"/><text x="252" y="113" font-weight="700" fill="#0a1222">2</text>
+    <rect x="184" y="130" width="136" height="150" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+    <text x="252" y="162" font-size="17" font-weight="700">Розмова</text>
+    <text x="252" y="196">1–2 години,</text>
+    <text x="252" y="218">спостереження</text>
+    <text x="252" y="240">і родичі</text>
+
+    <circle cx="400" cy="108" r="15" fill="#7fd1c7"/><text x="400" y="113" font-weight="700" fill="#0a1222">3</text>
+    <rect x="332" y="130" width="136" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+    <text x="400" y="162" font-size="17" font-weight="700">Тести</text>
+    <text x="400" y="196">пам'ять, мова,</text>
+    <text x="400" y="218">увага, план,</text>
+    <text x="400" y="240">настрій</text>
+
+    <circle cx="548" cy="108" r="15" fill="#ffc98b"/><text x="548" y="113" font-weight="700" fill="#0a1222">4</text>
+    <rect x="480" y="130" width="136" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+    <text x="548" y="162" font-size="17" font-weight="700">Норми</text>
+    <text x="548" y="196">вік, освіта;</text>
+    <text x="548" y="218">рівень до</text>
+    <text x="548" y="240">хвороби</text>
+
+    <circle cx="696" cy="108" r="15" fill="#f5a3b8"/><text x="696" y="113" font-weight="700" fill="#0a1222">5</text>
+    <rect x="628" y="130" width="136" height="150" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+    <text x="696" y="162" font-size="17" font-weight="700">Висновок</text>
+    <text x="696" y="196">пояснення,</text>
+    <text x="696" y="218">рекомендації</text>
+  </g>
+
+  <rect x="36" y="302" width="356" height="64" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="214" y="330" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Знімок (КТ, МРТ)</text>
+  <text x="214" y="352" font-size="15" fill="#e8eef9" text-anchor="middle">показує будову мозку</text>
+  <rect x="408" y="302" width="356" height="64" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="586" y="330" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Тести</text>
+  <text x="586" y="352" font-size="15" fill="#e8eef9" text-anchor="middle">показують, як людина думає і діє</text>
+
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">А тести достовірності перевіряють, чи людина справді старалася.</text>
+</svg>

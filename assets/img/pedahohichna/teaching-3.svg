@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">«Пігмаліон у класі» зблизька</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">наскільки «обрані» учні випередили інших у прирості IQ за рік</text>
+
+  <line x1="60" y1="300" x2="515" y2="300" stroke="#9fb0cc" stroke-width="2"/>
+  <rect x="80" y="120" width="70" height="180" rx="6" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="115" y="110" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">≈15</text>
+  <rect x="170" y="180" width="70" height="120" rx="6" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="205" y="170" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">≈10</text>
+  <text x="295" y="290" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">≈0</text>
+  <text x="385" y="290" font-size="15" fill="#9fb0cc" text-anchor="middle">незначуще</text>
+  <text x="480" y="290" font-size="15" fill="#9fb0cc" text-anchor="middle">нижче</text>
+
+  <line x1="70" y1="252" x2="510" y2="252" stroke="#7fd1c7" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="250" y="242" font-size="15" fill="#7fd1c7">середнє ≈ 4 бали</text>
+
+  <text x="115" y="325" font-size="15" fill="#e8eef9" text-anchor="middle">1 клас</text>
+  <text x="205" y="325" font-size="15" fill="#e8eef9" text-anchor="middle">2 клас</text>
+  <text x="295" y="325" font-size="15" fill="#e8eef9" text-anchor="middle">3 клас</text>
+  <text x="385" y="325" font-size="15" fill="#e8eef9" text-anchor="middle">4 клас</text>
+  <text x="480" y="325" font-size="15" fill="#e8eef9" text-anchor="middle">5–6 класи</text>
+
+  <rect x="545" y="100" width="225" height="245" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="657" y="130" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Що з'ясувалося</text>
+  <text x="563" y="164" font-size="15" fill="#e8eef9">• бали поза нормами</text>
+  <text x="563" y="186" font-size="15" fill="#e8eef9">  тесту (60–160)</text>
+  <text x="563" y="212" font-size="15" fill="#e8eef9">• без них різниця</text>
+  <text x="563" y="234" font-size="15" fill="#e8eef9">  зникала</text>
+  <text x="563" y="260" font-size="15" fill="#e8eef9">• у повтореннях ефект</text>
+  <text x="563" y="282" font-size="15" fill="#e8eef9">  лише в перші тижні</text>
+  <text x="563" y="304" font-size="15" fill="#e8eef9">  навчального року</text>
+
+  <text x="400" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">Обидві групи за рік виросли: «обрані» ≈ на 12 балів, інші ≈ на 8.</text>
+  <text x="400" y="410" font-size="15" fill="#9fb0cc" text-anchor="middle">За оглядом Jussim &amp; Harber (2005); числа приблизні.</text>
+</svg>

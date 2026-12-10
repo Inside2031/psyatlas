@@ -3,7 +3,7 @@
    each article lives in content/<section id>/<article id>.js. */
 window.PSY = window.PSY || {};
 /* Bump after editing articles so browsers reload them. */
-PSY.contentVersion = 9;
+PSY.contentVersion = 10;
 PSY.sections = [
   {
     id: "zagalna",
@@ -291,6 +291,158 @@ PSY.sections = [
         articles: [
           { id: "psychotherapy", title: "Психотерапія: які підходи працюють", icon: "chat" },
           { id: "biomedical", title: "Ліки та інші біологічні методи", icon: "plus" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "kryzova",
+    title: "Кризова психологія",
+    icon: "bell",
+    tagline: "Психологія у війні та кризах: нормальні реакції на ненормальні події, перша психологічна допомога, турбота про себе, травма, втрата, стійкість, діти, ветерани, переселенці і ті, хто допомагає.",
+    groups: [
+      {
+        id: "kr-osnovy",
+        title: "Основи",
+        icon: "compass",
+        about: "Що таке криза і як на неї реагують люди; стрес війни; як люди насправді поводяться під час катастроф.",
+        articles: [
+          { id: "crisis-intro", title: "Що таке криза і кризова психологія", icon: "compass" },
+          { id: "war-stress", title: "Стрес під час війни: що нормально", icon: "pulse" },
+          { id: "disaster-behavior", title: "Як люди поводяться під час катастроф", icon: "people" }
+        ]
+      },
+      {
+        id: "kr-dopomoga",
+        title: "Допомога собі та іншим",
+        icon: "hands",
+        about: "Перша психологічна допомога, турбота про себе в тривалій кризі і як не вигоріти тим, хто допомагає.",
+        articles: [
+          { id: "first-aid", title: "Перша психологічна допомога", icon: "hands" },
+          { id: "self-help", title: "Як подбати про себе в тривалій кризі", icon: "leaf" },
+          { id: "helpers", title: "Вигорання і вторинна травма в тих, хто допомагає", icon: "heart" }
+        ]
+      },
+      {
+        id: "kr-travma",
+        title: "Травма, втрата і відновлення",
+        icon: "drop",
+        about: "Травматичний досвід війни, втрата і горе в умовах невизначеності, стійкість і посттравматичне зростання.",
+        articles: [
+          { id: "trauma-war", title: "Травма війни: від реакції до розладу", icon: "bolt" },
+          { id: "grief-war", title: "Втрата і горе під час війни", icon: "drop" },
+          { id: "resilience-growth", title: "Стійкість і посттравматичне зростання", icon: "growth" }
+        ]
+      },
+      {
+        id: "kr-grupy",
+        title: "Особливі групи",
+        icon: "people",
+        about: "Діти, ветерани та їхні родини, вимушені переселенці: що відомо про їхній досвід і як їх підтримати.",
+        articles: [
+          { id: "children-war", title: "Діти і війна", icon: "baby" },
+          { id: "veterans", title: "Повернення з війни: ветерани та їхні родини", icon: "home" },
+          { id: "displaced", title: "Вимушене переселення", icon: "backpack" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "pedahohichna",
+    title: "Педагогічна психологія",
+    icon: "backpack",
+    tagline: "Як люди вчаться і як навчати: ефективні способи вчитися, пам'ять і навантаження, мотивація, роль учителя, оцінювання, клас як група, різні учні, навчання онлайн і міфи про мозок.",
+    groups: [
+      {
+        id: "pd-osnovy",
+        title: "Основи",
+        icon: "compass",
+        about: "Що вивчає педагогічна психологія і які поширені уявлення про навчання не витримують перевірки.",
+        articles: [
+          { id: "edu-intro", title: "Що вивчає педагогічна психологія", icon: "backpack" },
+          { id: "neuromyths", title: "Міфи про навчання і мозок", icon: "quest" }
+        ]
+      },
+      {
+        id: "pd-navchannya",
+        title: "Як люди вчаться",
+        icon: "brain",
+        about: "Способи вчитися, які мають найкращі докази; робоча пам'ять і навантаження; уміння стежити за власним навчанням; мотивація до навчання.",
+        articles: [
+          { id: "effective-learning", title: "Як вчитися ефективно", icon: "target" },
+          { id: "cognitive-load", title: "Робоча пам'ять і когнітивне навантаження", icon: "layers" },
+          { id: "metacognition", title: "Метапізнання: як керувати власним навчанням", icon: "eye" },
+          { id: "student-motivation", title: "Мотивація до навчання", icon: "rocket" }
+        ]
+      },
+      {
+        id: "pd-klas",
+        title: "Учитель і клас",
+        icon: "people",
+        about: "Що робить навчання ефективним, як оцінювати і давати зворотний зв'язок, клімат у класі і булінг.",
+        articles: [
+          { id: "teaching", title: "Що робить навчання ефективним: роль учителя", icon: "chat" },
+          { id: "assessment-feedback", title: "Оцінювання і зворотний зв'язок", icon: "check" },
+          { id: "classroom", title: "Клас як група: клімат, дисципліна, булінг", icon: "circles" }
+        ]
+      },
+      {
+        id: "pd-riznomanittya",
+        title: "Різні учні і нові умови",
+        icon: "puzzle",
+        about: "Обдарованість і труднощі навчання, інклюзія; навчання онлайн і цифрові технології.",
+        articles: [
+          { id: "learner-differences", title: "Обдаровані діти і труднощі навчання", icon: "puzzle" },
+          { id: "online-learning", title: "Навчання онлайн і цифрові технології", icon: "grid" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "psykhofiziolohiya",
+    title: "Психофізіологія",
+    icon: "neuron",
+    tagline: "Як тіло і мозок пов'язані з психікою: методи досліджень, нейромедіатори і гормони, гени, нейропластичність, біоритми, біль, зв'язок психіки й імунітету, ушкодження мозку.",
+    groups: [
+      {
+        id: "pf-osnovy",
+        title: "Основи",
+        icon: "microscope",
+        about: "Що вивчає психофізіологія і як вимірюють реакції тіла та роботу мозку.",
+        articles: [
+          { id: "psychophys-intro", title: "Що вивчає психофізіологія і як «зазирають» у мозок", icon: "microscope" }
+        ]
+      },
+      {
+        id: "pf-khimiya",
+        title: "Хімія і гени",
+        icon: "drop",
+        about: "Нейромедіатори і гормони докладно; що означає «успадковується» і що таке епігенетика.",
+        articles: [
+          { id: "neurotransmitters", title: "Нейромедіатори: дофамін, серотонін та інші", icon: "neuron" },
+          { id: "hormones", title: "Гормони і поведінка", icon: "drop" },
+          { id: "genes-behavior", title: "Гени, середовище і епігенетика", icon: "seed" }
+        ]
+      },
+      {
+        id: "pf-mozok",
+        title: "Мозок, що змінюється",
+        icon: "brain",
+        about: "Як мозок змінюється від досвіду і чи можна його натренувати; що відбувається, коли мозок ушкоджено.",
+        articles: [
+          { id: "plasticity", title: "Нейропластичність: чи можна натренувати мозок", icon: "growth" },
+          { id: "neuropsychology", title: "Коли мозок ушкоджено: нейропсихологія", icon: "puzzle" }
+        ]
+      },
+      {
+        id: "pf-tilo",
+        title: "Тіло і психіка",
+        icon: "pulse",
+        about: "Внутрішній годинник, біль, плацебо, зв'язок стресу, імунітету і здоров'я.",
+        articles: [
+          { id: "biorhythms", title: "Біоритми: внутрішній годинник", icon: "clock" },
+          { id: "pain", title: "Біль: як мозок його створює", icon: "bolt" },
+          { id: "mind-body", title: "Психіка, імунітет і здоров'я", icon: "heart" }
         ]
       }
     ]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Навіщо прощання і як зберегти його сенс</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">три значення похорону за МКЧХ</text>
+
+  <rect x="40" y="96" width="225" height="110" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="152" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Для людини</text>
+  <text x="152" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">прощання,</text>
+  <text x="152" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">визнати втрату</text>
+
+  <rect x="288" y="96" width="225" height="110" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Для родини</text>
+  <text x="400" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">визнання, що біль</text>
+  <text x="400" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">розділяють інші</text>
+
+  <rect x="536" y="96" width="225" height="110" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="648" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Для громади</text>
+  <text x="648" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">солідарність</text>
+  <text x="648" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">і пам'ять</text>
+
+  <line x1="400" y1="214" x2="400" y2="238" stroke="#9fb0cc" stroke-width="2"/>
+  <polygon points="400,250 392,234 408,234" fill="#9fb0cc"/>
+
+  <rect x="40" y="256" width="720" height="120" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="286" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Коли звичного похорону немає</text>
+  <text x="80" y="320" font-size="15" fill="#e8eef9">• власний ритуал удома</text>
+  <text x="80" y="350" font-size="15" fill="#e8eef9">• історії про людину</text>
+  <text x="430" y="320" font-size="15" fill="#e8eef9">• зустріч близьких, зокрема онлайн</text>
+  <text x="430" y="350" font-size="15" fill="#e8eef9">• пісні й фото, що нагадують</text>
+
+  <text x="400" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">За оглядом Баррела і Селман (2020): важить значущість прощання, а не масштаб.</text>
+</svg>

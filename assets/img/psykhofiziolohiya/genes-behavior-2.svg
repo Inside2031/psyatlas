@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як складається полігенна шкала</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">тисячі крихітних внесків — одна оцінка, яка дає лише ймовірність</text>
+
+  <rect x="30" y="95" width="330" height="230" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="195" y="126" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Тисячі варіантів ДНК</text>
+  <g fill="#8fb3ff">
+    <rect x="58" y="146" width="26" height="18" rx="4" fill-opacity="0.9"/><rect x="92" y="146" width="26" height="18" rx="4" fill-opacity="0.4"/><rect x="126" y="146" width="26" height="18" rx="4" fill-opacity="0.7"/><rect x="160" y="146" width="26" height="18" rx="4" fill-opacity="0.3"/><rect x="194" y="146" width="26" height="18" rx="4" fill-opacity="0.8"/><rect x="228" y="146" width="26" height="18" rx="4" fill-opacity="0.5"/><rect x="262" y="146" width="26" height="18" rx="4" fill-opacity="0.6"/><rect x="296" y="146" width="26" height="18" rx="4" fill-opacity="0.35"/>
+    <rect x="58" y="172" width="26" height="18" rx="4" fill-opacity="0.5"/><rect x="92" y="172" width="26" height="18" rx="4" fill-opacity="0.8"/><rect x="126" y="172" width="26" height="18" rx="4" fill-opacity="0.3"/><rect x="160" y="172" width="26" height="18" rx="4" fill-opacity="0.9"/><rect x="194" y="172" width="26" height="18" rx="4" fill-opacity="0.4"/><rect x="228" y="172" width="26" height="18" rx="4" fill-opacity="0.7"/><rect x="262" y="172" width="26" height="18" rx="4" fill-opacity="0.3"/><rect x="296" y="172" width="26" height="18" rx="4" fill-opacity="0.6"/>
+    <rect x="58" y="198" width="26" height="18" rx="4" fill-opacity="0.7"/><rect x="92" y="198" width="26" height="18" rx="4" fill-opacity="0.3"/><rect x="126" y="198" width="26" height="18" rx="4" fill-opacity="0.6"/><rect x="160" y="198" width="26" height="18" rx="4" fill-opacity="0.5"/><rect x="194" y="198" width="26" height="18" rx="4" fill-opacity="0.9"/><rect x="228" y="198" width="26" height="18" rx="4" fill-opacity="0.35"/><rect x="262" y="198" width="26" height="18" rx="4" fill-opacity="0.8"/><rect x="296" y="198" width="26" height="18" rx="4" fill-opacity="0.4"/>
+  </g>
+  <text x="195" y="248" font-size="15" fill="#e8eef9" text-anchor="middle">кожен дає крихітний внесок</text>
+  <text x="195" y="290" font-size="18" font-weight="700" fill="#8fb3ff" text-anchor="middle">Сума = шкала людини</text>
+
+  <line x1="368" y1="210" x2="402" y2="210" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="410" y="95" width="360" height="230" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="590" y="126" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Шкали багатьох людей</text>
+  <path d="M440,270 C500,268 530,250 560,190 C575,158 582,148 590,148 C598,148 605,158 620,190 C650,250 680,268 740,270 Z" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+  <line x1="440" y1="272" x2="740" y2="272" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="460" y="296" font-size="15" fill="#9fb0cc" text-anchor="middle">нижча</text>
+  <text x="590" y="296" font-size="15" fill="#9fb0cc" text-anchor="middle">середня</text>
+  <text x="720" y="296" font-size="15" fill="#9fb0cc" text-anchor="middle">вища</text>
+  <text x="590" y="316" font-size="15" fill="#e8eef9" text-anchor="middle">більшість людей — посередині</text>
+
+  <rect x="30" y="345" width="235" height="76" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="147" y="376" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Відносний ризик,</text>
+  <text x="147" y="400" font-size="15" fill="#e8eef9" text-anchor="middle">а не абсолютний</text>
+  <rect x="283" y="345" width="235" height="76" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="376" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Ймовірність,</text>
+  <text x="400" y="400" font-size="15" fill="#e8eef9" text-anchor="middle">а не доля і не причина</text>
+  <rect x="536" y="345" width="235" height="76" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="653" y="376" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Менш точна</text>
+  <text x="653" y="400" font-size="15" fill="#e8eef9" text-anchor="middle">для неєвропейських груп</text>
+</svg>

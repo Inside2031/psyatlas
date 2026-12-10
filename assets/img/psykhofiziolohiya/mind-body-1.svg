@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" marker420eight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Мозок і імунітет: розмова в обидва боки</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">спрощена схема шляхів, якими обмінюються сигналами дві системи</text>
+
+  <rect x="40" y="120" width="230" height="200" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="155" y="160" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Мозок</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="155" y="200">думки й емоції</text>
+    <text x="155" y="226">стрес</text>
+    <text x="155" y="252">навчання</text>
+    <text x="155" y="278">настрій і поведінка</text>
+  </g>
+
+  <rect x="530" y="120" width="230" height="200" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="645" y="160" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Імунна система</text>
+  <g font-size="15" fill="#e8eef9" text-anchor="middle">
+    <text x="645" y="200">лімфоцити</text>
+    <text x="645" y="226">запалення</text>
+    <text x="645" y="252">загоєння ран</text>
+    <text x="645" y="278">боротьба з вірусами</text>
+  </g>
+
+  <line x1="280" y1="175" x2="520" y2="175" stroke="#ffc98b" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="400" y="150" font-size="15" font-weight="700" fill="#ffc98b" text-anchor="middle">гормони стресу (кортизол)</text>
+  <text x="400" y="200" font-size="15" fill="#ffc98b" text-anchor="middle">нерви до імунних органів</text>
+
+  <line x1="520" y1="270" x2="280" y2="270" stroke="#f5a3b8" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="400" y="250" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="middle">цитокіни</text>
+  <text x="400" y="296" font-size="15" fill="#f5a3b8" text-anchor="middle">через блукаючий нерв і кров</text>
+
+  <line x1="60" y1="345" x2="740" y2="345" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="376" font-size="15" fill="#9fb0cc" text-anchor="middle">Униз: стрес може послаблювати імунну відповідь.</text>
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">Угору: запалення викликає втому, сонливість і пригнічений настрій.</text>
+</svg>

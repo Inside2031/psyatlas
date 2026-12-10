@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Десять технік навчання: що каже огляд</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">оцінки користі за Данлоскі та ін., 2013</text>
+
+  <rect x="40" y="96" width="230" height="300" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="155" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Висока</text>
+  <line x1="60" y1="144" x2="250" y2="144" stroke="#7fd1c7" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="155" y="180" font-size="16" fill="#e8eef9" text-anchor="middle">Самоперевірка</text>
+  <text x="155" y="214" font-size="16" fill="#e8eef9" text-anchor="middle">Розподілене</text>
+  <text x="155" y="236" font-size="16" fill="#e8eef9" text-anchor="middle">навчання</text>
+
+  <rect x="285" y="96" width="230" height="300" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Помірна</text>
+  <line x1="305" y1="144" x2="495" y2="144" stroke="#ffc98b" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="400" y="180" font-size="16" fill="#e8eef9" text-anchor="middle">Елаборативне</text>
+  <text x="400" y="202" font-size="16" fill="#e8eef9" text-anchor="middle">запитування</text>
+  <text x="400" y="236" font-size="16" fill="#e8eef9" text-anchor="middle">Самопояснення</text>
+  <text x="400" y="270" font-size="16" fill="#e8eef9" text-anchor="middle">Чергування</text>
+
+  <rect x="530" y="96" width="230" height="300" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="645" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Низька</text>
+  <line x1="550" y1="144" x2="740" y2="144" stroke="#f5a3b8" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="645" y="180" font-size="16" fill="#e8eef9" text-anchor="middle">Переказ-конспект</text>
+  <text x="645" y="214" font-size="16" fill="#e8eef9" text-anchor="middle">Підкреслювання ★</text>
+  <text x="645" y="248" font-size="16" fill="#e8eef9" text-anchor="middle">Мнемоніка</text>
+  <text x="645" y="270" font-size="16" fill="#e8eef9" text-anchor="middle">ключових слів</text>
+  <text x="645" y="304" font-size="16" fill="#e8eef9" text-anchor="middle">Уявні образи</text>
+  <text x="645" y="338" font-size="16" fill="#e8eef9" text-anchor="middle">Перечитування ★</text>
+
+  <text x="400" y="430" font-size="15" fill="#9fb0cc" text-anchor="middle">★ — способи, якими студенти користуються найчастіше</text>
+</svg>

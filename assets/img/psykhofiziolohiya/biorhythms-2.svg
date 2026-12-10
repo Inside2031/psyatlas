@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" marker420eight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Хронотип протягом життя</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">схема за даними майже 300 000 анкет Мюнхенського опитувальника хронотипу</text>
+
+  <line x1="90" y1="340" x2="750" y2="340" stroke="#26395c" stroke-width="2"/>
+  <line x1="90" y1="110" x2="90" y2="340" stroke="#26395c" stroke-width="2"/>
+  <text x="24" y="140" font-size="15" fill="#9fb0cc">пізніше</text>
+  <text x="24" y="325" font-size="15" fill="#9fb0cc">раніше</text>
+
+  <path d="M131 300 C 175 298, 205 245, 252 140 C 292 160, 335 188, 415 225 S 600 288, 740 305" fill="none" stroke="#7fd1c7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="252" cy="140" r="8" fill="#ffc98b" stroke="#0a1222" stroke-width="2"/>
+  <text x="272" y="124" font-size="16" font-weight="700" fill="#ffc98b">найпізніший ≈ 20 років</text>
+  <text x="470" y="205" font-size="15" fill="#e8eef9">з віком — дедалі раніше</text>
+  <text x="112" y="270" font-size="15" fill="#e8eef9">діти</text>
+  <text x="140" y="185" font-size="15" fill="#e8eef9">підлітки</text>
+
+  <g font-size="15" fill="#9fb0cc" text-anchor="middle">
+    <text x="171" y="362">10</text>
+    <text x="252" y="362">20</text>
+    <text x="415" y="362">40</text>
+    <text x="578" y="362">60</text>
+    <text x="740" y="362">80</text>
+  </g>
+  <text x="420" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">вік, роки (форма кривої умовна, без точних значень)</text>
+</svg>

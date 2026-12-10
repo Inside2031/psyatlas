@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Таксисти Лондона: дві схеми досліджень</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як відрізнити наслідок навчання від відбору</text>
+
+  <rect x="30" y="92" width="355" height="330" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="207" y="122" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Поперечне (2000)</text>
+  <text x="207" y="146" font-size="15" fill="#9fb0cc" text-anchor="middle">один замір</text>
+  <circle cx="120" cy="190" r="14" fill="#ffc98b" fill-opacity="0.7"/>
+  <rect x="104" y="207" width="32" height="34" rx="12" fill="#ffc98b" fill-opacity="0.7"/>
+  <text x="120" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">16 таксистів</text>
+  <circle cx="294" cy="190" r="14" fill="#9fb0cc" fill-opacity="0.6"/>
+  <rect x="278" y="207" width="32" height="34" rx="12" fill="#9fb0cc" fill-opacity="0.6"/>
+  <text x="294" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">не таксисти</text>
+  <text x="207" y="306" font-size="15" fill="#e8eef9" text-anchor="middle">у таксистів більший задній</text>
+  <text x="207" y="328" font-size="15" fill="#e8eef9" text-anchor="middle">гіпокамп</text>
+  <text x="207" y="386" font-size="16" font-weight="700" fill="#ffc98b" text-anchor="middle">Причина чи відбір?</text>
+
+  <rect x="415" y="92" width="355" height="330" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="592" y="122" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Лонгітюдне (2011)</text>
+  <text x="592" y="146" font-size="15" fill="#9fb0cc" text-anchor="middle">ті самі люди двічі</text>
+  <text x="470" y="182" font-size="15" fill="#e8eef9" text-anchor="middle">старт</text>
+  <line x1="500" y1="177" x2="640" y2="177" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="700" y="182" font-size="15" fill="#e8eef9" text-anchor="middle">3–4 роки</text>
+  <rect x="435" y="200" width="315" height="40" rx="10" fill="#7fd1c7" fill-opacity="0.3"/>
+  <text x="450" y="226" font-size="15" fill="#e8eef9">склали іспит (39)</text>
+  <text x="735" y="226" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="end">↑ гіпокамп</text>
+  <rect x="435" y="248" width="315" height="40" rx="10" fill="#9fb0cc" fill-opacity="0.15"/>
+  <text x="450" y="274" font-size="15" fill="#e8eef9">не склали</text>
+  <text x="735" y="274" font-size="15" fill="#9fb0cc" text-anchor="end">без змін</text>
+  <rect x="435" y="296" width="315" height="40" rx="10" fill="#9fb0cc" fill-opacity="0.15"/>
+  <text x="450" y="322" font-size="15" fill="#e8eef9">контрольна група</text>
+  <text x="735" y="322" font-size="15" fill="#9fb0cc" text-anchor="end">без змін</text>
+  <text x="592" y="386" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="middle">Зміни — під час навчання</text>
+</svg>

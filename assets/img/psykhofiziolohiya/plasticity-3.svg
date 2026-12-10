@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що дає «тренування мозку»</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">чим далі від тренованого завдання, тим слабші докази</text>
+
+  <circle cx="250" cy="270" r="170" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="250" cy="270" r="112" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="250" cy="270" r="56" fill="#7fd1c7" fill-opacity="0.3" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="250" y="266" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Треноване</text>
+  <text x="250" y="286" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">завдання</text>
+  <text x="250" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">Схожі завдання</text>
+  <text x="250" y="132" font-size="15" fill="#e8eef9" text-anchor="middle">Далекі завдання</text>
+  <text x="250" y="152" font-size="15" fill="#e8eef9" text-anchor="middle">і повсякдення</text>
+
+  <rect x="460" y="100" width="310" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="480" y="130" font-size="16" font-weight="700" fill="#e8eef9">Треноване завдання</text>
+  <text x="480" y="156" font-size="15" fill="#e8eef9">бали в грі ростуть</text>
+  <text x="480" y="180" font-size="15" fill="#7fd1c7">докази сильні</text>
+
+  <rect x="460" y="210" width="310" height="96" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="480" y="240" font-size="16" font-weight="700" fill="#e8eef9">Близьке перенесення</text>
+  <text x="480" y="266" font-size="15" fill="#e8eef9">дуже схожі тести</text>
+  <text x="480" y="290" font-size="15" fill="#ffc98b">доказів менше</text>
+
+  <rect x="460" y="320" width="310" height="110" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="480" y="350" font-size="16" font-weight="700" fill="#e8eef9">Далеке перенесення</text>
+  <text x="480" y="376" font-size="15" fill="#e8eef9">робота, навчання, побут</text>
+  <text x="480" y="400" font-size="15" fill="#f5a3b8">доказів мало —</text>
+  <text x="480" y="420" font-size="15" fill="#f5a3b8">а саме його обіцяє реклама</text>
+</svg>

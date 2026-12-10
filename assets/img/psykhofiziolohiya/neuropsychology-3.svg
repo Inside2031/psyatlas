@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Чинники ризику деменції, на які можна вплинути</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">частка випадків у світі, пов'язана з чинником (комісія The Lancet, 2024)</text>
+
+  <g font-size="16" fill="#e8eef9" text-anchor="end">
+    <text x="245" y="122">Втрата слуху</text>
+    <text x="245" y="172">Високий холестерин</text>
+    <text x="245" y="222">Низька освіта</text>
+    <text x="245" y="272">Соціальна ізоляція</text>
+    <text x="245" y="322">Втрата зору</text>
+  </g>
+  <line x1="260" y1="92" x2="260" y2="338" stroke="#26395c" stroke-width="2"/>
+  <g fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2">
+    <rect x="260" y="102" width="399" height="28" rx="6"/>
+    <rect x="260" y="152" width="399" height="28" rx="6"/>
+    <rect x="260" y="202" width="285" height="28" rx="6"/>
+    <rect x="260" y="252" width="285" height="28" rx="6"/>
+    <rect x="260" y="302" width="114" height="28" rx="6"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#e8eef9">
+    <text x="671" y="122">7%</text><text x="671" y="172">7%</text><text x="557" y="222">5%</text><text x="557" y="272">5%</text><text x="386" y="322">2%</text>
+  </g>
+  <text x="400" y="368" font-size="15" fill="#e8eef9" text-anchor="middle">Разом 14 чинників пов'язані майже з половиною випадків деменції.</text>
+  <text x="400" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">Це оцінка для населення, а не прогноз для конкретної людини.</text>
+</svg>

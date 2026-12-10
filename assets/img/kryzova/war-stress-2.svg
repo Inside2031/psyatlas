@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Реакція чи розлад: роль часу</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як МКХ-11 і DSM-5 описують стан після травматичної події</text>
+
+  <rect x="60" y="100" width="160" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="140" y="134" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Гостра реакція</text>
+  <text x="140" y="164" font-size="15" fill="#7fd1c7" text-anchor="middle">МКХ-11:</text>
+  <text x="140" y="188" font-size="15" fill="#e8eef9" text-anchor="middle">не розлад,</text>
+  <text x="140" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">минає швидко</text>
+
+  <rect x="232" y="100" width="248" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="356" y="134" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Гострий стресовий розлад</text>
+  <text x="356" y="164" font-size="15" fill="#ffc98b" text-anchor="middle">DSM-5:</text>
+  <text x="356" y="188" font-size="15" fill="#e8eef9" text-anchor="middle">щонайменше 9 із 14 симптомів</text>
+  <text x="356" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">від 3 днів до місяця</text>
+
+  <rect x="492" y="100" width="248" height="150" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="616" y="134" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Понад місяць</text>
+  <text x="616" y="164" font-size="15" fill="#f5a3b8" text-anchor="middle">якщо симптоми тримаються:</text>
+  <text x="616" y="188" font-size="15" fill="#e8eef9" text-anchor="middle">фахівець оцінює ПТСР</text>
+  <text x="616" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">та інші стани</text>
+
+  <line x1="60" y1="290" x2="745" y2="290" stroke="#8fb3ff" stroke-width="3" marker-end="url(#ar)"/>
+  <circle cx="60" cy="290" r="7" fill="#8fb3ff"/>
+  <circle cx="226" cy="290" r="7" fill="#8fb3ff"/>
+  <circle cx="486" cy="290" r="7" fill="#8fb3ff"/>
+  <text x="60" y="318" font-size="15" fill="#e8eef9" text-anchor="middle">подія</text>
+  <text x="226" y="318" font-size="15" fill="#e8eef9" text-anchor="middle">3 дні</text>
+  <text x="486" y="318" font-size="15" fill="#e8eef9" text-anchor="middle">1 місяць</text>
+  <text x="740" y="318" font-size="15" fill="#e8eef9" text-anchor="end">час</text>
+  <text x="400" y="356" font-size="15" fill="#9fb0cc" text-anchor="middle">У перші дні — підтримка і спостереження; у більшості людей реакції слабшають.</text>
+  <text x="400" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">Діагноз ставить лише фахівець.</text>
+</svg>

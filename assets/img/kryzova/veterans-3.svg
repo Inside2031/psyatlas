@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чому військові не звертаються по допомогу</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">частка тих, хто погодився з твердженням (Велика Британія, 2011)</text>
+<text x="40" y="120" font-size="15" fill="#e8eef9">Підрозділ менше довірятиме</text>
+<rect x="320" y="102" width="285" height="26" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="615.48" y="121" font-size="15" font-weight="700" fill="#e8eef9">73,2 %</text>
+<text x="40" y="166" font-size="15" fill="#e8eef9">Командири ставитимуться інакше</text>
+<rect x="320" y="148" width="278" height="26" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="608.0699999999999" y="167" font-size="15" font-weight="700" fill="#e8eef9">71,3 %</text>
+<text x="40" y="212" font-size="15" fill="#e8eef9">Зашкодить кар'єрі</text>
+<rect x="320" y="194" width="184" height="26" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="514.47" y="213" font-size="15" font-weight="700" fill="#e8eef9">47,3 %</text>
+<text x="40" y="258" font-size="15" fill="#e8eef9">Вважатимуть слабким</text>
+<rect x="320" y="240" width="160" height="26" rx="6" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="489.9" y="259" font-size="15" font-weight="700" fill="#e8eef9">41,0 %</text>
+<text x="40" y="304" font-size="15" fill="#e8eef9">Важко записатися на прийом</text>
+<rect x="320" y="286" width="112" height="26" rx="6" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<text x="442.32" y="305" font-size="15" font-weight="700" fill="#e8eef9">28,8 %</text>
+<text x="40" y="350" font-size="15" fill="#e8eef9">Психологічна допомога не діє</text>
+<rect x="320" y="332" width="14" height="26" rx="6" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="344.04" y="351" font-size="15" font-weight="700" fill="#e8eef9">3,6 %</text>
+<rect x="40" y="375" width="16" height="16" rx="4" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="64" y="388" font-size="15" fill="#9fb0cc">страх осуду</text>
+<rect x="230" y="375" width="16" height="16" rx="4" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<text x="254" y="388" font-size="15" fill="#9fb0cc">практичні</text>
+<rect x="400" y="375" width="16" height="16" rx="4" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="424" y="388" font-size="15" fill="#9fb0cc">зневіра в лікуванні</text>
+<text x="40" y="418" font-size="15" fill="#9fb0cc">821 учасник: військові й ветерани Збройних сил Великої Британії</text>
+</svg>

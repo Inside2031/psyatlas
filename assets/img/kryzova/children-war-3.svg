@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Розмова з дитиною про війну: п'ять кроків</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">за порадами ЮНІСЕФ і NCTSN</text>
+<rect x="40" y="100" width="136" height="150" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="108" cy="132" r="16" fill="#7fd1c7" fill-opacity="0.35"/>
+<text x="108" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1</text>
+<text x="108" y="180" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Запитати</text>
+<text x="108" y="208" font-size="15" fill="#9fb0cc" text-anchor="middle">що ти знаєш?</text>
+<text x="108" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">що відчуваєш?</text>
+<line x1="177" y1="175" x2="187" y2="175" stroke="#9fb0cc" stroke-width="2"/>
+<polygon points="187,175 178.9,178.9 178.9,171.1" fill="#9fb0cc"/>
+<rect x="188" y="100" width="136" height="150" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="256" cy="132" r="16" fill="#8fb3ff" fill-opacity="0.35"/>
+<text x="256" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2</text>
+<text x="256" y="180" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Вислухати</text>
+<text x="256" y="208" font-size="15" fill="#9fb0cc" text-anchor="middle">не відкидати</text>
+<text x="256" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">почуття</text>
+<line x1="325" y1="175" x2="335" y2="175" stroke="#9fb0cc" stroke-width="2"/>
+<polygon points="335,175 326.9,178.9 326.9,171.1" fill="#9fb0cc"/>
+<rect x="336" y="100" width="136" height="150" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="404" cy="132" r="16" fill="#b9a4ff" fill-opacity="0.35"/>
+<text x="404" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3</text>
+<text x="404" y="180" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Пояснити</text>
+<text x="404" y="208" font-size="15" fill="#9fb0cc" text-anchor="middle">просто, чесно,</text>
+<text x="404" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">за віком</text>
+<line x1="473" y1="175" x2="483" y2="175" stroke="#9fb0cc" stroke-width="2"/>
+<polygon points="483,175 474.9,178.9 474.9,171.1" fill="#9fb0cc"/>
+<rect x="484" y="100" width="136" height="150" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<circle cx="552" cy="132" r="16" fill="#ffc98b" fill-opacity="0.35"/>
+<text x="552" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">4</text>
+<text x="552" y="180" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Заспокоїти</text>
+<text x="552" y="208" font-size="15" fill="#9fb0cc" text-anchor="middle">«ти в безпеці,</text>
+<text x="552" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">я поруч»</text>
+<line x1="621" y1="175" x2="631" y2="175" stroke="#9fb0cc" stroke-width="2"/>
+<polygon points="631,175 622.9,178.9 622.9,171.1" fill="#9fb0cc"/>
+<rect x="632" y="100" width="136" height="150" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<circle cx="700" cy="132" r="16" fill="#f5a3b8" fill-opacity="0.35"/>
+<text x="700" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">5</text>
+<text x="700" y="180" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Повертатися</text>
+<text x="700" y="208" font-size="15" fill="#9fb0cc" text-anchor="middle">до розмови</text>
+<text x="700" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">знову і знову</text>
+<rect x="40" y="278" width="352" height="132" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="60" y="308" font-size="17" font-weight="700" fill="#7fd1c7">Допомагає</text>
+<text x="60" y="336" font-size="15" fill="#e8eef9">• малювання, гра, історії</text>
+<text x="60" y="360" font-size="15" fill="#e8eef9">• «дихання животиком» 5 × 5 секунд</text>
+<text x="60" y="384" font-size="15" fill="#e8eef9">• розповіді про тих, хто допомагає</text>
+<rect x="408" y="278" width="352" height="132" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="428" y="308" font-size="17" font-weight="700" fill="#f5a3b8">Не варто</text>
+<text x="428" y="336" font-size="15" fill="#e8eef9">• змушувати розповідати про пережите</text>
+<text x="428" y="360" font-size="15" fill="#e8eef9">• показувати новини дошкільнятам</text>
+<text x="428" y="384" font-size="15" fill="#e8eef9">• ділитися всіма своїми страхами</text>
+</svg>

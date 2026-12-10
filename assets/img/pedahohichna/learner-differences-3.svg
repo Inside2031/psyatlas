@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Дислексія: що показали дослідження</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">метааналіз 22 рандомізованих досліджень (2014) і заява педіатрів (2009)</text>
+
+  <rect x="40" y="100" width="340" height="240" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="210" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Доведена користь</text>
+  <text x="210" y="160" font-size="15" fill="#7fd1c7" text-anchor="middle">малий, але надійний ефект</text>
+  <text x="62" y="200" font-size="17" font-weight="700" fill="#e8eef9">Фоніка</text>
+  <text x="62" y="226" font-size="15" fill="#e8eef9">звуки ↔ букви, злиття в слова</text>
+  <rect x="62" y="246" width="96" height="18" rx="4" fill="#7fd1c7"/>
+  <text x="170" y="261" font-size="15" fill="#e8eef9">читання ≈ 0,32</text>
+  <rect x="62" y="276" width="101" height="18" rx="4" fill="#7fd1c7"/>
+  <text x="175" y="291" font-size="15" fill="#e8eef9">правопис ≈ 0,34</text>
+  <text x="62" y="322" font-size="15" fill="#9fb0cc">величина ефекту, 0,2 = мала</text>
+
+  <rect x="420" y="100" width="340" height="240" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="590" y="134" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Без доведеної користі</text>
+  <text x="590" y="160" font-size="15" fill="#f5a3b8" text-anchor="middle">не рекомендують</text>
+  <text x="442" y="200" font-size="15" fill="#e8eef9">• кольорові лінзи і накладки</text>
+  <text x="456" y="222" font-size="15" fill="#9fb0cc">(переважно ефект плацебо)</text>
+  <text x="442" y="250" font-size="15" fill="#e8eef9">• вправи для очей, терапія зору</text>
+  <text x="442" y="278" font-size="15" fill="#e8eef9">• слухові тренування</text>
+  <text x="442" y="306" font-size="15" fill="#e8eef9">• ліки (пірацетам)</text>
+
+  <line x1="60" y1="366" x2="740" y2="366" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">Дислексія пов'язана з обробкою мови, а не із зором.</text>
+</svg>

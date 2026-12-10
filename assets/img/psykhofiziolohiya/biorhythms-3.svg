@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" marker440eight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Соціальний джетлаг за тиждень</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">середина сну в будні — 4:00, у вихідні — 7:00</text>
+  <rect x="560" y="30" width="16" height="16" rx="4" fill="#8fb3ff" fill-opacity="0.5" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="584" y="44" font-size="15" fill="#e8eef9">будні</text>
+  <rect x="660" y="30" width="16" height="16" rx="4" fill="#7fd1c7" fill-opacity="0.5" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="684" y="44" font-size="15" fill="#e8eef9">вихідні</text>
+
+  <g font-size="15" fill="#e8eef9">
+    <text x="70" y="117">Пн</text><text x="70" y="149">Вт</text><text x="70" y="181">Ср</text><text x="70" y="213">Чт</text><text x="70" y="245">Пт</text><text x="70" y="277">Сб</text><text x="70" y="309">Нд</text>
+  </g>
+  <g fill="#8fb3ff" fill-opacity="0.45" stroke="#8fb3ff" stroke-width="2">
+    <rect x="262" y="99" width="225" height="24" rx="8"/>
+    <rect x="262" y="131" width="225" height="24" rx="8"/>
+    <rect x="262" y="163" width="225" height="24" rx="8"/>
+    <rect x="262" y="195" width="225" height="24" rx="8"/>
+    <rect x="262" y="227" width="225" height="24" rx="8"/>
+  </g>
+  <g fill="#7fd1c7" fill-opacity="0.45" stroke="#7fd1c7" stroke-width="2">
+    <rect x="337" y="259" width="300" height="24" rx="8"/>
+    <rect x="337" y="291" width="300" height="24" rx="8"/>
+  </g>
+  <g fill="#ffc98b">
+    <circle cx="375" cy="111" r="5"/><circle cx="375" cy="143" r="5"/><circle cx="375" cy="175" r="5"/><circle cx="375" cy="207" r="5"/><circle cx="375" cy="239" r="5"/>
+    <circle cx="487" cy="271" r="5"/><circle cx="487" cy="303" r="5"/>
+  </g>
+  <line x1="375" y1="92" x2="375" y2="380" stroke="#ffc98b" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="487" y1="92" x2="487" y2="380" stroke="#ffc98b" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <line x1="150" y1="334" x2="750" y2="334" stroke="#26395c" stroke-width="2"/>
+  <g font-size="15" fill="#9fb0cc" text-anchor="middle">
+    <text x="150" y="354">22:00</text><text x="225" y="354">0:00</text><text x="300" y="354">2:00</text><text x="375" y="354">4:00</text><text x="450" y="354">6:00</text><text x="525" y="354">8:00</text><text x="600" y="354">10:00</text><text x="675" y="354">12:00</text>
+  </g>
+  <line x1="380" y1="378" x2="482" y2="378" stroke="#e8eef9" stroke-width="2.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="431" y="408" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">соціальний джетлаг ≈ 3 години</text>
+</svg>

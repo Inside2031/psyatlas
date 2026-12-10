@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як нове стає знанням</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">вузьке горло робочої пам'яті і «блоки» з довготривалої</text>
+
+  <rect x="30" y="100" width="170" height="190" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="115" y="136" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Сенсорна</text>
+  <text x="115" y="160" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">пам'ять</text>
+  <text x="115" y="204" font-size="15" fill="#e8eef9" text-anchor="middle">зір, слух, дотик</text>
+  <text x="115" y="230" font-size="15" fill="#e8eef9" text-anchor="middle">лише мить</text>
+  <text x="115" y="268" font-size="15" fill="#8fb3ff" text-anchor="middle">відбір уваги</text>
+
+  <rect x="290" y="100" width="220" height="190" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="136" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Робоча пам'ять</text>
+  <text x="400" y="160" font-size="15" fill="#f5a3b8" text-anchor="middle">вузьке горло</text>
+  <circle cx="352" cy="200" r="13" fill="#f5a3b8" fill-opacity="0.5"/>
+  <circle cx="384" cy="200" r="13" fill="#f5a3b8" fill-opacity="0.5"/>
+  <circle cx="416" cy="200" r="13" fill="#f5a3b8" fill-opacity="0.5"/>
+  <circle cx="448" cy="200" r="13" fill="none" stroke="#f5a3b8" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="400" y="244" font-size="15" fill="#e8eef9" text-anchor="middle">3–5 нових одиниць</text>
+  <text x="400" y="268" font-size="15" fill="#e8eef9" text-anchor="middle">≈ 15–30 секунд</text>
+
+  <rect x="600" y="100" width="170" height="190" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="685" y="136" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Довготривала</text>
+  <text x="685" y="160" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">пам'ять</text>
+  <text x="685" y="204" font-size="15" fill="#e8eef9" text-anchor="middle">практично безмежна</text>
+  <text x="685" y="230" font-size="15" fill="#e8eef9" text-anchor="middle">знання як схеми</text>
+  <text x="685" y="268" font-size="15" fill="#7fd1c7" text-anchor="middle">шахові «блоки»</text>
+
+  <line x1="204" y1="195" x2="284" y2="195" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="245" y="183" font-size="15" fill="#9fb0cc" text-anchor="middle">увага</text>
+  <line x1="514" y1="195" x2="594" y2="195" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="555" y="183" font-size="15" fill="#9fb0cc" text-anchor="middle">вивчення</text>
+
+  <path d="M685,294 L685,328 L400,328 L400,298" fill="none" stroke="#7fd1c7" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="545" y="352" font-size="15" fill="#7fd1c7" text-anchor="middle">знайоме повертається одним блоком</text>
+
+  <line x1="40" y1="372" x2="760" y2="372" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">Обмеження робочої пам'яті стосуються нового, а не вже вивченого.</text>
+</svg>

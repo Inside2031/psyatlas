@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Від сигналу до дії</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">що робить людина між попередженням і евакуацією</text>
+  <rect x="40" y="110" width="156" height="100" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="118" y="150" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Сигнал</text>
+  <text x="118" y="180" font-size="15" fill="#9fb0cc" text-anchor="middle">сирена, SMS</text>
+  <rect x="222" y="110" width="156" height="100" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="300" y="150" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Перевірка</text>
+  <text x="300" y="180" font-size="15" fill="#9fb0cc" text-anchor="middle">шукає інформацію</text>
+  <rect x="404" y="110" width="156" height="100" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="482" y="150" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Свої</text>
+  <text x="482" y="180" font-size="15" fill="#9fb0cc" text-anchor="middle">дзвінки, збори</text>
+  <rect x="586" y="110" width="156" height="100" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="664" y="150" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Дія</text>
+  <text x="664" y="180" font-size="15" fill="#9fb0cc" text-anchor="middle">укриття, евакуація</text>
+  <path d="M199 160 L218 160" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M381 160 L400 160" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M563 160 L582 160" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="391" y="238" font-size="15" fill="#e8eef9" text-anchor="middle">«мілінг»: підтвердити, дізнатися більше, попередити інших</text>
+  <path d="M300 214 L300 226 L482 226 L482 214" fill="none" stroke="#9fb0cc" stroke-width="2"/>
+
+  <rect x="150" y="270" width="500" height="64" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="400" y="298" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Упередження нормальності</text>
+  <text x="400" y="320" font-size="15" fill="#9fb0cc" text-anchor="middle">«нас це не зачепить» — і людина зупиняється</text>
+
+  <line x1="60" y1="358" x2="740" y2="358" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="386" font-size="15" fill="#9fb0cc" text-anchor="middle">Конкретна інформація і план з рідними скорочують шлях від сигналу до дії.</text>
+</svg>

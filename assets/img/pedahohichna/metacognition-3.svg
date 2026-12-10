@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Калібрування: впевненість проти результату</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">процентилі: де людина насправді і де вона себе бачить</text>
+
+  <polygon points="110,370 110,100 380,100" fill="#f5a3b8" fill-opacity="0.18"/>
+  <polygon points="110,370 380,370 380,100" fill="#8fb3ff" fill-opacity="0.18"/>
+  <line x1="110" y1="370" x2="380" y2="370" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="110" y1="370" x2="110" y2="100" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="110" y1="370" x2="380" y2="100" stroke="#e8eef9" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="104" y="375" font-size="15" fill="#9fb0cc" text-anchor="end">0</text>
+  <text x="104" y="106" font-size="15" fill="#9fb0cc" text-anchor="end">100</text>
+  <text x="380" y="392" font-size="15" fill="#9fb0cc" text-anchor="middle">100</text>
+  <text x="245" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">реальний результат</text>
+  <text x="70" y="235" font-size="15" fill="#9fb0cc" text-anchor="middle" transform="rotate(-90 70 235)">самооцінка</text>
+  <text x="160" y="128" font-size="15" font-weight="700" fill="#f5a3b8">переоцінка</text>
+  <text x="270" y="350" font-size="15" font-weight="700" fill="#8fb3ff">недооцінка</text>
+
+  <line x1="142" y1="370" x2="142" y2="203" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="142" cy="370" r="6" fill="#ffc98b"/>
+  <circle cx="142" cy="203" r="8" fill="#ffc98b"/>
+  <text x="156" y="196" font-size="15" fill="#ffc98b">62-й</text>
+  <text x="150" y="360" font-size="15" fill="#ffc98b">12-й</text>
+
+  <rect x="430" y="100" width="330" height="270" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="450" y="132" font-size="18" font-weight="700" fill="#e8eef9">Найслабша чверть</text>
+  <text x="450" y="156" font-size="15" fill="#9fb0cc">Крюгер і Даннінг, 1999</text>
+  <text x="450" y="192" font-size="15" fill="#e8eef9">результат: 12-й процентиль</text>
+  <text x="450" y="216" font-size="15" fill="#e8eef9">самооцінка: 62-й процентиль</text>
+  <line x1="450" y1="238" x2="740" y2="238" stroke="#26395c" stroke-width="2"/>
+  <text x="450" y="266" font-size="15" fill="#e8eef9">Але частину розриву дають</text>
+  <text x="450" y="290" font-size="15" fill="#e8eef9">регресія до середнього, звичка</text>
+  <text x="450" y="314" font-size="15" fill="#e8eef9">вважати себе кращим за інших</text>
+  <text x="450" y="338" font-size="15" fill="#e8eef9">і межі шкали.</text>
+
+  <text x="590" y="414" font-size="15" fill="#9fb0cc" text-anchor="middle">діагональ — ідеальне калібрування</text>
+</svg>

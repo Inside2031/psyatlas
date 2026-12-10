@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+<rect width="800" height="460" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Шари захисту навколо дитини</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">що ближче до дитини, то сильніший вплив</text>
+<circle cx="240" cy="275" r="165" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="240" cy="275" r="122" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="240" cy="275" r="80" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="240" cy="275" r="40" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="240" y="281" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">дитина</text>
+<circle cx="240" cy="215" r="13" fill="#0a1222" stroke="#9fb0cc" stroke-width="1.5"/>
+<text x="240" y="220" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">2</text>
+<circle cx="240" cy="174" r="13" fill="#0a1222" stroke="#9fb0cc" stroke-width="1.5"/>
+<text x="240" y="179" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">3</text>
+<circle cx="240" cy="132" r="13" fill="#0a1222" stroke="#9fb0cc" stroke-width="1.5"/>
+<text x="240" y="137" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">4</text>
+<rect x="450" y="110" width="310" height="66" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="472" y="138" font-size="17" font-weight="700" fill="#e8eef9">1.  Дитина</text>
+<text x="472" y="162" font-size="15" fill="#9fb0cc">її стійкість, уміння заспокоїтися</text>
+<rect x="450" y="190" width="310" height="66" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="472" y="218" font-size="17" font-weight="700" fill="#e8eef9">2.  Спокійні дорослі</text>
+<text x="472" y="242" font-size="15" fill="#9fb0cc">безпека, режим, чесна розмова</text>
+<rect x="450" y="270" width="310" height="66" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="472" y="298" font-size="17" font-weight="700" fill="#e8eef9">3.  Школа, друзі, громада</text>
+<text x="472" y="322" font-size="15" fill="#9fb0cc">навчання, гра, однолітки</text>
+<rect x="450" y="350" width="310" height="66" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="472" y="378" font-size="17" font-weight="700" fill="#e8eef9">4.  Фахівці</text>
+<text x="472" y="402" font-size="15" fill="#9fb0cc">потрібні частині дітей</text>
+<text x="450" y="440" font-size="15" fill="#9fb0cc">Найсильніший захист — дорослий поруч</text>
+</svg>

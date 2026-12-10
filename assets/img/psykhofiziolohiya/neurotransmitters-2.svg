@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Помилка передбачення винагороди</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як реагує дофаміновий нейрон, за дослідами Вольфрама Шульца</text>
+  <rect x="40" y="96" width="225" height="260" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="152" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Більше, ніж чекали</text>
+  <text x="152" y="150" font-size="15" fill="#7fd1c7" text-anchor="middle">несподівано смачно</text>
+  <line x1="60" y1="230" x2="245" y2="230" stroke="#26395c" stroke-width="2"/>
+  <line x1="146" y1="172" x2="146" y2="276" stroke="#ffc98b" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M60 230 L140 230 L146 168 L152 230 L158 196 L164 230 L245 230" fill="none" stroke="#7fd1c7" stroke-width="3" stroke-linejoin="round"/>
+  <text x="146" y="296" font-size="15" fill="#ffc98b" text-anchor="middle">винагорода</text>
+  <text x="152" y="322" font-size="17" font-weight="700" fill="#7fd1c7" text-anchor="middle">помилка +</text>
+  <text x="152" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">нейрон активується</text>
+  <rect x="288" y="96" width="225" height="260" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Як і чекали</text>
+  <text x="400" y="150" font-size="15" fill="#8fb3ff" text-anchor="middle">усе передбачено</text>
+  <line x1="308" y1="230" x2="493" y2="230" stroke="#26395c" stroke-width="2"/>
+  <line x1="394" y1="172" x2="394" y2="276" stroke="#ffc98b" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M308 230 L493 230" fill="none" stroke="#8fb3ff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="394" y="296" font-size="15" fill="#ffc98b" text-anchor="middle">винагорода</text>
+  <text x="400" y="322" font-size="17" font-weight="700" fill="#8fb3ff" text-anchor="middle">помилка 0</text>
+  <text x="400" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">без змін</text>
+  <rect x="536" y="96" width="225" height="260" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="648" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Менше, ніж чекали</text>
+  <text x="648" y="150" font-size="15" fill="#f5a3b8" text-anchor="middle">розчарування</text>
+  <line x1="556" y1="230" x2="741" y2="230" stroke="#26395c" stroke-width="2"/>
+  <line x1="642" y1="172" x2="642" y2="276" stroke="#ffc98b" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M556 230 L640 230 L646 262 L700 262 L706 230 L741 230" fill="none" stroke="#f5a3b8" stroke-width="3" stroke-linejoin="round"/>
+  <text x="642" y="296" font-size="15" fill="#ffc98b" text-anchor="middle">винагорода</text>
+  <text x="648" y="322" font-size="17" font-weight="700" fill="#f5a3b8" text-anchor="middle">помилка −</text>
+  <text x="648" y="344" font-size="15" fill="#e8eef9" text-anchor="middle">активність падає</text>
+  <line x1="60" y1="376" x2="740" y2="376" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="402" font-size="15" fill="#9fb0cc" text-anchor="middle">Помилка передбачення = отримане − очікуване. Передбачене нічого нового не вчить.</text>
+</svg>

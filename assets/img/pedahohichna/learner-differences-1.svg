@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Трикільцева модель Рензуллі</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">обдарована поведінка виникає там, де кільця перетинаються</text>
+
+  <circle cx="335" cy="205" r="110" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="465" cy="205" r="110" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <circle cx="400" cy="318" r="110" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+
+  <text x="298" y="178" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Здібності</text>
+  <text x="298" y="200" font-size="15" fill="#8fb3ff" text-anchor="middle">вище</text>
+  <text x="298" y="220" font-size="15" fill="#8fb3ff" text-anchor="middle">середнього</text>
+
+  <text x="508" y="178" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Захопленість</text>
+  <text x="508" y="200" font-size="15" fill="#b9a4ff" text-anchor="middle">завданням</text>
+
+  <text x="400" y="375" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Творчість</text>
+  <text x="400" y="397" font-size="15" fill="#7fd1c7" text-anchor="middle">нові ідеї</text>
+
+  <circle cx="400" cy="244" r="9" fill="#ffc98b"/>
+  <line x1="409" y1="248" x2="596" y2="318" stroke="#ffc98b" stroke-width="2"/>
+
+  <rect x="24" y="110" width="180" height="104" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="40" y="140" font-size="15" fill="#e8eef9">Не рекордний IQ,</text>
+  <text x="40" y="164" font-size="15" fill="#e8eef9">а помітно вищі</text>
+  <text x="40" y="188" font-size="15" fill="#e8eef9">за середні здібності</text>
+
+  <rect x="596" y="110" width="180" height="104" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="612" y="140" font-size="15" fill="#e8eef9">Наполегливість,</text>
+  <text x="612" y="164" font-size="15" fill="#e8eef9">інтерес, готовність</text>
+  <text x="612" y="188" font-size="15" fill="#e8eef9">довго працювати</text>
+
+  <rect x="596" y="290" width="180" height="104" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="686" y="322" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Перетин:</text>
+  <text x="686" y="346" font-size="15" fill="#e8eef9" text-anchor="middle">обдарована</text>
+  <text x="686" y="368" font-size="15" fill="#e8eef9" text-anchor="middle">поведінка</text>
+
+  <text x="40" y="300" font-size="15" fill="#9fb0cc">Жодне кільце</text>
+  <text x="40" y="322" font-size="15" fill="#9fb0cc">окремо не «робить»</text>
+  <text x="40" y="344" font-size="15" fill="#9fb0cc">обдарованості —</text>
+  <text x="40" y="366" font-size="15" fill="#9fb0cc">важлива взаємодія</text>
+</svg>

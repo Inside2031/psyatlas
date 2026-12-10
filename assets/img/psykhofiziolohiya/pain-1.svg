@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" marker460eight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Від ноцицепції до болю</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">сигнал іде знизу вгору, а мозок регулює його згори</text>
+
+  <rect x="40" y="300" width="200" height="110" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="140" y="334" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Ноцицептори</text>
+  <text x="140" y="360" font-size="15" fill="#ffc98b" text-anchor="middle">жар, тиск, хімічне</text>
+  <text x="140" y="384" font-size="15" fill="#e8eef9" text-anchor="middle">подразнення</text>
+
+  <rect x="300" y="300" width="200" height="110" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="334" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Спинний мозок</text>
+  <text x="400" y="360" font-size="15" fill="#7fd1c7" text-anchor="middle">«ворота»: сигнал</text>
+  <text x="400" y="384" font-size="15" fill="#e8eef9" text-anchor="middle">сильніше чи слабше</text>
+
+  <rect x="300" y="110" width="440" height="140" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="520" y="142" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Мозок: таламус і кора</text>
+  <text x="520" y="172" font-size="15" fill="#e8eef9" text-anchor="middle">де і наскільки сильно</text>
+  <text x="520" y="198" font-size="15" fill="#e8eef9" text-anchor="middle">наскільки неприємно і загрозливо</text>
+  <text x="520" y="224" font-size="15" fill="#b9a4ff" text-anchor="middle">увага, очікування, досвід, значення</text>
+
+  <rect x="560" y="300" width="180" height="110" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="650" y="334" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Біль</text>
+  <text x="650" y="360" font-size="15" fill="#f5a3b8" text-anchor="middle">особистий</text>
+  <text x="650" y="384" font-size="15" fill="#e8eef9" text-anchor="middle">досвід</text>
+
+  <line x1="244" y1="355" x2="294" y2="355" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="370" y1="296" x2="370" y2="256" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+  <line x1="440" y1="256" x2="440" y2="296" stroke="#b9a4ff" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+  <line x1="650" y1="254" x2="650" y2="296" stroke="#9fb0cc" stroke-width="2.5" marker-end="url(#ar)"/>
+
+  <text x="40" y="150" font-size="15" fill="#9fb0cc">суцільні стрілки —</text>
+  <text x="40" y="172" font-size="15" fill="#9fb0cc">сигнал угору</text>
+  <text x="40" y="210" font-size="15" fill="#b9a4ff">пунктир — низхідна</text>
+  <text x="40" y="232" font-size="15" fill="#b9a4ff">модуляція згори</text>
+
+  <text x="400" y="440" font-size="15" fill="#9fb0cc" text-anchor="middle">Ноцицепція можлива без болю, а біль — без ноцицепції (IASP, 2020).</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Ефект розщеплення уваги</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">той самий розв'язок: знайти кут C у трикутнику</text>
+
+  <rect x="30" y="92" width="355" height="290" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="207" y="122" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Окремо: рисунок і текст</text>
+  <path d="M70,240 L230,240 L170,150 Z" fill="none" stroke="#e8eef9" stroke-width="2"/>
+  <text x="58" y="258" font-size="16" fill="#e8eef9">A</text>
+  <text x="232" y="258" font-size="16" fill="#e8eef9">B</text>
+  <text x="166" y="142" font-size="16" fill="#e8eef9">C</text>
+  <rect x="55" y="282" width="305" height="84" rx="10" fill="#0a1222" stroke="#26395c" stroke-width="2"/>
+  <text x="70" y="306" font-size="15" fill="#e8eef9">Кут A = 50°, кут B = 60°.</text>
+  <text x="70" y="328" font-size="15" fill="#e8eef9">Сума кутів трикутника 180°,</text>
+  <text x="70" y="350" font-size="15" fill="#e8eef9">тому C = 180° − 50° − 60° = 70°.</text>
+  <path d="M290,180 C340,200 340,260 300,282" fill="none" stroke="#f5a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M290,180 C250,175 245,170 240,168" fill="none" stroke="#f5a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="238" y="214" font-size="15" fill="#f5a3b8">очі туди-</text>
+  <text x="238" y="234" font-size="15" fill="#f5a3b8">сюди</text>
+
+  <rect x="415" y="92" width="355" height="290" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="592" y="122" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Разом: підписи на рисунку</text>
+  <path d="M460,300 L700,300 L610,170 Z" fill="none" stroke="#e8eef9" stroke-width="2"/>
+  <text x="448" y="320" font-size="16" fill="#e8eef9">A</text>
+  <text x="702" y="320" font-size="16" fill="#e8eef9">B</text>
+  <text x="604" y="160" font-size="16" fill="#e8eef9">C</text>
+  <text x="482" y="292" font-size="15" fill="#7fd1c7">50°</text>
+  <text x="648" y="292" font-size="15" fill="#7fd1c7">60°</text>
+  <text x="606" y="212" font-size="15" fill="#7fd1c7" text-anchor="middle">70°</text>
+  <text x="592" y="350" font-size="15" fill="#9fb0cc" text-anchor="middle">C = 180° − 50° − 60° = 70°</text>
+
+  <line x1="40" y1="400" x2="760" y2="400" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="426" font-size="15" fill="#9fb0cc" text-anchor="middle">Коли пояснення стоїть поруч із тим, що пояснює, не треба «склеювати» його подумки.</text>
+</svg>

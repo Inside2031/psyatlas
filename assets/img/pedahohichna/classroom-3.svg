@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Ролі учасників булінгу</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">булінг рідко відбувається лише між двома людьми</text>
+
+  <rect x="230" y="190" width="150" height="70" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="305" y="231" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Кривдник</text>
+  <rect x="420" y="190" width="150" height="70" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="495" y="231" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Жертва</text>
+  <line x1="382" y1="225" x2="416" y2="225" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="300" y="96" width="200" height="62" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="122" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Кривдник-жертва</text>
+  <text x="400" y="145" font-size="15" fill="#9fb0cc" text-anchor="middle">цькують і цькує сам</text>
+
+  <rect x="40" y="170" width="160" height="110" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="120" y="204" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Підкріплювачі</text>
+  <text x="120" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">сміються,</text>
+  <text x="120" y="252" font-size="15" fill="#9fb0cc" text-anchor="middle">підбадьорюють</text>
+
+  <rect x="600" y="170" width="160" height="110" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="680" y="204" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Захисники</text>
+  <text x="680" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">стають на бік</text>
+  <text x="680" y="252" font-size="15" fill="#9fb0cc" text-anchor="middle">жертви</text>
+
+  <rect x="230" y="300" width="340" height="66" rx="14" fill="#9fb0cc" fill-opacity="0.12" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="400" y="328" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Свідки</text>
+  <text x="400" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">бачать, але не втручаються</text>
+
+  <path d="M572 334 C 640 334, 680 320, 680 286" stroke="#7fd1c7" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+  <text x="400" y="404" font-size="15" fill="#e8eef9" text-anchor="middle">Програми на зразок KiVa намагаються перетворити свідків на захисників</text>
+  <text x="400" y="430" font-size="15" fill="#9fb0cc" text-anchor="middle">і позбавити кривдника схвалення групи</text>
+</svg>

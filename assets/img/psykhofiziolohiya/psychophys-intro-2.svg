@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Пастка скринінгу: 10 шпигунів серед 10 000 людей</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">тест, точніший за реальний поліграф; розрахунок Національної дослідницької ради США, 2003</text>
+  <rect x="40" y="100" width="350" height="270" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="215" y="132" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Ловити 80% шпигунів</text>
+  <text x="215" y="156" font-size="15" fill="#f5a3b8" text-anchor="middle">чутливий поріг</text>
+  <text x="60" y="206" font-size="30" font-weight="700" fill="#ffc98b">8</text>
+  <text x="150" y="204" font-size="15" fill="#e8eef9">шпигунів спіймано</text>
+  <text x="60" y="252" font-size="30" font-weight="700" fill="#f5a3b8">1598</text>
+  <text x="150" y="250" font-size="15" fill="#e8eef9">чесних названо брехунами</text>
+  <rect x="60" y="286" width="310" height="20" rx="4" fill="#f5a3b8" fill-opacity="0.45"/>
+  <rect x="60" y="286" width="5" height="20" fill="#ffc98b"/>
+  <text x="60" y="334" font-size="15" fill="#9fb0cc">серед 1606 «провалених» шпигунів лише 8</text>
+  <rect x="410" y="100" width="350" height="270" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="585" y="132" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Мінімум хибних тривог</text>
+  <text x="585" y="156" font-size="15" fill="#8fb3ff" text-anchor="middle">суворий поріг</text>
+  <text x="430" y="206" font-size="30" font-weight="700" fill="#ffc98b">2</text>
+  <text x="520" y="204" font-size="15" fill="#e8eef9">шпигуни спіймані</text>
+  <text x="430" y="252" font-size="30" font-weight="700" fill="#8fb3ff">39</text>
+  <text x="520" y="250" font-size="15" fill="#e8eef9">чесних названо брехунами</text>
+  <text x="430" y="298" font-size="30" font-weight="700" fill="#f5a3b8">8</text>
+  <text x="520" y="296" font-size="15" fill="#e8eef9">шпигунів пройшли тест</text>
+  <text x="430" y="342" font-size="15" fill="#9fb0cc">порушники здебільшого непомічені</text>
+  <line x1="60" y1="398" x2="740" y2="398" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="424" font-size="15" fill="#9fb0cc" text-anchor="middle">Коли шуканих людей дуже мало, хибних тривог стає більше, ніж влучань.</text>
+</svg>

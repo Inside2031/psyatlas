@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Ноутбук на лекції: експерименти 2013 року</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">тест на розуміння одразу після лекції, % правильних відповідей</text>
+
+  <rect x="30" y="92" width="360" height="348" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="210" y="124" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Експеримент 1</text>
+  <text x="210" y="148" font-size="15" fill="#8fb3ff" text-anchor="middle">конспект на ноутбуці</text>
+  <rect x="85" y="235" width="90" height="145" rx="6" fill="#7fd1c7" fill-opacity="0.5" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="130" y="225" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">66%</text>
+  <rect x="245" y="259" width="90" height="121" rx="6" fill="#f5a3b8" fill-opacity="0.5" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="290" y="249" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">55%</text>
+  <line x1="60" y1="380" x2="360" y2="380" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="130" y="402" font-size="15" fill="#e8eef9" text-anchor="middle">лише лекція</text>
+  <text x="290" y="402" font-size="15" fill="#e8eef9" text-anchor="middle">лекція +</text>
+  <text x="290" y="422" font-size="15" fill="#e8eef9" text-anchor="middle">сторонні сайти</text>
+
+  <rect x="410" y="92" width="360" height="348" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="590" y="124" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Експеримент 2</text>
+  <text x="590" y="148" font-size="15" fill="#b9a4ff" text-anchor="middle">конспект ручкою</text>
+  <rect x="465" y="219" width="90" height="161" rx="6" fill="#7fd1c7" fill-opacity="0.5" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="510" y="209" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">73%</text>
+  <rect x="625" y="257" width="90" height="123" rx="6" fill="#f5a3b8" fill-opacity="0.5" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="670" y="247" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">56%</text>
+  <line x1="440" y1="380" x2="740" y2="380" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="510" y="402" font-size="15" fill="#e8eef9" text-anchor="middle">чужих екранів</text>
+  <text x="510" y="422" font-size="15" fill="#e8eef9" text-anchor="middle">не видно</text>
+  <text x="670" y="402" font-size="15" fill="#e8eef9" text-anchor="middle">видно чужі</text>
+  <text x="670" y="422" font-size="15" fill="#e8eef9" text-anchor="middle">екрани</text>
+</svg>

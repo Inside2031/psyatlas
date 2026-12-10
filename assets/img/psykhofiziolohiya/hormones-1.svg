@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Три осі «гіпоталамус — гіпофіз — залоза»</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">команди йдуть згори вниз, гормони залоз повертаються і гальмують верхні ланки</text>
+  <rect x="300" y="92" width="200" height="50" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="123" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Гіпоталамус</text>
+  <rect x="300" y="190" width="200" height="50" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="221" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Гіпофіз</text>
+  <path d="M400 142 L400 186" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="414" y="170" font-size="15" fill="#9fb0cc">рилізинг-гормони</text>
+  <path d="M360 240 L170 296" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M400 240 L400 296" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M440 240 L630 296" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="232" y="262" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="end">АКТГ</text>
+  <text x="410" y="276" font-size="15" font-weight="700" fill="#7fd1c7">ТТГ</text>
+  <text x="568" y="262" font-size="15" font-weight="700" fill="#ffc98b">ЛГ, ФСГ</text>
+  <rect x="40" y="300" width="220" height="56" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="150" y="334" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Надниркові залози</text>
+  <text x="150" y="384" font-size="15" fill="#f5a3b8" text-anchor="middle">кортизол</text>
+  <rect x="290" y="300" width="220" height="56" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="334" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Щитоподібна залоза</text>
+  <text x="400" y="384" font-size="15" fill="#7fd1c7" text-anchor="middle">тиреоїдні гормони</text>
+  <rect x="540" y="300" width="220" height="56" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="650" y="334" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Статеві залози</text>
+  <text x="650" y="384" font-size="15" fill="#ffc98b" text-anchor="middle">тестостерон, естрогени</text>
+  <path d="M40 380 C 12 330, 12 140, 296 117" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+  <path d="M760 380 C 788 330, 788 140, 504 117" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+  <path d="M120 296 C 120 240, 200 215, 296 215" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+  <line x1="60" y1="414" x2="104" y2="414" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="116" y="419" font-size="15" fill="#9fb0cc">гальмування: гормон залози зменшує команди згори</text>
+  <line x1="60" y1="436" x2="740" y2="436" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="462" font-size="15" fill="#9fb0cc" text-anchor="middle">Кожна вісь працює як термостат: багато гормону — менше команд.</text>
+</svg>

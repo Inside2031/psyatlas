@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Дві мети оцінювання</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">за принципом 18 APA «20 головних принципів» (2015)</text>
+
+  <rect x="40" y="92" width="340" height="270" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="210" y="124" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Формувальне</text>
+  <text x="60" y="158" font-size="15" font-weight="700" fill="#7fd1c7">Коли</text>
+  <text x="60" y="180" font-size="15" fill="#e8eef9">до і під час теми, «на ходу»</text>
+  <text x="60" y="212" font-size="15" font-weight="700" fill="#7fd1c7">Мета</text>
+  <text x="60" y="234" font-size="15" fill="#e8eef9">покращити навчання зараз</text>
+  <text x="60" y="266" font-size="15" font-weight="700" fill="#7fd1c7">Форми</text>
+  <text x="60" y="288" font-size="15" fill="#e8eef9">запитання, обговорення,</text>
+  <text x="60" y="310" font-size="15" fill="#e8eef9">само- і взаємооцінювання,</text>
+  <text x="60" y="332" font-size="15" fill="#e8eef9">описові коментарі</text>
+
+  <rect x="420" y="92" width="340" height="270" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="590" y="124" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Підсумкове</text>
+  <text x="440" y="158" font-size="15" font-weight="700" fill="#8fb3ff">Коли</text>
+  <text x="440" y="180" font-size="15" fill="#e8eef9">кінець теми, семестру, року</text>
+  <text x="440" y="212" font-size="15" font-weight="700" fill="#8fb3ff">Мета</text>
+  <text x="440" y="234" font-size="15" fill="#e8eef9">зафіксувати досягнутий рівень</text>
+  <text x="440" y="266" font-size="15" font-weight="700" fill="#8fb3ff">Форми</text>
+  <text x="440" y="288" font-size="15" fill="#e8eef9">контрольні, іспити,</text>
+  <text x="440" y="310" font-size="15" fill="#e8eef9">стандартизовані тести,</text>
+  <text x="440" y="332" font-size="15" fill="#e8eef9">бал або рівень</text>
+
+  <rect x="40" y="382" width="720" height="40" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="408" font-size="15" fill="#e8eef9" text-anchor="middle">Той самий тест стає формувальним, якщо за його результатами змінюють навчання</text>
+</svg>

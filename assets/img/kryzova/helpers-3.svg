@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Три рівні захисту</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">від вигорання і вторинної травми</text>
+
+  <circle cx="230" cy="252" r="150" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="230" cy="270" r="104" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="230" cy="288" r="56" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="230" y="134" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Організація</text>
+  <text x="230" y="200" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Команда</text>
+  <text x="230" y="294" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Я сам</text>
+
+  <rect x="430" y="100" width="330" height="88" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="448" y="132" font-size="17" font-weight="700" fill="#e8eef9">Організація</text>
+  <text x="448" y="160" font-size="15" fill="#e8eef9">навантаження, зміни, визнання</text>
+
+  <rect x="430" y="204" width="330" height="88" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="448" y="236" font-size="17" font-weight="700" fill="#e8eef9">Команда</text>
+  <text x="448" y="264" font-size="15" fill="#e8eef9">супервізія, взаємна підтримка</text>
+
+  <rect x="430" y="308" width="330" height="88" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="448" y="340" font-size="17" font-weight="700" fill="#e8eef9">Я сам</text>
+  <text x="448" y="368" font-size="15" fill="#e8eef9">сон, їжа, межі, розмова</text>
+
+  <text x="400" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">Організаційні зміни дають більший ефект, ніж лише особисті зусилля.</text>
+</svg>

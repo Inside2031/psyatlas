@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Де ліки втручаються в синапс</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">чотири головні способи вплинути на передачу сигналу</text>
+  <rect x="280" y="96" width="240" height="114" rx="40" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="132" font-size="15" fill="#8fb3ff" text-anchor="middle">передавальний нейрон</text>
+  <circle cx="350" cy="172" r="13" fill="none" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="346" cy="170" r="3" fill="#e8eef9"/>
+  <circle cx="354" cy="175" r="3" fill="#e8eef9"/>
+  <circle cx="400" cy="172" r="13" fill="none" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="396" cy="170" r="3" fill="#e8eef9"/>
+  <circle cx="404" cy="175" r="3" fill="#e8eef9"/>
+  <circle cx="450" cy="172" r="13" fill="none" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="446" cy="170" r="3" fill="#e8eef9"/>
+  <circle cx="454" cy="175" r="3" fill="#e8eef9"/>
+  <rect x="292" y="196" width="26" height="22" rx="5" fill="#ffc98b" fill-opacity="0.6" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="340" cy="236" r="3.5" fill="#e8eef9"/>
+  <circle cx="372" cy="252" r="3.5" fill="#e8eef9"/>
+  <circle cx="410" cy="232" r="3.5" fill="#e8eef9"/>
+  <circle cx="436" cy="258" r="3.5" fill="#e8eef9"/>
+  <circle cx="386" cy="268" r="3.5" fill="#e8eef9"/>
+  <circle cx="352" cy="262" r="3.5" fill="#e8eef9"/>
+  <path d="M462 246 l8 -8 l8 8 l-8 8 z" fill="#7fd1c7" fill-opacity="0.6" stroke="#7fd1c7" stroke-width="2"/>
+  <rect x="280" y="300" width="240" height="100" rx="30" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="318" y="284" width="24" height="18" rx="4" fill="#b9a4ff" fill-opacity="0.5" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="388" y="284" width="24" height="18" rx="4" fill="#b9a4ff" fill-opacity="0.5" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="458" y="284" width="24" height="18" rx="4" fill="#b9a4ff" fill-opacity="0.5" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="321" y="268" width="18" height="14" rx="2" fill="#f5a3b8"/>
+  <circle cx="470" cy="275" r="7" fill="#7fd1c7"/>
+  <text x="400" y="364" font-size="15" fill="#b9a4ff" text-anchor="middle">приймальний нейрон</text>
+  <text x="40" y="196" font-size="16" font-weight="700" fill="#ffc98b">Інгібітор захоплення</text>
+  <text x="40" y="218" font-size="15" fill="#e8eef9">довше тримає в щілині</text>
+  <path d="M232 208 L288 208" fill="none" stroke="#ffc98b" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="40" y="316" font-size="16" font-weight="700" fill="#f5a3b8">Антагоніст</text>
+  <text x="40" y="338" font-size="15" fill="#e8eef9">займає, не вмикає</text>
+  <path d="M184 320 L316 278" fill="none" stroke="#f5a3b8" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="760" y="196" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="end">Інгібітор ферменту</text>
+  <text x="760" y="218" font-size="15" fill="#e8eef9" text-anchor="end">гальмує розпад</text>
+  <path d="M600 212 L482 244" fill="none" stroke="#7fd1c7" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="760" y="316" font-size="16" font-weight="700" fill="#7fd1c7" text-anchor="end">Агоніст</text>
+  <text x="760" y="338" font-size="15" fill="#e8eef9" text-anchor="end">вмикає, як медіатор</text>
+  <path d="M610 322 L480 278" fill="none" stroke="#7fd1c7" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="60" y1="414" x2="740" y2="414" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="440" font-size="15" fill="#9fb0cc" text-anchor="middle">Мішенню може стати кожна ланка: вироблення, викид, рецептор, вимкнення сигналу.</text>
+</svg>

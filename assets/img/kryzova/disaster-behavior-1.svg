@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Катастрофа: міф і реальність</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">що показують понад 50 років досліджень поведінки людей у надзвичайних ситуаціях</text>
+
+  <rect x="40" y="98" width="320" height="220" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="200" y="132" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Міф (як у фільмах)</text>
+  <text x="64" y="176" font-size="16" fill="#e8eef9">• масова паніка</text>
+  <text x="64" y="210" font-size="16" fill="#e8eef9">• кожен рятує лише себе</text>
+  <text x="64" y="244" font-size="16" fill="#e8eef9">• тиснява і хаос</text>
+  <text x="64" y="278" font-size="16" fill="#e8eef9">• люди безпорадні</text>
+
+  <path d="M372 208 L420 208" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="430" y="98" width="330" height="220" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="595" y="132" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Що показують дослідження</text>
+  <text x="452" y="176" font-size="16" fill="#e8eef9">• паніка рідкісна і коротка</text>
+  <text x="452" y="210" font-size="16" fill="#e8eef9">• зволікання, пошук інформації</text>
+  <text x="452" y="244" font-size="16" fill="#e8eef9">• рух групами, до своїх</text>
+  <text x="452" y="278" font-size="16" fill="#e8eef9">• допомога навіть чужим</text>
+
+  <line x1="60" y1="342" x2="740" y2="342" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="372" font-size="15" fill="#9fb0cc" text-anchor="middle">Частіша проблема — не паніка, а зволікання і брак зрозумілої інформації.</text>
+</svg>

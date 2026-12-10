@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Війна в цифрах: Україна, травень 2024</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">телефонне опитування 2504 дорослих з підконтрольних уряду областей</text>
+
+  <text x="40" y="104" font-size="16" font-weight="700" fill="#8fb3ff">Що пережили люди</text>
+  <text x="40" y="132" font-size="15" fill="#e8eef9">Обстріли у своєму районі</text>
+  <rect x="40" y="140" width="280" height="18" rx="6" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="330" y="155" font-size="15" fill="#9fb0cc">понад 70%</text>
+  <text x="40" y="184" font-size="15" fill="#e8eef9">Бачили руйнування</text>
+  <rect x="40" y="192" width="260" height="18" rx="6" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="310" y="207" font-size="15" fill="#9fb0cc">65%</text>
+  <text x="40" y="236" font-size="15" fill="#e8eef9">Близька людина на фронті</text>
+  <rect x="40" y="244" width="204" height="18" rx="6" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="254" y="259" font-size="15" fill="#9fb0cc">51%</text>
+  <text x="40" y="288" font-size="15" fill="#e8eef9">Рідні переміщені або зникли</text>
+  <rect x="40" y="296" width="192" height="18" rx="6" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="242" y="311" font-size="15" fill="#9fb0cc">48%</text>
+  <text x="40" y="340" font-size="15" fill="#e8eef9">Хтось із рідних в окупації</text>
+  <rect x="40" y="348" width="140" height="18" rx="6" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="190" y="363" font-size="15" fill="#9fb0cc">35%</text>
+
+  <line x1="500" y1="96" x2="500" y2="370" stroke="#26395c" stroke-width="2"/>
+  <text x="530" y="104" font-size="16" font-weight="700" fill="#f5a3b8">Імовірний розлад</text>
+  <rect x="540" y="118" width="80" height="15" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="540" y="133" width="80" height="63" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <rect x="540" y="196" width="80" height="172" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="634" y="131" font-size="15" fill="#e8eef9">комплексний 6%</text>
+  <text x="634" y="170" font-size="15" fill="#e8eef9">ПТСР 25,2%</text>
+  <text x="634" y="272" font-size="15" fill="#e8eef9">без імовірного</text>
+  <text x="634" y="294" font-size="15" fill="#e8eef9">розладу ≈ 69%</text>
+
+  <line x1="60" y1="396" x2="740" y2="396" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="422" font-size="15" fill="#9fb0cc" text-anchor="middle">За Facer-Irwin et al. (2026). Самозвіт за опитувальником — це оцінка, не діагноз.</text>
+</svg>

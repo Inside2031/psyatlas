@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" marker400eight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Гострий і хронічний біль</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">хронічним вважають біль, що триває понад три місяці</text>
+
+  <rect x="40" y="100" width="340" height="250" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="64" y="138" font-size="20" font-weight="700" fill="#e8eef9">Гострий</text>
+  <text x="64" y="164" font-size="15" fill="#7fd1c7">сигнал тривоги</text>
+  <g font-size="15" fill="#e8eef9">
+    <text x="64" y="204">• відповідь на травму чи хворобу</text>
+    <text x="64" y="234">• захищає: «не чіпай, бережи»</text>
+    <text x="64" y="264">• минає, коли тканини гояться</text>
+    <text x="64" y="294">• лікують причину</text>
+  </g>
+
+  <rect x="420" y="100" width="340" height="250" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="444" y="138" font-size="20" font-weight="700" fill="#e8eef9">Хронічний</text>
+  <text x="444" y="164" font-size="15" fill="#f5a3b8">окремий стан</text>
+  <g font-size="15" fill="#e8eef9">
+    <text x="444" y="204">• понад три місяці</text>
+    <text x="444" y="234">• часто посилений самою</text>
+    <text x="444" y="256">   нервовою системою</text>
+    <text x="444" y="286">• впливає на сон, настрій, роботу</text>
+    <text x="444" y="316">• потрібна комплексна допомога</text>
+  </g>
+  <text x="400" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">США, 2021: хронічний біль мали 20,9% дорослих (CDC)</text>
+</svg>

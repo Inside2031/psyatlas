@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Відкриття: з підтримкою чи без</text>
+  <text x="40" y="70" font-size="15" fill="#9fb0cc">середня величина ефекту, метааналіз 164 досліджень (Alfieri et al., 2011)</text>
+
+  <line x1="90" y1="230" x2="500" y2="230" stroke="#9fb0cc" stroke-width="2"/>
+  <text x="80" y="235" font-size="15" fill="#9fb0cc" text-anchor="end">0</text>
+
+  <rect x="150" y="230" width="100" height="114" rx="6" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="200" y="330" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">−0,38</text>
+  <text x="200" y="372" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="middle">без допомоги</text>
+  <text x="200" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">проти прямого навчання</text>
+
+  <rect x="370" y="140" width="100" height="90" rx="6" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="420" y="128" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">+0,30</text>
+  <text x="420" y="372" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="middle">з підтримкою</text>
+  <text x="420" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle">проти інших форм</text>
+  <text x="420" y="256" font-size="15" fill="#9fb0cc" text-anchor="middle">приклади, підказки,</text>
+  <text x="420" y="278" font-size="15" fill="#9fb0cc" text-anchor="middle">зворотний зв'язок</text>
+
+  <rect x="530" y="110" width="240" height="250" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="650" y="142" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Кому що підходить</text>
+  <text x="552" y="180" font-size="15" font-weight="700" fill="#7fd1c7">Новачкам:</text>
+  <text x="552" y="204" font-size="15" fill="#e8eef9">повне пояснення,</text>
+  <text x="552" y="226" font-size="15" fill="#e8eef9">зразки і практика</text>
+  <text x="552" y="268" font-size="15" font-weight="700" fill="#ffc98b">Досвідченим:</text>
+  <text x="552" y="292" font-size="15" fill="#e8eef9">менше підказок —</text>
+  <text x="552" y="314" font-size="15" fill="#e8eef9">зайві пояснення</text>
+  <text x="552" y="336" font-size="15" fill="#e8eef9">заважають</text>
+</svg>

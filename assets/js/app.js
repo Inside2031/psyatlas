@@ -82,7 +82,10 @@ window.PSY = window.PSY || {};
     vstup: "blue", piznannya: "violet", svidomist: "mint", nauchinnya: "peach", motyvatsiya: "rose",
     "s-myslennya": "blue", "s-vplyv": "violet", "s-stosunky": "rose", "s-suspilstvo": "peach",
     "o-osnovy": "blue", "o-teorii": "violet", "o-rysy": "mint", "o-ya": "peach",
-    "k-osnovy": "blue", "k-tryvoga": "violet", "k-rozlady": "rose", "k-likuvannya": "mint" };
+    "k-osnovy": "blue", "k-tryvoga": "violet", "k-rozlady": "rose", "k-likuvannya": "mint",
+    "kr-osnovy": "blue", "kr-dopomoga": "mint", "kr-travma": "violet", "kr-grupy": "peach",
+    "pd-osnovy": "blue", "pd-navchannya": "violet", "pd-klas": "peach", "pd-riznomanittya": "mint",
+    "pf-osnovy": "blue", "pf-khimiya": "violet", "pf-mozok": "mint", "pf-tilo": "rose" };
   function tone(g) { return GROUP_TONE[g && g.id] || "blue"; }
   PSY.groupTone = tone;
   function safeUrl(u) { return /^https?:\/\//i.test(String(u || "")) ? u : "#"; }

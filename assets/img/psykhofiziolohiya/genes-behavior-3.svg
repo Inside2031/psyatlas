@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="470" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#e8eef9">Догляд матері і стрес нащадків (щури)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">дослідження лабораторії Майкла Міні</text>
+
+  <rect x="30" y="92" width="350" height="268" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="205" y="122" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Мати часто вилизує малят</text>
+  <ellipse cx="170" cy="160" rx="40" ry="20" fill="#7fd1c7" fill-opacity="0.6"/>
+  <circle cx="212" cy="152" r="12" fill="#7fd1c7" fill-opacity="0.6"/>
+  <ellipse cx="240" cy="176" rx="12" ry="7" fill="#7fd1c7" fill-opacity="0.9"/>
+  <ellipse cx="262" cy="170" rx="12" ry="7" fill="#7fd1c7" fill-opacity="0.9"/>
+  <text x="205" y="222" font-size="15" fill="#e8eef9" text-anchor="middle">менше метилювання гена</text>
+  <text x="205" y="242" font-size="15" fill="#e8eef9" text-anchor="middle">глюкокортикоїдного рецептора</text>
+  <line x1="205" y1="252" x2="205" y2="270" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="205" y="292" font-size="15" fill="#e8eef9" text-anchor="middle">більше рецепторів у гіпокампі</text>
+  <line x1="205" y1="302" x2="205" y2="320" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="205" y="342" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="middle">спокійніша реакція на стрес</text>
+
+  <rect x="420" y="92" width="350" height="268" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="595" y="122" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Мати рідко вилизує малят</text>
+  <ellipse cx="560" cy="160" rx="40" ry="20" fill="#f5a3b8" fill-opacity="0.6"/>
+  <circle cx="602" cy="152" r="12" fill="#f5a3b8" fill-opacity="0.6"/>
+  <ellipse cx="660" cy="176" rx="12" ry="7" fill="#f5a3b8" fill-opacity="0.9"/>
+  <ellipse cx="688" cy="170" rx="12" ry="7" fill="#f5a3b8" fill-opacity="0.9"/>
+  <text x="595" y="222" font-size="15" fill="#e8eef9" text-anchor="middle">більше метилювання гена</text>
+  <text x="595" y="242" font-size="15" fill="#e8eef9" text-anchor="middle">глюкокортикоїдного рецептора</text>
+  <line x1="595" y1="252" x2="595" y2="270" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="595" y="292" font-size="15" fill="#e8eef9" text-anchor="middle">менше рецепторів у гіпокампі</text>
+  <line x1="595" y1="302" x2="595" y2="320" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="595" y="342" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="middle">сильніша реакція на стрес</text>
+
+  <rect x="30" y="378" width="740" height="72" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="406" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Перехресне вигодовування: малят віддають на виховання іншій матері</text>
+  <text x="400" y="430" font-size="15" fill="#e8eef9" text-anchor="middle">Ефект іде за доглядом, а не за генами біологічної матері.</text>
+</svg>

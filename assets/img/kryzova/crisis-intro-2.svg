@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Теорія збереження ресурсів (Гобфолл)</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">люди прагнуть зберігати те, що для них цінне; утрати важать більше за здобутки</text>
+
+  <text x="155" y="108" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Чотири види ресурсів</text>
+  <rect x="40" y="122" width="230" height="58" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="56" y="146" font-size="16" font-weight="700" fill="#e8eef9">Предметні</text>
+  <text x="56" y="168" font-size="15" fill="#9fb0cc">житло, машина, речі</text>
+  <rect x="40" y="190" width="230" height="58" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="56" y="214" font-size="16" font-weight="700" fill="#e8eef9">Умови</text>
+  <text x="56" y="236" font-size="15" fill="#9fb0cc">робота, шлюб, становище</text>
+  <rect x="40" y="258" width="230" height="58" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="56" y="282" font-size="16" font-weight="700" fill="#e8eef9">Особисті</text>
+  <text x="56" y="304" font-size="15" fill="#9fb0cc">навички, віра в себе</text>
+  <rect x="40" y="326" width="230" height="58" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="56" y="350" font-size="16" font-weight="700" fill="#e8eef9">Енергетичні</text>
+  <text x="56" y="372" font-size="15" fill="#9fb0cc">гроші, знання, кредит</text>
+
+  <text x="400" y="108" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Коли виникає стрес</text>
+  <rect x="300" y="122" width="200" height="58" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="157" font-size="15" fill="#e8eef9" text-anchor="middle">утрата ресурсів</text>
+  <rect x="300" y="190" width="200" height="58" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="225" font-size="15" fill="#e8eef9" text-anchor="middle">загроза втрати</text>
+  <rect x="300" y="258" width="200" height="58" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="293" font-size="15" fill="#e8eef9" text-anchor="middle">зусилля без здобутку</text>
+  <text x="400" y="352" font-size="15" fill="#9fb0cc" text-anchor="middle">більше ресурсів —</text>
+  <text x="400" y="374" font-size="15" fill="#9fb0cc" text-anchor="middle">менша вразливість</text>
+
+  <text x="645" y="108" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спіраль утрат</text>
+  <rect x="590" y="130" width="110" height="36" rx="10" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="645" y="153" font-size="15" fill="#e8eef9" text-anchor="middle">житло</text>
+  <rect x="650" y="230" width="110" height="36" rx="10" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="705" y="253" font-size="15" fill="#e8eef9" text-anchor="middle">робота</text>
+  <rect x="590" y="330" width="110" height="36" rx="10" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="645" y="353" font-size="15" fill="#e8eef9" text-anchor="middle">гроші</text>
+  <rect x="530" y="230" width="110" height="36" rx="10" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="585" y="253" font-size="15" fill="#e8eef9" text-anchor="middle">сон і сили</text>
+  <path d="M690 168 Q720 195 712 226" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M712 268 Q720 300 690 328" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M600 328 Q570 300 578 270" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M578 228 Q570 195 600 170" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <line x1="60" y1="398" x2="740" y2="398" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="424" font-size="15" fill="#9fb0cc" text-anchor="middle">Ресурси ходять «караванами»: утрата одного тягне за собою інші.</text>
+</svg>

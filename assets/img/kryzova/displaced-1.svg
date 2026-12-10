@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient></defs>
+<rect width="800" height="430" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Біженець і внутрішньо переміщена особа</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">різниця — у державному кордоні (за УВКБ ООН)</text>
+<rect x="40" y="96" width="344" height="236" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="212" y="132" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Біженець</text>
+<text x="212" y="158" font-size="15" fill="#8fb3ff" text-anchor="middle">за межами своєї країни</text>
+<text x="62" y="194" font-size="15" fill="#e8eef9">• тікає від переслідування,</text>
+<text x="74" y="220" font-size="15" fill="#e8eef9">війни чи насильства</text>
+<text x="62" y="246" font-size="15" fill="#e8eef9">• потребує міжнародного захисту</text>
+<text x="62" y="272" font-size="15" fill="#e8eef9">• не можна повертати туди,</text>
+<text x="74" y="298" font-size="15" fill="#e8eef9">де небезпечно</text>
+<rect x="416" y="96" width="344" height="236" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="588" y="132" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">ВПО</text>
+<text x="588" y="158" font-size="15" fill="#7fd1c7" text-anchor="middle">у межах своєї країни</text>
+<text x="438" y="194" font-size="15" fill="#e8eef9">• тікає від війни, насильства</text>
+<text x="450" y="220" font-size="15" fill="#e8eef9">чи катастрофи</text>
+<text x="438" y="246" font-size="15" fill="#e8eef9">• не перетнула кордон</text>
+<text x="438" y="272" font-size="15" fill="#e8eef9">• громадянин з усіма правами</text>
+<text x="438" y="298" font-size="15" fill="#e8eef9">• захищає власна держава</text>
+<line x1="400" y1="110" x2="400" y2="318" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="400" y="348" font-size="15" fill="#9fb0cc" text-anchor="middle">кордон</text>
+<text x="40" y="384" font-size="15" fill="#9fb0cc">Шукач притулку — людина, чию заяву про захист ще розглядають.</text>
+<text x="40" y="408" font-size="15" fill="#9fb0cc">Тимчасовий захист — спрощений статус у ЄС для тих, хто тікає від війни.</text>
+</svg>

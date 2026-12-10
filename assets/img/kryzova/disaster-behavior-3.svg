@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як чужі стають «нами»</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">соціально-ідентичнісна модель колективної стійкості (Друрі та колеги)</text>
+
+  <rect x="40" y="170" width="150" height="90" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="115" y="208" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спільна</text>
+  <text x="115" y="232" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">загроза</text>
+
+  <rect x="214" y="170" width="170" height="90" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="299" y="206" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спільна доля</text>
+  <text x="299" y="232" font-size="15" fill="#9fb0cc" text-anchor="middle">«ми в одному човні»</text>
+
+  <rect x="408" y="170" width="160" height="90" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="488" y="208" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спільна</text>
+  <text x="488" y="232" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">ідентичність</text>
+
+  <path d="M192 215 L210 215" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M386 215 L404 215" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="596" y="100" width="164" height="64" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="678" y="128" font-size="15" fill="#e8eef9" text-anchor="middle">довіра, очікування</text>
+  <text x="678" y="150" font-size="15" fill="#e8eef9" text-anchor="middle">підтримки</text>
+  <rect x="596" y="183" width="164" height="64" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="678" y="211" font-size="15" fill="#e8eef9" text-anchor="middle">спільне розуміння,</text>
+  <text x="678" y="233" font-size="15" fill="#e8eef9" text-anchor="middle">координація</text>
+  <rect x="596" y="266" width="164" height="64" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="678" y="304" font-size="15" fill="#e8eef9" text-anchor="middle">взаємодопомога</text>
+  <path d="M570 205 L592 140" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M570 215 L592 215" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M570 225 L592 290" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="40" y="354" width="720" height="50" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="385" font-size="15" fill="#e8eef9" text-anchor="middle">Підтримують: конкретна інформація • звертання «ми» • організована допомога</text>
+</svg>

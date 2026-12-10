@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#e8eef9">Як наука доходить до класу</text>
+
+  <rect x="300" y="78" width="200" height="60" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="103" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Питання з практики</text>
+  <text x="400" y="125" font-size="15" fill="#9fb0cc" text-anchor="middle">«чи це працює?»</text>
+
+  <rect x="540" y="172" width="200" height="60" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="640" y="197" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Дослідження</text>
+  <text x="640" y="219" font-size="15" fill="#9fb0cc" text-anchor="middle">з контрольною групою</text>
+
+  <rect x="460" y="330" width="200" height="60" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="560" y="355" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Зведення доказів</text>
+  <text x="560" y="377" font-size="15" fill="#9fb0cc" text-anchor="middle">метааналізи, огляди</text>
+
+  <rect x="140" y="330" width="200" height="60" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="240" y="355" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Рекомендації</text>
+  <text x="240" y="377" font-size="15" fill="#9fb0cc" text-anchor="middle">EEF, WWC, APA</text>
+
+  <rect x="60" y="172" width="200" height="60" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="160" y="197" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">Застосування в класі</text>
+  <text x="160" y="219" font-size="15" fill="#9fb0cc" text-anchor="middle">і перевірка результату</text>
+
+  <line x1="500" y1="122" x2="596" y2="170" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="636" y1="234" x2="590" y2="327" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="458" y1="360" x2="344" y2="360" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="210" y1="328" x2="164" y2="236" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="204" y1="170" x2="298" y2="122" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <text x="400" y="248" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Цикл доказової освіти</text>
+  <text x="400" y="274" font-size="15" fill="#9fb0cc" text-anchor="middle">нові питання — нове коло</text>
+</svg>

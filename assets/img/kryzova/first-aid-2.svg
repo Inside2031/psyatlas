@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">П'ять опор відновлення</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Гобфолл і співавтори, 2007: що допомагає після масових травматичних подій</text>
+  <line x1="40" y1="200" x2="760" y2="200" stroke="#26395c" stroke-width="2"/>
+
+  <rect x="40" y="100" width="136" height="230" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="108" cy="134" r="18" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="108" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1</text>
+  <text x="108" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Безпека</text>
+  <text x="108" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">вода, ковдра,</text>
+  <text x="108" y="260" font-size="15" fill="#e8eef9" text-anchor="middle">укриття,</text>
+  <text x="108" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">точні новини</text>
+
+  <rect x="186" y="100" width="136" height="230" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="254" cy="134" r="18" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="254" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2</text>
+  <text x="254" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Заспокоєння</text>
+  <text x="254" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">тихий голос,</text>
+  <text x="254" y="260" font-size="15" fill="#e8eef9" text-anchor="middle">заземлення,</text>
+  <text x="254" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">повільний вдих</text>
+
+  <rect x="332" y="100" width="136" height="230" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <circle cx="400" cy="134" r="18" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3</text>
+  <text x="400" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Спроможність</text>
+  <text x="400" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">що зараз,</text>
+  <text x="400" y="260" font-size="15" fill="#e8eef9" text-anchor="middle">а що потім —</text>
+  <text x="400" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">вирішує людина</text>
+
+  <rect x="478" y="100" width="136" height="230" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="546" cy="134" r="18" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+  <text x="546" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">4</text>
+  <text x="546" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Зв'язок</text>
+  <text x="546" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">дзвінок рідним,</text>
+  <text x="546" y="260" font-size="15" fill="#e8eef9" text-anchor="middle">не розлучати</text>
+  <text x="546" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">родини</text>
+
+  <rect x="624" y="100" width="136" height="230" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="692" cy="134" r="18" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="692" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">5</text>
+  <text x="692" y="184" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Надія</text>
+  <text x="692" y="236" font-size="15" fill="#e8eef9" text-anchor="middle">що вже</text>
+  <text x="692" y="260" font-size="15" fill="#e8eef9" text-anchor="middle">робиться і де</text>
+  <text x="692" y="284" font-size="15" fill="#e8eef9" text-anchor="middle">шукати допомогу</text>
+
+  <text x="400" y="372" font-size="15" fill="#9fb0cc" text-anchor="middle">На цих принципах побудована перша психологічна допомога ВООЗ.</text>
+</svg>
