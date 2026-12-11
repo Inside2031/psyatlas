@@ -82,6 +82,8 @@ window.PSY = window.PSY || {};
     plus: '<path d="M12 5v14M5 12h14"/>',
     pencil: '<path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5z"/><path d="M13.5 7l3 3"/>',
     drop: '<path d="M12 3.5s-6 6.4-6 10.5a6 6 0 0012 0c0-4.1-6-10.5-6-10.5z"/>',
+    shield: '<path d="M12 3l7 2.8v5.4c0 4.4-3 8.2-7 9.8-4-1.6-7-5.4-7-9.8V5.8z"/><path d="M9 12l2 2 4-4"/>',
+    megaphone: '<path d="M4 10v4h3l7 4V6L7 10z"/><path d="M17.5 9a4 4 0 010 6"/><path d="M7 14l1.5 5h2.5l-1-4.5"/>',
     note: '<path d="M5 4h10l4 4v12H5z"/><path d="M15 4v4h4"/><path d="M8.5 12.5h7M8.5 16h5"/>'
   };
   PSY.icons = I;

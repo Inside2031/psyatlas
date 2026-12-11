@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="470" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Модель переходу 4S (Шлоссберг)</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">чотири групи питань, щоб оцінити перехід і спланувати його</text>
+<rect x="40" y="96" width="320" height="122" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="54" y="126" font-size="19" fill="#e8eef9" font-weight="700">Ситуація</text>
+<text x="54" y="152" font-size="15" fill="#e8eef9">Що саме змінилося?</text>
+<text x="54" y="173" font-size="15" fill="#e8eef9">Бажаний чи вимушений?</text>
+<text x="54" y="194" font-size="15" fill="#e8eef9">Які ще стресори зараз?</text>
+<rect x="440" y="96" width="320" height="122" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="454" y="126" font-size="19" fill="#e8eef9" font-weight="700">«Я»</text>
+<text x="454" y="152" font-size="15" fill="#e8eef9">Які мої сильні сторони?</text>
+<text x="454" y="173" font-size="15" fill="#e8eef9">Як я проходив переходи?</text>
+<text x="454" y="194" font-size="15" fill="#e8eef9">Що мені заважає?</text>
+<rect x="40" y="314" width="320" height="122" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="54" y="344" font-size="19" fill="#e8eef9" font-weight="700">Підтримка</text>
+<text x="54" y="370" font-size="15" fill="#e8eef9">Хто поруч зараз?</text>
+<text x="54" y="391" font-size="15" fill="#e8eef9">Кого нового знайти?</text>
+<text x="54" y="412" font-size="15" fill="#e8eef9">Що дає громада, служби?</text>
+<rect x="440" y="314" width="320" height="122" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="454" y="344" font-size="19" fill="#e8eef9" font-weight="700">Стратегії</text>
+<text x="454" y="370" font-size="15" fill="#e8eef9">Який перший крок?</text>
+<text x="454" y="391" font-size="15" fill="#e8eef9">Змінити ситуацію?</text>
+<text x="454" y="412" font-size="15" fill="#e8eef9">Переосмислити, зняти напругу?</text>
+<circle cx="400" cy="267" r="44" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="400" y="273" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="700">Перехід</text>
+</svg>

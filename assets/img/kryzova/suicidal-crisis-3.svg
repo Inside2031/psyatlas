@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">План безпеки: шість кроків</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за Барбарою Стенлі і Грегорі Брауном</text>
+
+  <rect x="40" y="390" width="380" height="46" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="58" y="419" font-size="16" fill="#e8eef9">1. Мої тривожні сигнали</text>
+  <rect x="104" y="338" width="380" height="46" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="122" y="367" font-size="16" fill="#e8eef9">2. Що можу зробити сам</text>
+  <rect x="168" y="286" width="380" height="46" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="186" y="315" font-size="16" fill="#e8eef9">3. Люди й місця, що відволікають</text>
+  <rect x="232" y="234" width="380" height="46" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="250" y="263" font-size="16" fill="#e8eef9">4. До кого звернутися по допомогу</text>
+  <rect x="296" y="182" width="380" height="46" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="314" y="211" font-size="16" fill="#e8eef9">5. Фахівці й служби, 112 / 103</text>
+  <rect x="360" y="130" width="380" height="46" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="378" y="159" font-size="16" fill="#e8eef9">6. Безпечніше середовище</text>
+
+  <line x1="56" y1="370" x2="56" y2="140" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="74" y="172" font-size="15" fill="#9fb0cc">від власних дій —</text>
+  <text x="74" y="194" font-size="15" fill="#9fb0cc">до людей</text>
+  <text x="74" y="216" font-size="15" fill="#9fb0cc">і фахівців</text>
+  <text x="74" y="252" font-size="15" fill="#9fb0cc">план пишуть</text>
+  <text x="74" y="274" font-size="15" fill="#9fb0cc">разом із фахівцем</text>
+</svg>

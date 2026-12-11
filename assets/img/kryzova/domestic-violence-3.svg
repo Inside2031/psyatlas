@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Коли небезпека зростає</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за дослідженням «випадок — контроль» в 11 містах США (Кемпбелл і колеги, 2003)</text>
+
+  <rect x="40" y="96" width="340" height="250" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="60" y="128" font-size="18" font-weight="700" fill="#e8eef9">Тривожні сигнали</text>
+  <text x="60" y="162" font-size="16" fill="#e8eef9">• погрози вбити</text>
+  <text x="60" y="192" font-size="16" fill="#e8eef9">• зброя, погрози зброєю</text>
+  <text x="60" y="222" font-size="16" fill="#e8eef9">• спроби задушити</text>
+  <text x="60" y="252" font-size="16" fill="#e8eef9">• напади частішають і тяжчають</text>
+  <text x="60" y="282" font-size="16" fill="#e8eef9">• переслідування, примус до сексу</text>
+  <text x="60" y="312" font-size="16" fill="#e8eef9">• насильство під час вагітності</text>
+
+  <rect x="420" y="96" width="340" height="140" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="440" y="128" font-size="18" font-weight="700" fill="#e8eef9">Найнебезпечніше поєднання</text>
+  <text x="440" y="160" font-size="16" fill="#e8eef9">сильний контроль</text>
+  <text x="440" y="186" font-size="16" fill="#e8eef9">+ розставання після спільного</text>
+  <text x="440" y="212" font-size="16" fill="#e8eef9">життя: ризик ~ у 9 разів вищий</text>
+
+  <rect x="420" y="256" width="340" height="90" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="440" y="288" font-size="18" font-weight="700" fill="#e8eef9">Що робити</text>
+  <text x="440" y="318" font-size="16" fill="#e8eef9">план безпеки разом із фахівцями</text>
+
+  <line x1="60" y1="370" x2="740" y2="370" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">У небезпеці: 102 або 112. Цілодобово: 15-47, 116 123.</text>
+  <text x="400" y="422" font-size="15" fill="#9fb0cc" text-anchor="middle">Сигнали не передбачають долю, але кажуть: ризик треба оцінити з фахівцем.</text>
+</svg>

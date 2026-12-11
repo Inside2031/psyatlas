@@ -1,43 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
-  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
   <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Сходинки допомоги</text>
-  <text x="40" y="72" font-size="15" fill="#9fb0cc">самодопомога — перша, але не єдина сходинка</text>
-  <line x1="40" y1="381" x2="560" y2="381" stroke="#26395c" stroke-width="2"/>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">ступенева допомога: від простішого до інтенсивнішого</text>
 
-  <rect x="40" y="290" width="125" height="90" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
-  <text x="102" y="320" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Самодопомога</text>
-  <text x="102" y="346" font-size="15" fill="#e8eef9" text-anchor="middle">сон, рух,</text>
-  <text x="102" y="368" font-size="15" fill="#e8eef9" text-anchor="middle">навички ВООЗ</text>
+  <rect x="40" y="320" width="230" height="64" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="155" y="348" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Самодопомога</text>
+  <text x="155" y="370" font-size="15" fill="#9fb0cc" text-anchor="middle">опори, вправи, посібники</text>
 
-  <rect x="170" y="230" width="125" height="150" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
-  <text x="232" y="260" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Близькі</text>
-  <text x="232" y="282" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">і громада</text>
-  <text x="232" y="310" font-size="15" fill="#e8eef9" text-anchor="middle">розмова,</text>
-  <text x="232" y="332" font-size="15" fill="#e8eef9" text-anchor="middle">підтримка</text>
+  <rect x="180" y="250" width="230" height="64" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="295" y="278" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Близькі і групи</text>
+  <text x="295" y="300" font-size="15" fill="#9fb0cc" text-anchor="middle">рідні, друзі, спільноти</text>
 
-  <rect x="300" y="170" width="125" height="210" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
-  <text x="362" y="200" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Коротка</text>
-  <text x="362" y="222" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">програма</text>
-  <text x="362" y="250" font-size="15" fill="#e8eef9" text-anchor="middle">навчений</text>
-  <text x="362" y="272" font-size="15" fill="#e8eef9" text-anchor="middle">ведучий,</text>
-  <text x="362" y="294" font-size="15" fill="#e8eef9" text-anchor="middle">напр. SH+</text>
+  <rect x="320" y="180" width="230" height="64" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="435" y="208" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Керовані програми</text>
+  <text x="435" y="230" font-size="15" fill="#9fb0cc" text-anchor="middle">групи, онлайн-курси</text>
 
-  <rect x="430" y="110" width="125" height="270" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
-  <text x="492" y="140" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Фахівець</text>
-  <text x="492" y="168" font-size="15" fill="#e8eef9" text-anchor="middle">психолог,</text>
-  <text x="492" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">лікар,</text>
-  <text x="492" y="212" font-size="15" fill="#e8eef9" text-anchor="middle">психотерапія</text>
+  <rect x="460" y="110" width="300" height="64" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="610" y="138" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Фахова допомога</text>
+  <text x="610" y="160" font-size="15" fill="#9fb0cc" text-anchor="middle">лікар, психолог, психотерапевт</text>
 
-  <rect x="580" y="110" width="180" height="270" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
-  <text x="670" y="142" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Час іти вище:</text>
-  <text x="596" y="180" font-size="15" fill="#e8eef9">• понад місяць</text>
-  <text x="608" y="202" font-size="15" fill="#e8eef9">не легшає</text>
-  <text x="596" y="236" font-size="15" fill="#e8eef9">• важко жити</text>
-  <text x="608" y="258" font-size="15" fill="#e8eef9">звичним життям</text>
-  <text x="596" y="292" font-size="15" fill="#e8eef9">• небезпека для</text>
-  <text x="608" y="314" font-size="15" fill="#e8eef9">себе чи інших:</text>
-  <text x="608" y="346" font-size="15" font-weight="700" fill="#f5a3b8">112 або 103</text>
+  <rect x="560" y="320" width="200" height="64" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="660" y="348" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Невідкладно</text>
+  <text x="660" y="370" font-size="15" fill="#9fb0cc" text-anchor="middle">112 або 103</text>
+  <text x="660" y="304" font-size="15" fill="#9fb0cc" text-anchor="middle">у небезпеці — одразу:</text>
 
-  <text x="400" y="408" font-size="15" fill="#9fb0cc" text-anchor="middle">Що сильніші й триваліші труднощі, то вища сходинка потрібна.</text>
+  <line x1="60" y1="404" x2="740" y2="404" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">Перейти на вищий щабель, коли нижчого не вистачає, — не поразка, а розумний крок.</text>
 </svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="470" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Модель кризового втручання Робертса</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">сім етапів: послідовні, але можуть перекриватися</text>
+<rect x="40" y="100" width="165" height="140" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<circle cx="70" cy="132" r="17" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="70" y="138" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">1</text>
+<text x="54" y="178" font-size="17" fill="#e8eef9" font-weight="700">Оцінка</text>
+<text x="54" y="202" font-size="15" fill="#9fb0cc">небезпека,</text>
+<text x="54" y="222" font-size="15" fill="#9fb0cc">ресурси</text>
+<rect x="225" y="100" width="165" height="140" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="255" cy="132" r="17" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+<text x="255" y="138" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">2</text>
+<text x="239" y="178" font-size="17" fill="#e8eef9" font-weight="700">Контакт</text>
+<text x="239" y="202" font-size="15" fill="#9fb0cc">довіра, повага,</text>
+<text x="239" y="222" font-size="15" fill="#9fb0cc">прийняття</text>
+<rect x="410" y="100" width="165" height="140" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="440" cy="132" r="17" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+<text x="440" y="138" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">3</text>
+<text x="424" y="178" font-size="17" fill="#e8eef9" font-weight="700">Проблеми</text>
+<text x="424" y="202" font-size="15" fill="#9fb0cc">«чому саме</text>
+<text x="424" y="222" font-size="15" fill="#9fb0cc">зараз?»</text>
+<rect x="595" y="100" width="165" height="140" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="625" cy="132" r="17" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+<text x="625" y="138" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">4</text>
+<text x="609" y="178" font-size="17" fill="#e8eef9" font-weight="700">Почуття</text>
+<text x="609" y="202" font-size="15" fill="#9fb0cc">активне</text>
+<text x="609" y="222" font-size="15" fill="#9fb0cc">слухання</text>
+<rect x="132" y="270" width="165" height="140" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="162" cy="302" r="17" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="162" y="308" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">5</text>
+<text x="146" y="348" font-size="17" fill="#e8eef9" font-weight="700">Альтернативи</text>
+<text x="146" y="372" font-size="15" fill="#9fb0cc">нові способи</text>
+<text x="146" y="392" font-size="15" fill="#9fb0cc">впоратися</text>
+<rect x="317" y="270" width="165" height="140" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="347" cy="302" r="17" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="347" y="308" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">6</text>
+<text x="331" y="348" font-size="17" fill="#e8eef9" font-weight="700">План дій</text>
+<text x="331" y="372" font-size="15" fill="#9fb0cc">конкретні кроки,</text>
+<text x="331" y="392" font-size="15" fill="#9fb0cc">сенс події</text>
+<rect x="502" y="270" width="165" height="140" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<circle cx="532" cy="302" r="17" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<text x="532" y="308" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">7</text>
+<text x="516" y="348" font-size="17" fill="#e8eef9" font-weight="700">Подальший</text>
+<text x="516" y="372" font-size="15" fill="#9fb0cc">контакт, зустріч</text>
+<text x="516" y="392" font-size="15" fill="#9fb0cc">через місяць</text>
+<line x1="207" y1="170" x2="223" y2="170" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="392" y1="170" x2="408" y2="170" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="577" y1="170" x2="593" y2="170" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M677,240 C677,258 300,250 214,266" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="299" y1="340" x2="315" y2="340" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="484" y1="340" x2="500" y2="340" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M80,100 C60,80 230,80 245,98" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="40" y="440" font-size="15" fill="#9fb0cc">Етапи 1 і 2 тісно переплетені: добра оцінка — коли людина відчуває, що її почули.</text>
+</svg>

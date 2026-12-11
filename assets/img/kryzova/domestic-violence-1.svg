@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чотири форми домашнього насильства</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за Законом України «Про запобігання та протидію домашньому насильству»</text>
+
+  <line x1="310" y1="160" x2="350" y2="200" stroke="#26395c" stroke-width="2"/>
+  <line x1="490" y1="160" x2="450" y2="200" stroke="#26395c" stroke-width="2"/>
+  <line x1="310" y1="310" x2="350" y2="275" stroke="#26395c" stroke-width="2"/>
+  <line x1="490" y1="310" x2="450" y2="275" stroke="#26395c" stroke-width="2"/>
+
+  <rect x="40" y="100" width="270" height="120" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="60" y="134" font-size="19" font-weight="700" fill="#e8eef9">Фізичне</text>
+  <text x="60" y="166" font-size="16" fill="#e8eef9">ляпаси, штовхання, побої,</text>
+  <text x="60" y="192" font-size="16" fill="#e8eef9">позбавлення волі</text>
+
+  <rect x="490" y="100" width="270" height="120" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="510" y="134" font-size="19" font-weight="700" fill="#e8eef9">Сексуальне</text>
+  <text x="510" y="166" font-size="16" fill="#e8eef9">будь-які дії без згоди,</text>
+  <text x="510" y="192" font-size="16" fill="#e8eef9">примус, зокрема в шлюбі</text>
+
+  <rect x="40" y="255" width="270" height="120" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="289" font-size="19" font-weight="700" fill="#e8eef9">Психологічне</text>
+  <text x="60" y="321" font-size="16" fill="#e8eef9">образи, погрози,</text>
+  <text x="60" y="347" font-size="16" fill="#e8eef9">стеження, ізоляція</text>
+
+  <rect x="490" y="255" width="270" height="120" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="510" y="289" font-size="19" font-weight="700" fill="#e8eef9">Економічне</text>
+  <text x="510" y="321" font-size="16" fill="#e8eef9">забирають гроші, документи,</text>
+  <text x="510" y="347" font-size="16" fill="#e8eef9">забороняють працювати</text>
+
+  <circle cx="400" cy="238" r="72" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="232" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Контроль</text>
+  <text x="400" y="258" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">і страх</text>
+
+  <line x1="60" y1="396" x2="740" y2="396" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="422" font-size="15" fill="#9fb0cc" text-anchor="middle">Форми зазвичай поєднуються. Погрози будь-якою з них — теж насильство.</text>
+</svg>

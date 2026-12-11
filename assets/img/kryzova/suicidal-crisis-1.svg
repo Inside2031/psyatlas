@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Ризик і захист: немає однієї причини</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за матеріалами ВООЗ</text>
+
+  <path d="M388 128 L412 128 L400 108 z" fill="#9fb0cc"/>
+  <line x1="200" y1="100" x2="600" y2="116" stroke="#9fb0cc" stroke-width="4" stroke-linecap="round"/>
+  <line x1="205" y1="100" x2="205" y2="140" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="595" y1="116" x2="595" y2="156" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="400" y1="128" x2="400" y2="360" stroke="#26395c" stroke-width="4"/>
+  <rect x="360" y="356" width="80" height="10" rx="5" fill="#26395c"/>
+
+  <rect x="40" y="140" width="330" height="200" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="205" y="172" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Чинники ризику</text>
+  <text x="62" y="204" font-size="15" fill="#e8eef9">• попередня спроба</text>
+  <text x="62" y="228" font-size="15" fill="#e8eef9">• гострий біль, депресія</text>
+  <text x="62" y="252" font-size="15" fill="#e8eef9">• алкоголь, наркотики</text>
+  <text x="62" y="276" font-size="15" fill="#e8eef9">• ізоляція, самотність</text>
+  <text x="62" y="300" font-size="15" fill="#e8eef9">• насильство, втрати</text>
+  <text x="62" y="324" font-size="15" fill="#e8eef9">• хронічна хвороба, біль</text>
+
+  <rect x="430" y="156" width="330" height="200" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="595" y="188" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Захисні чинники</text>
+  <text x="452" y="220" font-size="15" fill="#e8eef9">• близькі люди поруч</text>
+  <text x="452" y="244" font-size="15" fill="#e8eef9">• розмова без осуду</text>
+  <text x="452" y="268" font-size="15" fill="#e8eef9">• доступна допомога</text>
+  <text x="452" y="292" font-size="15" fill="#e8eef9">• лікування за потреби</text>
+  <text x="452" y="316" font-size="15" fill="#e8eef9">• безпечне середовище</text>
+  <text x="452" y="340" font-size="15" fill="#e8eef9">• навички з емоціями</text>
+
+  <line x1="60" y1="378" x2="740" y2="378" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">На захисні чинники можна вплинути — ми самі можемо стати одним із них.</text>
+</svg>

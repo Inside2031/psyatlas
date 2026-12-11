@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як допомогти людині в кризі</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">чотири кроки за порадами ВООЗ</text>
+
+  <rect x="38" y="100" width="172" height="200" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <circle cx="124" cy="134" r="18" fill="#b9a4ff" fill-opacity="0.35"/>
+  <text x="124" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1</text>
+  <text x="124" y="180" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Помітити</text>
+  <text x="52" y="212" font-size="15" fill="#e8eef9">тривожні сигнали:</text>
+  <text x="52" y="236" font-size="15" fill="#e8eef9">зміни настрою,</text>
+  <text x="52" y="260" font-size="15" fill="#e8eef9">віддалення,</text>
+  <text x="52" y="284" font-size="15" fill="#e8eef9">прощання</text>
+
+  <rect x="222" y="100" width="172" height="200" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="308" cy="134" r="18" fill="#8fb3ff" fill-opacity="0.35"/>
+  <text x="308" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2</text>
+  <text x="308" y="180" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Запитати</text>
+  <text x="236" y="212" font-size="15" fill="#e8eef9">прямо і спокійно;</text>
+  <text x="236" y="236" font-size="15" fill="#e8eef9">запитання</text>
+  <text x="236" y="260" font-size="15" fill="#e8eef9">не підвищує</text>
+  <text x="236" y="284" font-size="15" fill="#e8eef9">ризику</text>
+
+  <rect x="406" y="100" width="172" height="200" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="492" cy="134" r="18" fill="#7fd1c7" fill-opacity="0.35"/>
+  <text x="492" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3</text>
+  <text x="492" y="180" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Вислухати</text>
+  <text x="420" y="212" font-size="15" fill="#e8eef9">без осуду,</text>
+  <text x="420" y="236" font-size="15" fill="#e8eef9">не применшувати;</text>
+  <text x="420" y="260" font-size="15" fill="#e8eef9">залишитися</text>
+  <text x="420" y="284" font-size="15" fill="#e8eef9">поруч</text>
+
+  <rect x="590" y="100" width="172" height="200" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <circle cx="676" cy="134" r="18" fill="#ffc98b" fill-opacity="0.35"/>
+  <text x="676" y="140" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">4</text>
+  <text x="676" y="180" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">З'єднати</text>
+  <text x="604" y="212" font-size="15" fill="#e8eef9">лікар, психолог,</text>
+  <text x="604" y="236" font-size="15" fill="#e8eef9">гаряча лінія;</text>
+  <text x="604" y="260" font-size="15" fill="#e8eef9">запропонувати</text>
+  <text x="604" y="284" font-size="15" fill="#e8eef9">піти разом</text>
+
+  <line x1="210" y1="200" x2="219" y2="200" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="394" y1="200" x2="403" y2="200" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="578" y1="200" x2="587" y2="200" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="38" y="326" width="724" height="62" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="400" y="353" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Небезпека для життя зараз: 112 або 103</text>
+  <text x="400" y="376" font-size="15" fill="#e8eef9" text-anchor="middle">не залишати людину саму, доки не прийде допомога</text>
+</svg>

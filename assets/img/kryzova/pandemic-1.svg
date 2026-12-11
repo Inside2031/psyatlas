@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що робить карантин важким</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">огляд 24 досліджень попередніх епідемій (Брукс і колеги, 2020)</text>
+
+  <rect x="40" y="96" width="232" height="270" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="156" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Під час карантину</text>
+  <text x="56" y="166" font-size="15" fill="#e8eef9">• довго (понад 10 днів)</text>
+  <text x="56" y="198" font-size="15" fill="#e8eef9">• страх заразитися</text>
+  <text x="56" y="230" font-size="15" fill="#e8eef9">• нудьга, фрустрація</text>
+  <text x="56" y="262" font-size="15" fill="#e8eef9">• бракує припасів</text>
+  <text x="56" y="294" font-size="15" fill="#e8eef9">• бракує зрозумілої</text>
+  <text x="68" y="316" font-size="15" fill="#e8eef9">інформації</text>
+
+  <rect x="290" y="96" width="210" height="270" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="395" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Після карантину</text>
+  <text x="306" y="166" font-size="15" fill="#e8eef9">• фінансові втрати</text>
+  <text x="306" y="198" font-size="15" fill="#e8eef9">• стигма: уникання</text>
+  <text x="318" y="220" font-size="15" fill="#e8eef9">і підозра сусідів</text>
+  <text x="306" y="252" font-size="15" fill="#e8eef9">• у частини людей —</text>
+  <text x="318" y="274" font-size="15" fill="#e8eef9">симптоми стресу</text>
+  <text x="318" y="296" font-size="15" fill="#e8eef9">навіть через роки</text>
+
+  <rect x="536" y="96" width="224" height="270" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="648" y="128" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Що пом'якшує</text>
+  <text x="552" y="166" font-size="15" fill="#e8eef9">• коротко, без</text>
+  <text x="564" y="188" font-size="15" fill="#e8eef9">подовжень</text>
+  <text x="552" y="220" font-size="15" fill="#e8eef9">• чітко пояснити,</text>
+  <text x="564" y="242" font-size="15" fill="#e8eef9">навіщо і що робити</text>
+  <text x="552" y="274" font-size="15" fill="#e8eef9">• припаси і гроші</text>
+  <text x="552" y="306" font-size="15" fill="#e8eef9">• «ти захищаєш інших»</text>
+  <text x="552" y="338" font-size="15" fill="#e8eef9">• добровільність</text>
+
+  <line x1="502" y1="231" x2="530" y2="231" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <line x1="60" y1="392" x2="740" y2="392" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="424" font-size="15" fill="#9fb0cc" text-anchor="middle">Добровільний карантин пов'язаний із меншим дистресом, ніж примусовий.</text>
+</svg>

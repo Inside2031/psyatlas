@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Траєкторії вторинної травматизації дружин">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="400" y="44" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">Як змінювався стан дружин ветеранів</text>
+<text x="400" y="70" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">вторинна травматизація через 30–42 роки (Dekel et al., 2023)</text>
+<line x1="120" y1="330" x2="580" y2="330" stroke="#26395c" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="120" y1="330" x2="120" y2="100" stroke="#26395c" stroke-width="2" marker-end="url(#ar)"/>
+<text x="110" y="116" font-size="15" fill="#9fb0cc" text-anchor="end" font-weight="400">більше</text>
+<text x="110" y="330" font-size="15" fill="#9fb0cc" text-anchor="end" font-weight="400">менше</text>
+<text x="120" y="356" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">30 років</text>
+<text x="340.0" y="356" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">35–37</text>
+<text x="560" y="356" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">42 роки</text>
+<polyline points="120,300 340.0,305 560,300" fill="none" stroke="#7fd1c7" stroke-width="4" stroke-linecap="round"/>
+<polyline points="120,200 340.0,250 560,290" fill="none" stroke="#8fb3ff" stroke-width="4" stroke-linecap="round"/>
+<polyline points="120,150 340.0,155 560,150" fill="none" stroke="#f5a3b8" stroke-width="4" stroke-linecap="round"/>
+<polyline points="120,290 340.0,220 560,160" fill="none" stroke="#ffc98b" stroke-width="4" stroke-linecap="round"/>
+<rect x="590" y="106" width="190" height="40" rx="10" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="604" y="132" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="700">Стійкі</text>
+<text x="768" y="132" font-size="15" fill="#e8eef9" text-anchor="end" font-weight="400">68 %</text>
+<rect x="590" y="158" width="190" height="40" rx="10" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="604" y="184" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="700">Відновлення</text>
+<text x="768" y="184" font-size="15" fill="#e8eef9" text-anchor="end" font-weight="400">12 %</text>
+<rect x="590" y="210" width="190" height="40" rx="10" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="604" y="236" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="700">Хронічні</text>
+<text x="768" y="236" font-size="15" fill="#e8eef9" text-anchor="end" font-weight="400">≈10 %</text>
+<rect x="590" y="262" width="190" height="40" rx="10" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="604" y="288" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="700">Відстрочені</text>
+<text x="768" y="288" font-size="15" fill="#e8eef9" text-anchor="end" font-weight="400">≈10 %</text>
+<text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">Лінії схематичні. Більшість дружин залишалися стійкими.</text>
+</g>
+</svg>

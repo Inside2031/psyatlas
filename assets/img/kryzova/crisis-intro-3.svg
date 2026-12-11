@@ -1,33 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
-    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker>
-  </defs>
-  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
-  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Піраміда допомоги в надзвичайних ситуаціях</text>
-  <text x="40" y="72" font-size="15" fill="#9fb0cc">настанови IASC (2007): чотири рівні, які доповнюють один одного</text>
-
-  <path d="M60 400 L740 400 L665 325 L135 325 Z" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
-  <text x="400" y="356" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Базові послуги і безпека</text>
-  <text x="400" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">їжа, вода, житло, медицина, захист — з повагою до гідності</text>
-
-  <path d="M135 320 L665 320 L590 248 L210 248 Z" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
-  <text x="400" y="278" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Підтримка громади і родини</text>
-  <text x="400" y="302" font-size="15" fill="#9fb0cc" text-anchor="middle">возз'єднання родин, школа, групи, спільні обряди</text>
-
-  <path d="M210 243 L590 243 L515 173 L285 173 Z" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
-  <text x="400" y="202" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Цільова підтримка</text>
-  <text x="400" y="225" font-size="15" fill="#9fb0cc" text-anchor="middle">ППД, сімейний лікар</text>
-
-  <path d="M285 168 L515 168 L440 98 L360 98 Z" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
-  <text x="400" y="134" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Спеціалізовані</text>
-  <text x="400" y="156" font-size="15" fill="#9fb0cc" text-anchor="middle">послуги</text>
-
-  <line x1="760" y1="392" x2="760" y2="108" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
-  <text x="745" y="120" font-size="15" fill="#e8eef9" text-anchor="end">менше людей,</text>
-  <text x="745" y="140" font-size="15" fill="#e8eef9" text-anchor="end">більше фаховості</text>
-  <text x="40" y="120" font-size="15" fill="#9fb0cc">ППД — перша</text>
-  <text x="40" y="140" font-size="15" fill="#9fb0cc">психологічна</text>
-  <text x="40" y="160" font-size="15" fill="#9fb0cc">допомога</text>
-  <text x="400" y="432" font-size="15" fill="#9fb0cc" text-anchor="middle">Базового рівня потребують усі; усі рівні мають працювати одночасно.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="470" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Піраміда втручань IASC (2007)</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">психічне здоров'я і психосоціальна підтримка в надзвичайних ситуаціях</text>
+<polygon points="40,440 620,440 582,361 78,361" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="330" y="391.0" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">Базові послуги і безпека</text>
+<text x="330" y="413.0" font-size="15" fill="#9fb0cc" text-anchor="middle">їжа, житло, вода, медицина, безпека</text>
+<polygon points="81,355 579,355 540,276 120,276" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="330" y="306.0" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">Підтримка громади і родини</text>
+<text x="330" y="328.0" font-size="15" fill="#9fb0cc" text-anchor="middle">возз'єднання родин, ритуали, школа</text>
+<polygon points="122,270 538,270 499,191 161,191" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="330" y="221.0" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="700">Цільова неспеціалізована</text>
+<text x="330" y="243.0" font-size="15" fill="#9fb0cc" text-anchor="middle">ППД, навчені працівники</text>
+<polygon points="164,185 496,185 458,106 202,106" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="330" y="136.0" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="700">Спеціалізовані</text>
+<text x="330" y="158.0" font-size="15" fill="#9fb0cc" text-anchor="middle">психолог, психіатр</text>
+<line x1="645" y1="425" x2="645" y2="120" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="658" y="150" font-size="15" fill="#e8eef9">менше людей,</text>
+<text x="658" y="172" font-size="15" fill="#e8eef9">більше фаху</text>
+<text x="658" y="400" font-size="15" fill="#e8eef9">для всіх</text>
+<text x="658" y="270" font-size="15" fill="#9fb0cc">усі рівні</text>
+<text x="658" y="292" font-size="15" fill="#9fb0cc">працюють</text>
+<text x="658" y="314" font-size="15" fill="#9fb0cc">одночасно</text>
 </svg>

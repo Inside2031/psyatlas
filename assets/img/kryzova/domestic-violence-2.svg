@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">«Цикл насильства» Ленор Вокер</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">популярна модель — і що показують дослідження</text>
+
+  <rect x="150" y="98" width="200" height="74" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="250" y="130" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Наростання</text>
+  <text x="250" y="154" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">напруги</text>
+
+  <rect x="40" y="250" width="200" height="74" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="140" y="282" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Гострий</text>
+  <text x="140" y="306" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">інцидент</text>
+
+  <rect x="260" y="250" width="200" height="74" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="360" y="282" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3. «Медовий</text>
+  <text x="360" y="306" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">місяць»</text>
+
+  <path d="M190,174 C160,200 145,220 142,244" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="242" y1="287" x2="256" y2="287" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M360,248 C360,215 340,195 312,176" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <text x="250" y="358" font-size="15" fill="#9fb0cc" text-anchor="middle">вибачення і подарунки підживлюють надію,</text>
+  <text x="250" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">що «тепер усе зміниться»</text>
+
+  <rect x="490" y="98" width="270" height="290" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="510" y="130" font-size="18" font-weight="700" fill="#e8eef9">Що відомо</text>
+  <text x="510" y="162" font-size="15" fill="#e8eef9">• щоденні дзвінки 16 жінкам</text>
+  <text x="522" y="184" font-size="15" fill="#e8eef9">упродовж 2 місяців (2010):</text>
+  <text x="522" y="206" font-size="15" fill="#e8eef9">чіткий цикл лише у 3 парах</text>
+  <text x="510" y="238" font-size="15" fill="#e8eef9">• в інших насильство було</text>
+  <text x="522" y="260" font-size="15" fill="#e8eef9">хаотичним або випадковим</text>
+  <text x="510" y="292" font-size="15" fill="#e8eef9">• «медового місяця» може</text>
+  <text x="522" y="314" font-size="15" fill="#e8eef9">не бути зовсім</text>
+  <text x="510" y="346" font-size="15" fill="#e8eef9">• немає циклу — не означає,</text>
+  <text x="522" y="368" font-size="15" fill="#e8eef9">що немає насильства</text>
+
+  <line x1="60" y1="410" x2="740" y2="410" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="438" font-size="15" fill="#9fb0cc" text-anchor="middle">Модель допомагає зрозуміти надію і повернення, але не описує всі стосунки.</text>
+</svg>

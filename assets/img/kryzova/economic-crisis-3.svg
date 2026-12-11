@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель сімейного стресу</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Конгер і колеги: як фінансові труднощі доходять до дитини</text>
+
+  <rect x="40" y="96" width="210" height="104" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="56" y="126" font-size="16" font-weight="700" fill="#e8eef9">1 Економічні труднощі</text>
+  <text x="56" y="154" font-size="15" fill="#e8eef9">низький дохід,</text>
+  <text x="56" y="176" font-size="15" fill="#e8eef9">утрата роботи, борги</text>
+
+  <rect x="295" y="96" width="210" height="104" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="311" y="126" font-size="16" font-weight="700" fill="#e8eef9">2 Економічний тиск</text>
+  <text x="311" y="154" font-size="15" fill="#e8eef9">бракує на необхідне,</text>
+  <text x="311" y="176" font-size="15" fill="#e8eef9">рахунки не сплатити</text>
+
+  <rect x="550" y="96" width="210" height="104" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="566" y="126" font-size="16" font-weight="700" fill="#e8eef9">3 Дистрес батьків</text>
+  <text x="566" y="154" font-size="15" fill="#e8eef9">тривога, пригніченість,</text>
+  <text x="566" y="176" font-size="15" fill="#e8eef9">гнів</text>
+
+  <rect x="550" y="256" width="210" height="104" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="566" y="286" font-size="16" font-weight="700" fill="#e8eef9">4 Конфлікти батьків</text>
+  <text x="566" y="314" font-size="15" fill="#e8eef9">сварки, менше</text>
+  <text x="566" y="336" font-size="15" fill="#e8eef9">підтримки</text>
+
+  <rect x="295" y="256" width="210" height="104" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="311" y="286" font-size="16" font-weight="700" fill="#e8eef9">5 Виховання</text>
+  <text x="311" y="314" font-size="15" fill="#e8eef9">жорстке, байдуже,</text>
+  <text x="311" y="336" font-size="15" fill="#e8eef9">непослідовне</text>
+
+  <rect x="40" y="256" width="210" height="104" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="56" y="286" font-size="16" font-weight="700" fill="#e8eef9">6 Дитина</text>
+  <text x="56" y="314" font-size="15" fill="#e8eef9">навчання, тривога,</text>
+  <text x="56" y="336" font-size="15" fill="#e8eef9">поведінка</text>
+
+  <line x1="252" y1="148" x2="289" y2="148" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="507" y1="148" x2="544" y2="148" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="655" y1="202" x2="655" y2="250" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="548" y1="308" x2="511" y2="308" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="293" y1="308" x2="256" y2="308" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M600,202 Q470,232 410,252" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+
+  <line x1="60" y1="386" x2="740" y2="386" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">Гроші впливають на дитину переважно через стан і стосунки дорослих.</text>
+</svg>

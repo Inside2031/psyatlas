@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Шість кроків iCOVER">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="400" rx="20" fill="url(#bg)"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="400" y="44" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">iCOVER: допомога побратиму на місці</text>
+<text x="400" y="70" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">шість кроків армії США на основі ізраїльської YaHaLOM</text>
+<rect x="40" y="100" width="220" height="110" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="76" cy="136" r="20" fill="#8fb3ff" fill-opacity="0.35" stroke="#8fb3ff" stroke-width="2"/>
+<text x="76" y="143" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">I</text>
+<text x="106" y="142" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="700">Помітити</text>
+<text x="150" y="182" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">завмер, не реагує</text>
+<line x1="262" y1="155" x2="286" y2="155" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="290" y="100" width="220" height="110" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="326" cy="136" r="20" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="326" y="143" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">C</text>
+<text x="356" y="142" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="700">Контакт</text>
+<text x="400" y="182" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">звернутися на ім'я</text>
+<line x1="512" y1="155" x2="536" y2="155" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="540" y="100" width="220" height="110" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="576" cy="136" r="20" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+<text x="576" y="143" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">O</text>
+<text x="606" y="142" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="700">Підтримка</text>
+<text x="650" y="182" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">«я поруч»</text>
+<rect x="40" y="240" width="220" height="110" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<circle cx="76" cy="276" r="20" fill="#ffc98b" fill-opacity="0.35" stroke="#ffc98b" stroke-width="2"/>
+<text x="76" y="283" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">V</text>
+<text x="106" y="282" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="700">Факти</text>
+<text x="150" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">«де ми зараз?»</text>
+<line x1="262" y1="295" x2="286" y2="295" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="290" y="240" width="220" height="110" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<circle cx="326" cy="276" r="20" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+<text x="326" y="283" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">E</text>
+<text x="356" y="282" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="700">Послідовність</text>
+<text x="400" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">що було, що далі</text>
+<line x1="512" y1="295" x2="536" y2="295" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="540" y="240" width="220" height="110" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="576" cy="276" r="20" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+<text x="576" y="283" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">R</text>
+<text x="606" y="282" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="700">Дія</text>
+<text x="650" y="322" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">просте завдання</text>
+<path d="M 650 212 C 650 228, 150 222, 150 236" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)" stroke-dasharray="5 5"/>
+<text x="400" y="384" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">Мета — повернути людину в теперішнє і до дії, без допиту і сорому.</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Ланки кризової допомоги</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">кожна ланка доповнює іншу</text>
+<rect x="40" y="100" width="160" height="170" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="54" y="136" font-size="18" fill="#e8eef9" font-weight="700">Поговорити</text>
+<text x="54" y="161" font-size="15" fill="#e8eef9">кризова лінія,</text>
+<text x="54" y="182" font-size="15" fill="#e8eef9">чат, сімейний</text>
+<text x="54" y="203" font-size="15" fill="#e8eef9">лікар</text>
+<line x1="202" y1="185" x2="224" y2="185" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="226" y="100" width="160" height="170" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="240" y="136" font-size="18" fill="#e8eef9" font-weight="700">Хто приїде</text>
+<text x="240" y="161" font-size="15" fill="#e8eef9">мобільна</text>
+<text x="240" y="182" font-size="15" fill="#e8eef9">команда вдома</text>
+<text x="240" y="203" font-size="15" fill="#e8eef9">чи по відео</text>
+<line x1="388" y1="185" x2="410" y2="185" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="412" y="100" width="160" height="170" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="426" y="136" font-size="18" fill="#e8eef9" font-weight="700">Куди піти</text>
+<text x="426" y="161" font-size="15" fill="#e8eef9">кризовий</text>
+<text x="426" y="182" font-size="15" fill="#e8eef9">будинок або</text>
+<text x="426" y="203" font-size="15" fill="#e8eef9">лікарня</text>
+<line x1="574" y1="185" x2="596" y2="185" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="598" y="100" width="160" height="170" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="612" y="136" font-size="18" fill="#e8eef9" font-weight="700">Що потім</text>
+<text x="612" y="161" font-size="15" fill="#e8eef9">дзвінки, листи,</text>
+<text x="612" y="182" font-size="15" fill="#e8eef9">план безпеки,</text>
+<text x="612" y="203" font-size="15" fill="#e8eef9">лікування</text>
+<rect x="40" y="296" width="720" height="74" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="60" y="326" font-size="16" fill="#e8eef9" font-weight="700">Найслабше місце — перехід до подальшої допомоги:</text>
+<text x="60" y="352" font-size="15" fill="#e8eef9">лише близько третини скерованих абонентів кризових ліній дійшли до фахівця.</text>
+<text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">Якщо є загроза життю — 112 або 103.</text>
+</svg>

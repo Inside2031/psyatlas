@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="ПТСР у колишніх полонених і ветеранів">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="400" rx="20" fill="url(#bg)"/>
+<g font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="400" y="44" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">Через 42 роки після війни 1973 року</text>
+<text x="400" y="70" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">частка людей з ПТСР (Solomon, 2018)</text>
+<rect x="200" y="134" width="120" height="186" rx="10" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="260" y="122" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">31 %</text>
+<text x="260" y="348" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="700">Колишні полонені</text>
+<text x="260" y="370" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">157 осіб</text>
+<rect x="480" y="290" width="120" height="30" rx="10" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="540" y="278" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">5 %</text>
+<text x="540" y="348" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="700">Ветерани без полону</text>
+<text x="540" y="370" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">100 осіб</text>
+<line x1="140" y1="320" x2="660" y2="320" stroke="#26395c" stroke-width="2"/>
+<text x="400" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">Полонені також мали більше хвороб, ознак запалення і вищу смертність.</text>
+</g>
+</svg>

@@ -1,26 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
-  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
-  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як люди справляються з кризою</text>
-  <text x="40" y="72" font-size="15" fill="#9fb0cc">за посібником ВООЗ з першої психологічної допомоги</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Щоденні опори в тривалій кризі</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">маленькі регулярні кроки замість рідких великих зусиль</text>
 
-  <rect x="40" y="94" width="350" height="280" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
-  <text x="215" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Підтримувати</text>
-  <text x="62" y="170" font-size="15" fill="#e8eef9">• відпочивати і висипатися</text>
-  <text x="62" y="202" font-size="15" fill="#e8eef9">• їсти регулярно, пити воду</text>
-  <text x="62" y="234" font-size="15" fill="#e8eef9">• бути з рідними і друзями</text>
-  <text x="62" y="266" font-size="15" fill="#e8eef9">• говорити з тим, кому довіряєш</text>
-  <text x="62" y="298" font-size="15" fill="#e8eef9">• рухатися</text>
-  <text x="62" y="330" font-size="15" fill="#e8eef9">• безпечно допомагати іншим</text>
+  <line x1="400" y1="250" x2="215" y2="140" stroke="#26395c" stroke-width="2"/>
+  <line x1="400" y1="250" x2="585" y2="140" stroke="#26395c" stroke-width="2"/>
+  <line x1="400" y1="250" x2="170" y2="255" stroke="#26395c" stroke-width="2"/>
+  <line x1="400" y1="250" x2="630" y2="255" stroke="#26395c" stroke-width="2"/>
+  <line x1="400" y1="250" x2="215" y2="370" stroke="#26395c" stroke-width="2"/>
+  <line x1="400" y1="250" x2="585" y2="370" stroke="#26395c" stroke-width="2"/>
 
-  <rect x="410" y="94" width="350" height="280" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
-  <text x="585" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Уникати</text>
-  <text x="432" y="170" font-size="15" fill="#e8eef9">• алкоголь, куріння, наркотики</text>
-  <text x="432" y="202" font-size="15" fill="#e8eef9">• спати цілими днями</text>
-  <text x="432" y="234" font-size="15" fill="#e8eef9">• працювати без відпочинку</text>
-  <text x="432" y="266" font-size="15" fill="#e8eef9">• ізолюватися від людей</text>
-  <text x="432" y="298" font-size="15" fill="#e8eef9">• нехтувати гігієною</text>
-  <text x="432" y="330" font-size="15" fill="#e8eef9">• зриватися на інших</text>
+  <circle cx="400" cy="250" r="78" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="242" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">кілька хвилин</text>
+  <text x="400" y="266" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">щодня</text>
 
-  <text x="400" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">Шкідливі способи дають швидку полегкість, але згодом посилюють стрес.</text>
+  <rect x="110" y="104" width="210" height="72" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="215" y="134" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Розпорядок</text>
+  <text x="215" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">кілька «якорів» дня</text>
+
+  <rect x="480" y="104" width="210" height="72" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="585" y="134" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Сон</text>
+  <text x="585" y="158" font-size="15" fill="#9fb0cc" text-anchor="middle">режим, менше новин</text>
+
+  <rect x="60" y="219" width="220" height="72" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="170" y="249" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Рух</text>
+  <text x="170" y="273" font-size="15" fill="#9fb0cc" text-anchor="middle">будь-який, що вдається</text>
+
+  <rect x="520" y="219" width="220" height="72" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="630" y="249" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Люди</text>
+  <text x="630" y="273" font-size="15" fill="#9fb0cc" text-anchor="middle">дзвінок, зустріч, група</text>
+
+  <rect x="110" y="334" width="210" height="72" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="215" y="364" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Цінності</text>
+  <text x="215" y="388" font-size="15" fill="#9fb0cc" text-anchor="middle">один маленький крок</text>
+
+  <rect x="480" y="334" width="210" height="72" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="585" y="364" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Доброта до себе</text>
+  <text x="585" y="388" font-size="15" fill="#9fb0cc" text-anchor="middle">як до друга в біді</text>
+
+  <text x="400" y="440" font-size="15" fill="#9fb0cc" text-anchor="middle">Не обов'язково все одразу: почніть з однієї опори, яка найлегше вписується в день.</text>
 </svg>
