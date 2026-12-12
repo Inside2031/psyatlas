@@ -118,8 +118,11 @@ window.PSY = window.PSY || {};
         V.people.slice().sort(function (a, b) { return surname(a).localeCompare(surname(b), "uk"); }) : BY_TIME;
       list = list.filter(function (p) { return (!pState.c || p.cat === pState.c) && (!q || low(p.name).indexOf(q) >= 0); });
       $("#pplGrid", el).innerHTML = list.map(function (p) {
-        return '<a class="vis-pcard" href="#/person/' + p.id + '">' + ava(p) + '<div><h3>' + esc(p.name) + '</h3><span class="vis-life">' + esc(p.life) + '</span>' +
-          '<p>' + esc(p.idea) + '</p>' + catChip(p.cat) + '</div></a>';
+        var ev = V.timeline.filter(function (e) { return e.p.indexOf(p.id) >= 0; }).length;
+        return '<a class="vis-pcard" href="#/person/' + p.id + '">' + ava(p) + '<div><h3>' + esc(p.name) + '</h3><span class="vis-life">' + esc(p.life) + ' · ' + esc(p.country) + '</span>' +
+          (p.short ? '<p class="vis-short">' + esc(p.short) + '</p>' : '') + '<p>' + esc(p.idea) + '</p>' +
+          '<div class="vis-pfoot">' + catChip(p.cat) + '<span class="vis-count">' + PSY.icon("book") + p.articles.length + ' ' + words(p.articles.length, "стаття", "статті", "статей") + '</span>' +
+          (ev ? '<span class="vis-count">' + PSY.icon("timeline") + ev + ' ' + words(ev, "подія", "події", "подій") + '</span>' : '') + '</div></div></a>';
       }).join("");
       $("#pplNone", el).hidden = list.length > 0;
     }
@@ -140,21 +143,58 @@ window.PSY = window.PSY || {};
     var p = PEOPLE[id]; if (!p) return false;
     var i = BY_TIME.indexOf(p), prev = BY_TIME[i - 1], next = BY_TIME[i + 1];
     var events = V.timeline.filter(function (e) { return e.p.indexOf(id) >= 0; });
-    var same = BY_TIME.filter(function (x) { return x.cat === p.cat && x !== p; });
-    el.innerHTML = '<div class="vis-person-page"><a class="ghost-btn sm g-back" href="#/people">' + PSY.icon("arrowLeft") + 'Усі вчені</a>' +
+    var linked = {}; (p.links || []).forEach(function (l) { linked[l.id] = 1; });
+    var same = BY_TIME.filter(function (x) { return x.cat === p.cat && x !== p && !linked[x.id]; });
+    var G = PSY.glossaryData || {}, A = arts();
+    var REL = { "учитель": "Учитель", "учень": "Учень", "колега": "Колега", "співавтор": "Співавтор", "опонент": "Опонент", "вплинув на": "Вплинув на", "під впливом": "Під впливом" };
+    function sec(icon, title, body, cls) { return '<section class="vis-sec' + (cls ? " " + cls : "") + '"><h2>' + PSY.icon(icon) + title + '</h2>' + body + '</section>'; }
+    function quote(aid) {
+      var q = p.snip && p.snip[aid]; if (!q) return "";
+      if (typeof q === "string") return '<p class="vis-quote">' + esc(q) + '</p>';
+      var t = q[0], a = q[1], b = q[2];
+      return '<p class="vis-quote">' + esc(t.slice(0, a)) + '<mark>' + esc(t.slice(a, b)) + '</mark>' + esc(t.slice(b)) + '</p>';
+    }
+    function artItem(aid) {
+      var e = A[aid]; if (!e) return "";
+      return '<li><a class="vis-aref" href="' + artHref(aid) + '">' + PSY.icon(e.meta.icon) + '<span><b>' + esc(e.meta.title) + '</b><small>' + esc(e.sec.title) + "</small></span></a>" + quote(aid) + '</li>';
+    }
+    var arts6 = p.articles.slice(0, 6), artsRest = p.articles.slice(6);
+    var html = '<div class="vis-person-page"><a class="ghost-btn sm g-back" href="#/people">' + PSY.icon("arrowLeft") + 'Усі вчені</a>' +
       '<header class="vis-phead">' + ava(p, "xl") + '<div><h1>' + esc(p.name) + '</h1>' +
       '<div class="vis-pmeta"><span>' + PSY.icon("clock") + esc(p.life) + '</span><span>' + PSY.icon("compass") + esc(p.country) + '</span>' + catChip(p.cat) + '</div></div></header>' +
       '<p class="lead vis-idea">' + esc(p.idea) + '</p>' +
-      '<section class="vis-sec"><h2>Головне</h2><ul class="vis-facts">' + p.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join("") + '</ul></section>' +
-      (events.length ? '<section class="vis-sec"><h2>' + PSY.icon("timeline") + 'На стрічці історії</h2><ol class="vis-events">' + events.map(function (e) {
-        return '<li><b>' + esc(e.y) + '</b><span>' + esc(e.t) + '</span></li>';
-      }).join("") + '</ol><a class="ghost-btn sm" href="#/timeline">Уся стрічка' + PSY.icon("arrowRight") + '</a></section>' : '') +
-      (p.articles.length ? '<section class="vis-sec"><h2>' + PSY.icon("book") + 'Де про це читати</h2><div class="vis-arts">' + p.articles.map(artLink).join("") + '</div></section>' : '') +
-      (same.length ? '<section class="vis-sec"><h2>' + PSY.icon("people") + 'Той самий напрям</h2><div class="vis-chips">' + same.map(chip).join("") + '</div></section>' : '') +
-      '<nav class="pager">' +
+      (p.short ? '<p class="vis-known-line"><b>Чим відомий:</b> ' + esc(p.short) + '</p>' : '') +
+      '<div class="vis-stats"><span>' + PSY.icon("book") + '<b>' + p.articles.length + '</b> ' + words(p.articles.length, "стаття", "статті", "статей") + ' на сайті</span>' +
+      (events.length ? '<span>' + PSY.icon("timeline") + '<b>' + events.length + '</b> ' + words(events.length, "подія", "події", "подій") + ' на стрічці</span>' : '') +
+      ((p.concepts || []).length ? '<span>' + PSY.icon("glossary") + '<b>' + p.concepts.length + '</b> ' + words(p.concepts.length, "поняття", "поняття", "понять") + '</span>' : '') + '</div>';
+    if (p.bio && p.bio.length) html += sec("user", "Життєвий шлях", '<div class="vis-bio">' + p.bio.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join("") + '</div>');
+    if (p.known && p.known.length) html += sec("bulb", "Чим відомий", '<div class="vis-known">' + p.known.map(function (k) { return '<div class="vis-kcard"><h3>' + esc(k.t) + '</h3><p>' + esc(k.d) + '</p></div>'; }).join("") + '</div>');
+    else html += sec("bulb", "Головне", '<ul class="vis-facts">' + p.facts.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join("") + '</ul>');
+    if (p.works && p.works.length) html += sec("note", "Головні праці і дослідження", '<ol class="vis-works">' + p.works.map(function (w) { return '<li><span class="vis-wy">' + esc(w.y) + '</span><div><b>' + esc(w.t) + '</b><p>' + esc(w.d) + '</p></div></li>'; }).join("") + '</ol>');
+    var cs = (p.concepts || []).filter(function (k) { return G[k]; });
+    if (cs.length) html += sec("glossary", "Поняття на сайті", '<div class="vis-chips">' + cs.map(function (k) { return '<a class="vis-term" href="#/glossary?t=' + encodeURIComponent(k) + '" title="' + esc((G[k].def || "").slice(0, 160)) + '">' + esc(G[k].term) + '</a>'; }).join("") + '</div>');
+    if (p.articles.length) html += sec("book", "Про це в статтях сайту", '<ul class="vis-arefs">' + arts6.map(artItem).join("") + '</ul>' +
+      (artsRest.length ? '<ul class="vis-arefs" id="pArtsMore" hidden>' + artsRest.map(artItem).join("") + '</ul><button class="ghost-btn sm" id="pArtsBtn">Ще ' + artsRest.length + ' ' + words(artsRest.length, "стаття", "статті", "статей") + PSY.icon("chevron") + '</button>' : ''));
+    if (events.length) html += sec("timeline", "На стрічці історії", '<ol class="vis-events">' + events.map(function (e) {
+      return '<li><b>' + esc(e.y) + '</b><span>' + esc(e.t) + (e.a && A[e.a] ? ' · <a href="' + artHref(e.a) + '">' + esc(A[e.a].meta.title) + '</a>' : '') + '</span></li>';
+    }).join("") + '</ol><a class="ghost-btn sm" href="#/timeline">Уся стрічка' + PSY.icon("arrowRight") + '</a>');
+    var links = (p.links || []).filter(function (l) { return PEOPLE[l.id]; });
+    if (links.length) html += sec("people", "Пов'язані вчені", '<ul class="vis-links">' + links.map(function (l) {
+      return '<li><span class="vis-rel">' + esc(REL[l.rel] || l.rel) + '</span>' + chip(PEOPLE[l.id]) + (l.note ? '<small>' + esc(l.note) + '</small>' : '') + '</li>';
+    }).join("") + '</ul>');
+    if (p.legacy) html += sec("growth", "Що лишилося сьогодні", '<p class="vis-text">' + esc(p.legacy) + '</p>');
+    if (p.fun && p.fun.length) html += sec("spark", "Цікаво", '<ul class="vis-fun">' + p.fun.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join("") + '</ul>');
+    if (same.length) html += sec("circles", "Той самий напрям", '<div class="vis-chips">' + same.map(chip).join("") + '</div>');
+    if (p.sources && p.sources.length) html += sec("link", "Джерела", '<ol class="vis-src">' + p.sources.map(function (x) {
+      return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.title) + '</a><small>' + esc(x.publisher) + (x.year ? ", " + esc(x.year) : "") + '</small></li>';
+    }).join("") + '</ol>');
+    html += '<nav class="pager">' +
       (prev ? '<a class="pager-prev" href="#/person/' + prev.id + '">' + PSY.icon("arrowLeft") + '<span><small>Раніше</small>' + esc(prev.name) + '</span></a>' : '<span></span>') +
       (next ? '<a class="pager-next" href="#/person/' + next.id + '"><span><small>Пізніше</small>' + esc(next.name) + '</span>' + PSY.icon("arrowRight") + '</a>' : '<span></span>') +
       '</nav></div>';
+    el.innerHTML = html;
+    var mb = $("#pArtsBtn", el);
+    if (mb) mb.addEventListener("click", function () { $("#pArtsMore", el).hidden = false; mb.remove(); });
     return p;
   }
 

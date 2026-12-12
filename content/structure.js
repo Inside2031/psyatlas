@@ -3,7 +3,7 @@
    each article lives in content/<section id>/<article id>.js. */
 window.PSY = window.PSY || {};
 /* Bump after editing articles so browsers reload them. */
-PSY.contentVersion = 11;
+PSY.contentVersion = 12;
 PSY.sections = [
   {
     id: "zagalna",
