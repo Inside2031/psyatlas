@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Брати і сестри впродовж життя</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">що найчастіше змінюється на кожному етапі</text>
+
+  <line x1="70" y1="132" x2="730" y2="132" stroke="#26395c" stroke-width="4"/>
+  <circle cx="102" cy="132" r="12" fill="#ffc98b"/>
+  <circle cx="251" cy="132" r="12" fill="#8fb3ff"/>
+  <circle cx="400" cy="132" r="12" fill="#b9a4ff"/>
+  <circle cx="549" cy="132" r="12" fill="#7fd1c7"/>
+  <circle cx="698" cy="132" r="12" fill="#f5a3b8"/>
+
+  <rect x="32" y="166" width="140" height="210" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="102" y="194" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Поява малюка</text>
+  <text x="44" y="226" font-size="15" fill="#e8eef9">ревнощі</text>
+  <text x="44" y="252" font-size="15" fill="#e8eef9">регресія</text>
+  <text x="44" y="278" font-size="15" fill="#e8eef9">потреба</text>
+  <text x="44" y="298" font-size="15" fill="#e8eef9">в окремому</text>
+  <text x="44" y="318" font-size="15" fill="#e8eef9">часі з мамою</text>
+  <text x="44" y="344" font-size="15" fill="#e8eef9">чи татом</text>
+
+  <rect x="181" y="166" width="140" height="210" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="251" y="194" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Дитинство</text>
+  <text x="193" y="226" font-size="15" fill="#e8eef9">ігри і сварки</text>
+  <text x="193" y="252" font-size="15" fill="#e8eef9">вчаться</text>
+  <text x="193" y="272" font-size="15" fill="#e8eef9">домовлятися</text>
+  <text x="193" y="298" font-size="15" fill="#e8eef9">порівнюють,</text>
+  <text x="193" y="318" font-size="15" fill="#e8eef9">хто улюбленець</text>
+
+  <rect x="330" y="166" width="140" height="210" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="400" y="194" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Підлітки</text>
+  <text x="342" y="226" font-size="15" fill="#e8eef9">старші —</text>
+  <text x="342" y="246" font-size="15" fill="#e8eef9">приклад</text>
+  <text x="342" y="272" font-size="15" fill="#e8eef9">порадники,</text>
+  <text x="342" y="292" font-size="15" fill="#e8eef9">але й ризики:</text>
+  <text x="342" y="312" font-size="15" fill="#e8eef9">алкоголь</text>
+
+  <rect x="479" y="166" width="140" height="210" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="549" y="194" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Дорослість</text>
+  <text x="491" y="226" font-size="15" fill="#e8eef9">рідше бачаться,</text>
+  <text x="491" y="252" font-size="15" fill="#e8eef9">менше сварок,</text>
+  <text x="491" y="278" font-size="15" fill="#e8eef9">глибші розмови,</text>
+  <text x="491" y="304" font-size="15" fill="#e8eef9">підтримка</text>
+
+  <rect x="628" y="166" width="140" height="210" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="698" y="194" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Пізні роки</text>
+  <text x="640" y="226" font-size="15" fill="#e8eef9">спільний</text>
+  <text x="640" y="246" font-size="15" fill="#e8eef9">догляд</text>
+  <text x="640" y="272" font-size="15" fill="#e8eef9">старі образи</text>
+  <text x="640" y="292" font-size="15" fill="#e8eef9">і фаворитизм</text>
+  <text x="640" y="318" font-size="15" fill="#e8eef9">тепло захищає</text>
+  <text x="640" y="338" font-size="15" fill="#e8eef9">від самотності</text>
+
+  <text x="400" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">Переломні моменти — шанс зблизитися або віддалитися</text>
+</svg>

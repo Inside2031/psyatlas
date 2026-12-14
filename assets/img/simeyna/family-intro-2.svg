@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Модель ABC-X і подвійна модель</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Маккаббін і Паттерсон, 1983: що відбувається до кризи і після неї</text>
+
+  <text x="140" y="104" font-size="16" font-weight="700" fill="#9fb0cc" text-anchor="middle">До кризи</text>
+  <rect x="30" y="116" width="220" height="56" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="46" y="140" font-size="17" font-weight="700" fill="#e8eef9">A · стресор</text>
+  <text x="46" y="162" font-size="15" fill="#e8eef9">втрата роботи, хвороба</text>
+  <rect x="30" y="184" width="220" height="56" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="46" y="208" font-size="17" font-weight="700" fill="#e8eef9">B · ресурси</text>
+  <text x="46" y="230" font-size="15" fill="#e8eef9">гроші, рідні, навички</text>
+  <rect x="30" y="252" width="220" height="56" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="46" y="276" font-size="17" font-weight="700" fill="#e8eef9">C · значення</text>
+  <text x="46" y="298" font-size="15" fill="#e8eef9">як сім'я розуміє подію</text>
+
+  <line x1="252" y1="144" x2="312" y2="198" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="252" y1="212" x2="312" y2="212" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="252" y1="280" x2="312" y2="226" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="316" y="170" width="150" height="84" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="391" y="206" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">X · криза</text>
+  <text x="391" y="232" font-size="15" fill="#e8eef9" text-anchor="middle">або її немає</text>
+
+  <text x="640" y="104" font-size="16" font-weight="700" fill="#9fb0cc" text-anchor="middle">Після кризи</text>
+  <line x1="468" y1="212" x2="508" y2="212" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="512" y="170" width="256" height="84" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="528" y="200" font-size="16" font-weight="700" fill="#e8eef9">ресурси і способи</text>
+  <text x="528" y="222" font-size="16" font-weight="700" fill="#e8eef9">подолання:</text>
+  <text x="528" y="244" font-size="15" fill="#e8eef9">власні та зовнішні</text>
+  <line x1="590" y1="256" x2="560" y2="296" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="690" y1="256" x2="720" y2="296" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="470" y="300" width="150" height="48" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="545" y="330" font-size="15" fill="#e8eef9" text-anchor="middle">добре відновлення</text>
+  <rect x="632" y="300" width="140" height="48" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="702" y="330" font-size="15" fill="#e8eef9" text-anchor="middle">важке відновлення</text>
+
+  <rect x="30" y="368" width="740" height="52" rx="12" fill="#9fb0cc" fill-opacity="0.12" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="400" font-size="15" fill="#e8eef9" text-anchor="middle">Середовище — громада, робота, культура — впливає на кожен складник моделі</text>
+</svg>

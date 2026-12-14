@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Тайм-аут крок за кроком</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за порадами CDC для батьків малюків</text>
+
+  <rect x="40" y="96" width="160" height="120" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="120" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Попередити</text>
+  <text x="120" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">спокійно,</text>
+  <text x="120" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">дати шанс</text>
+  <text x="120" y="200" font-size="15" fill="#e8eef9" text-anchor="middle">виправитися</text>
+
+  <rect x="230" y="96" width="160" height="120" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="310" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Пояснити</text>
+  <text x="310" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">один раз,</text>
+  <text x="310" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">без лекцій</text>
+
+  <rect x="420" y="96" width="160" height="120" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="500" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Стілець</text>
+  <text x="500" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">1 хв на рік</text>
+  <text x="500" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">віку, без уваги</text>
+
+  <rect x="610" y="96" width="150" height="120" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="685" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">4. Завершити</text>
+  <text x="685" y="156" font-size="15" fill="#e8eef9" text-anchor="middle">після тиші,</text>
+  <text x="685" y="178" font-size="15" fill="#e8eef9" text-anchor="middle">повторити</text>
+  <text x="685" y="200" font-size="15" fill="#e8eef9" text-anchor="middle">інструкцію</text>
+
+  <line x1="200" y1="156" x2="226" y2="156" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="390" y1="156" x2="416" y2="156" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="580" y1="156" x2="606" y2="156" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="685" y1="216" x2="685" y2="246" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="430" y="250" width="330" height="56" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="595" y="284" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">5. Похвалити наступну добру дію</text>
+
+  <rect x="40" y="250" width="360" height="160" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="60" y="280" font-size="17" font-weight="700" fill="#e8eef9">Ніколи</text>
+  <text x="60" y="308" font-size="15" fill="#e8eef9">• темна кімната, шафа, комора</text>
+  <text x="60" y="332" font-size="15" fill="#e8eef9">• крик, сварка, суперечка</text>
+  <text x="60" y="356" font-size="15" fill="#e8eef9">• погрози без виконання</text>
+  <text x="60" y="380" font-size="15" fill="#e8eef9">• мала дитина надовго сама</text>
+
+  <rect x="430" y="326" width="330" height="84" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="446" y="356" font-size="17" font-weight="700" fill="#e8eef9">Дитина просто засмучена?</text>
+  <text x="446" y="384" font-size="15" fill="#e8eef9">«Тайм-ін»: побути поруч</text>
+</svg>

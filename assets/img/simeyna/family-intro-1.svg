@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Лінійна і кругова причинність</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">та сама ситуація — два способи пояснення</text>
+
+  <rect x="30" y="92" width="270" height="270" rx="16" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="165" y="124" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Лінійне пояснення</text>
+  <rect x="65" y="150" width="200" height="44" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="165" y="178" font-size="16" fill="#e8eef9" text-anchor="middle">Син лінивий</text>
+  <line x1="165" y1="196" x2="165" y2="236" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="65" y="240" width="200" height="44" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="165" y="268" font-size="16" fill="#e8eef9" text-anchor="middle">Погано вчиться</text>
+  <text x="165" y="318" font-size="15" fill="#9fb0cc" text-anchor="middle">одна причина,</text>
+  <text x="165" y="340" font-size="15" fill="#9fb0cc" text-anchor="middle">один «винний»</text>
+
+  <rect x="320" y="92" width="450" height="270" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="545" y="124" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Системне пояснення</text>
+  <rect x="445" y="138" width="200" height="40" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="545" y="164" font-size="15" fill="#e8eef9" text-anchor="middle">Син відстає</text>
+  <rect x="560" y="214" width="200" height="40" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="660" y="240" font-size="15" fill="#e8eef9" text-anchor="middle">Мама більше контролює</text>
+  <rect x="445" y="300" width="200" height="40" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="545" y="326" font-size="15" fill="#e8eef9" text-anchor="middle">Син уникає уроків</text>
+  <rect x="330" y="214" width="200" height="40" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="430" y="240" font-size="15" fill="#e8eef9" text-anchor="middle">Мама ще більше тисне</text>
+  <path d="M645,165 Q680,175 675,210" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M672,256 Q675,305 650,318" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M442,318 Q418,305 420,258" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <path d="M415,212 Q410,170 441,160" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <line x1="60" y1="384" x2="740" y2="384" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="412" font-size="16" fill="#e8eef9" text-anchor="middle">Корисне питання не «хто почав», а «де можна розірвати коло».</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Задоволеність життям після розлучення</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">спрощена схема двох основних траєкторій</text>
+
+  <line x1="90" y1="100" x2="90" y2="330" stroke="#26395c" stroke-width="2"/>
+  <line x1="90" y1="330" x2="560" y2="330" stroke="#26395c" stroke-width="2"/>
+  <text x="70" y="112" font-size="15" fill="#9fb0cc" text-anchor="end">вище</text>
+  <text x="70" y="330" font-size="15" fill="#9fb0cc" text-anchor="end">нижче</text>
+  <text x="325" y="356" font-size="15" fill="#9fb0cc" text-anchor="middle">роки після розлучення</text>
+  <line x1="160" y1="100" x2="160" y2="330" stroke="#9fb0cc" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="160" y="380" font-size="15" fill="#9fb0cc" text-anchor="middle">розлучення</text>
+
+  <path d="M100,150 C130,150 150,152 160,165 C180,190 200,170 240,160 C320,152 440,150 550,150" fill="none" stroke="#7fd1c7" stroke-width="4"/>
+  <path d="M100,160 C130,160 150,170 160,200 C190,270 260,290 340,285 C430,280 500,275 550,272" fill="none" stroke="#f5a3b8" stroke-width="4"/>
+
+  <rect x="585" y="110" width="180" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="675" y="142" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">≈ 72 %</text>
+  <text x="675" y="168" font-size="15" fill="#e8eef9" text-anchor="middle">майже без змін:</text>
+  <text x="675" y="190" font-size="15" fill="#e8eef9" text-anchor="middle">стійкість</text>
+
+  <rect x="585" y="230" width="180" height="96" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="675" y="262" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">15–20 %</text>
+  <text x="675" y="288" font-size="15" fill="#e8eef9" text-anchor="middle">довго і важко:</text>
+  <text x="675" y="310" font-size="15" fill="#e8eef9" text-anchor="middle">потрібна підтримка</text>
+
+  <text x="400" y="406" font-size="15" fill="#9fb0cc" text-anchor="middle">За оглядом Сбарри і колег (2015); решта людей має проміжні траєкторії.</text>
+</svg>

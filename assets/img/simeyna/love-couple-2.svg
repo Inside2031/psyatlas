@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як відповісти на хорошу новину</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">«Мене взяли на курси, про які я мріяла!»</text>
+  <text x="285" y="108" font-size="16" font-weight="700" fill="#9fb0cc" text-anchor="middle">Конструктивна</text>
+  <text x="565" y="108" font-size="16" font-weight="700" fill="#9fb0cc" text-anchor="middle">Руйнівна</text>
+  <text x="80" y="190" font-size="16" font-weight="700" fill="#9fb0cc" text-anchor="middle">Активна</text>
+  <text x="80" y="320" font-size="16" font-weight="700" fill="#9fb0cc" text-anchor="middle">Пасивна</text>
+  <rect x="150" y="122" width="270" height="116" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="166" y="150" font-size="17" font-weight="700" fill="#e8eef9">Інтерес і захват</text>
+  <text x="166" y="178" font-size="15" fill="#e8eef9">«Чудово! Розкажи,</text>
+  <text x="166" y="200" font-size="15" fill="#e8eef9">як ти дізналася?»</text>
+  <text x="404" y="226" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="end">зближує</text>
+  <rect x="430" y="122" width="270" height="116" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="446" y="150" font-size="17" font-weight="700" fill="#e8eef9">Знецінення</text>
+  <text x="446" y="178" font-size="15" fill="#e8eef9">«А хто сидітиме</text>
+  <text x="446" y="200" font-size="15" fill="#e8eef9">з дітьми?»</text>
+  <text x="684" y="226" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="end">ранить</text>
+  <rect x="150" y="252" width="270" height="116" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="166" y="280" font-size="17" font-weight="700" fill="#e8eef9">Мляве «добре»</text>
+  <text x="166" y="308" font-size="15" fill="#e8eef9">«Добре» —</text>
+  <text x="166" y="330" font-size="15" fill="#e8eef9">і далі в телефон</text>
+  <text x="404" y="356" font-size="15" font-weight="700" fill="#8fb3ff" text-anchor="end">мало дає</text>
+  <rect x="430" y="252" width="270" height="116" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="446" y="280" font-size="17" font-weight="700" fill="#e8eef9">Ігнорування</text>
+  <text x="446" y="308" font-size="15" fill="#e8eef9">«А в мене сьогодні</text>
+  <text x="446" y="330" font-size="15" fill="#e8eef9">на роботі таке...»</text>
+  <text x="684" y="356" font-size="15" font-weight="700" fill="#ffc98b" text-anchor="end">віддаляє</text>
+  <line x1="40" y1="392" x2="760" y2="392" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="422" font-size="15" fill="#9fb0cc" text-anchor="middle">Близькість підтримує лише активно-конструктивна відповідь (Gable et al., 2004).</text>
+</svg>

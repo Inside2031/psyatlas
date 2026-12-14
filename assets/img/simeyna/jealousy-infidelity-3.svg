@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Відновлення після зради: три етапи</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">за клінічною моделлю Баукома, Снайдера і колег</text>
+
+  <rect x="40" y="96" width="220" height="190" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="150" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Впоратися</text>
+  <text x="150" y="150" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">з ударом</text>
+  <text x="56" y="184" font-size="15" fill="#e8eef9">• менше хаосу</text>
+  <text x="56" y="210" font-size="15" fill="#e8eef9">• чіткі межі</text>
+  <text x="56" y="236" font-size="15" fill="#e8eef9">• емоції, які можна</text>
+  <text x="70" y="258" font-size="15" fill="#e8eef9">почути</text>
+
+  <rect x="290" y="96" width="220" height="190" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Зрозуміти</text>
+  <text x="400" y="150" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">контекст</text>
+  <text x="306" y="184" font-size="15" fill="#e8eef9">• що в стосунках,</text>
+  <text x="306" y="210" font-size="15" fill="#e8eef9">обставинах і людях</text>
+  <text x="306" y="236" font-size="15" fill="#e8eef9">зробило це можливим</text>
+  <text x="306" y="262" font-size="15" fill="#9fb0cc">не виправдання</text>
+
+  <rect x="540" y="96" width="220" height="190" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="650" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Рухатися</text>
+  <text x="650" y="150" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">далі</text>
+  <text x="556" y="184" font-size="15" fill="#e8eef9">• збалансований</text>
+  <text x="556" y="210" font-size="15" fill="#e8eef9">погляд на подію</text>
+  <text x="556" y="236" font-size="15" fill="#e8eef9">• відмова від</text>
+  <text x="556" y="262" font-size="15" fill="#e8eef9">«права карати»</text>
+
+  <line x1="262" y1="190" x2="286" y2="190" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="512" y1="190" x2="536" y2="190" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="610" y1="288" x2="520" y2="322" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="690" y1="288" x2="690" y2="322" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="330" y="326" width="230" height="50" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="445" y="357" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">залишитися разом</text>
+  <rect x="572" y="326" width="196" height="50" rx="12" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="670" y="356" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">розійтися без війни</text>
+
+  <line x1="40" y1="398" x2="760" y2="398" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">Рішення краще ухвалювати після стабілізації, а не в перші дні шоку.</text>
+</svg>

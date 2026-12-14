@@ -85,6 +85,7 @@ window.PSY = window.PSY || {};
     "k-osnovy": "blue", "k-tryvoga": "violet", "k-rozlady": "rose", "k-likuvannya": "mint",
     "kr-osnovy": "blue", "kr-gostri": "rose", "kr-kolektyvni": "peach", "kr-dopomoga": "mint",
     "vn-travma": "violet", "vn-viyskovi": "blue", "vn-tsyvilni": "peach",
+    "sm-osnovy": "blue", "sm-para": "rose", "sm-batky": "peach", "sm-pokolinnya": "mint",
     "pd-osnovy": "blue", "pd-navchannya": "violet", "pd-klas": "peach", "pd-riznomanittya": "mint",
     "pf-osnovy": "blue", "pf-khimiya": "violet", "pf-mozok": "mint", "pf-tilo": "rose" };
   function tone(g) { return GROUP_TONE[g && g.id] || "blue"; }

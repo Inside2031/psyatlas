@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як рахують розлучення</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">два показники відповідають на різні питання</text>
+
+  <rect x="40" y="94" width="300" height="300" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="190" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Річний коефіцієнт</text>
+  <text x="190" y="150" font-size="15" fill="#9fb0cc" text-anchor="middle">розлучень на 1000 мешканців</text>
+  <text x="190" y="206" font-size="34" font-weight="700" fill="#8fb3ff" text-anchor="middle">0,6 – 3,6</text>
+  <text x="190" y="234" font-size="15" fill="#e8eef9" text-anchor="middle">діапазон у країнах ОЕСР,</text>
+  <text x="190" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">2022 рік</text>
+  <text x="58" y="310" font-size="15" fill="#9fb0cc">Не каже, яка частка шлюбів</text>
+  <text x="58" y="334" font-size="15" fill="#9fb0cc">колись розпадеться</text>
+
+  <rect x="370" y="94" width="390" height="300" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="565" y="126" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Скільки перших шлюбів тривають</text>
+  <text x="565" y="150" font-size="15" fill="#9fb0cc" text-anchor="middle">США, опитування 2006–2010</text>
+
+  <text x="390" y="196" font-size="15" fill="#e8eef9">10 років</text>
+  <rect x="470" y="182" width="270" height="20" rx="6" fill="#26395c"/>
+  <rect x="470" y="182" width="184" height="20" rx="6" fill="#7fd1c7" fill-opacity="0.7"/>
+  <text x="660" y="198" font-size="15" fill="#e8eef9">68 % жінки</text>
+  <rect x="470" y="210" width="270" height="20" rx="6" fill="#26395c"/>
+  <rect x="470" y="210" width="189" height="20" rx="6" fill="#b9a4ff" fill-opacity="0.7"/>
+  <text x="665" y="226" font-size="15" fill="#e8eef9">70 % чол.</text>
+
+  <text x="390" y="276" font-size="15" fill="#e8eef9">20 років</text>
+  <rect x="470" y="262" width="270" height="20" rx="6" fill="#26395c"/>
+  <rect x="470" y="262" width="140" height="20" rx="6" fill="#7fd1c7" fill-opacity="0.7"/>
+  <text x="616" y="278" font-size="15" fill="#e8eef9">52 % жінки</text>
+  <rect x="470" y="290" width="270" height="20" rx="6" fill="#26395c"/>
+  <rect x="470" y="290" width="151" height="20" rx="6" fill="#b9a4ff" fill-opacity="0.7"/>
+  <text x="627" y="306" font-size="15" fill="#e8eef9">56 % чол.</text>
+
+  <text x="390" y="350" font-size="15" fill="#9fb0cc">«Половина шлюбів» — грубе округлення</text>
+  <text x="390" y="374" font-size="15" fill="#9fb0cc">саме цих американських даних</text>
+  <text x="400" y="428" font-size="15" fill="#9fb0cc" text-anchor="middle">Джерела: OECD Family Database; CDC / NCHS, 2012</text>
+</svg>

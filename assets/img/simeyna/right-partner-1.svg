@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що передбачає якість стосунків</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">43 дослідження пар, 29 лабораторій (Joel et al., 2020)</text>
+  <rect x="40" y="96" width="350" height="276" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Про самі стосунки</text>
+  <text x="58" y="164" font-size="15" fill="#e8eef9">1. відданість партнера (як я її бачу)</text>
+  <text x="58" y="194" font-size="15" fill="#e8eef9">2. вдячність, цінування</text>
+  <text x="58" y="224" font-size="15" fill="#e8eef9">3. сексуальна задоволеність</text>
+  <text x="58" y="254" font-size="15" fill="#e8eef9">4. як задоволений партнер</text>
+  <text x="58" y="284" font-size="15" fill="#e8eef9">5. конфлікти</text>
+  <text x="215" y="342" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="middle">до 45 % на старті · 18 % згодом</text>
+  <rect x="410" y="96" width="350" height="276" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="585" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Риси людини</text>
+  <text x="428" y="164" font-size="15" fill="#e8eef9">1. задоволеність життям</text>
+  <text x="428" y="194" font-size="15" fill="#e8eef9">2. негативні емоції</text>
+  <text x="428" y="224" font-size="15" fill="#e8eef9">3. депресивні симптоми</text>
+  <text x="428" y="254" font-size="15" fill="#e8eef9">4. уникання прихильності</text>
+  <text x="428" y="284" font-size="15" fill="#e8eef9">5. тривога прихильності</text>
+  <text x="585" y="342" font-size="15" font-weight="700" fill="#b9a4ff" text-anchor="middle">21 % на старті · 12 % згодом</text>
+  <line x1="40" y1="392" x2="760" y2="392" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">Риси і відповіді партнера майже нічого не додавали понад те,</text>
+  <text x="400" y="442" font-size="15" fill="#9fb0cc" text-anchor="middle">як людина сама сприймає свої стосунки. Зміни з часом — майже непередбачувані.</text>
+</svg>

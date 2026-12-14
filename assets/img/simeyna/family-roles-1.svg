@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#e8eef9">Три типи меж у сім'ї (за Мінухіном)</text>
+  <text x="40" y="68" font-size="15" fill="#9fb0cc">кола — члени сім'ї</text>
+
+  <rect x="30" y="88" width="235" height="300" rx="16" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="147" y="118" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Розмиті межі</text>
+  <circle cx="125" cy="200" r="38" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="170" cy="200" r="38" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+  <circle cx="147" cy="238" r="38" fill="#f5a3b8" fill-opacity="0.35" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="147" y="316" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">сплутаність</text>
+  <text x="147" y="342" font-size="15" fill="#e8eef9" text-anchor="middle">близькість коштом</text>
+  <text x="147" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">самостійності</text>
+
+  <rect x="283" y="88" width="235" height="300" rx="16" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="118" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Чіткі межі</text>
+  <rect x="310" y="140" width="180" height="150" rx="20" fill="none" stroke="#7fd1c7" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="352" cy="185" r="26" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="448" cy="185" r="26" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="400" cy="255" r="26" fill="#7fd1c7" fill-opacity="0.35" stroke="#7fd1c7" stroke-width="2"/>
+  <line x1="378" y1="185" x2="422" y2="185" stroke="#e8eef9" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="365" y1="207" x2="388" y2="233" stroke="#e8eef9" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="435" y1="207" x2="412" y2="233" stroke="#e8eef9" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="400" y="316" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">здорова середина</text>
+  <text x="400" y="342" font-size="15" fill="#e8eef9" text-anchor="middle">близькість і повага</text>
+  <text x="400" y="364" font-size="15" fill="#e8eef9" text-anchor="middle">до окремості</text>
+
+  <rect x="536" y="88" width="235" height="300" rx="16" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="653" y="118" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Жорсткі межі</text>
+  <rect x="560" y="146" width="70" height="70" rx="6" fill="none" stroke="#b9a4ff" stroke-width="5"/>
+  <circle cx="595" cy="181" r="22" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="676" y="146" width="70" height="70" rx="6" fill="none" stroke="#b9a4ff" stroke-width="5"/>
+  <circle cx="711" cy="181" r="22" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+  <rect x="618" y="228" width="70" height="70" rx="6" fill="none" stroke="#b9a4ff" stroke-width="5"/>
+  <circle cx="653" cy="263" r="22" fill="#b9a4ff" fill-opacity="0.35" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="653" y="324" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">роз'єднаність</text>
+  <text x="653" y="348" font-size="15" fill="#e8eef9" text-anchor="middle">мало тепла</text>
+  <text x="653" y="370" font-size="15" fill="#e8eef9" text-anchor="middle">і підтримки</text>
+</svg>

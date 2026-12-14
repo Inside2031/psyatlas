@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Звідки батьки знають про життя підлітка</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">Stattin, Kerr, 2000 · Wang et al., 2013</text>
+
+  <rect x="40" y="98" width="250" height="70" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="3"/>
+  <text x="165" y="128" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Розкриття підлітка</text>
+  <text x="165" y="152" font-size="15" fill="#9fb0cc" text-anchor="middle">головне джерело</text>
+
+  <rect x="40" y="186" width="250" height="70" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="165" y="216" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Правила і межі</text>
+  <text x="165" y="240" font-size="15" fill="#9fb0cc" text-anchor="middle">корисні в 11–13 років</text>
+
+  <rect x="40" y="274" width="250" height="70" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="165" y="304" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Розпитування</text>
+  <text x="165" y="328" font-size="15" fill="#9fb0cc" text-anchor="middle">результати суперечливі</text>
+
+  <line x1="292" y1="133" x2="358" y2="200" stroke="#7fd1c7" stroke-width="5" marker-end="url(#ar)"/>
+  <line x1="292" y1="221" x2="358" y2="221" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="292" y1="309" x2="358" y2="242" stroke="#9fb0cc" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+
+  <rect x="362" y="176" width="180" height="90" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="452" y="214" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Знання</text>
+  <text x="452" y="238" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">батьків</text>
+
+  <line x1="544" y1="221" x2="582" y2="221" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+
+  <rect x="586" y="160" width="174" height="122" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="673" y="196" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Менше</text>
+  <text x="673" y="220" font-size="15" fill="#e8eef9" text-anchor="middle">правопорушень</text>
+  <text x="673" y="244" font-size="15" fill="#e8eef9" text-anchor="middle">і вживання</text>
+  <text x="673" y="266" font-size="15" fill="#e8eef9" text-anchor="middle">речовин</text>
+
+  <rect x="40" y="364" width="720" height="52" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="400" y="396" font-size="15" fill="#e8eef9" text-anchor="middle">Розкриття підтримують: спокійна реакція, тепло, відкрите спілкування без крику</text>
+</svg>

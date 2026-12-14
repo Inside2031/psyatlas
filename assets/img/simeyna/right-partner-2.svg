@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Віра в долю чи віра в зростання</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">імпліцитні теорії стосунків (Knee та колеги)</text>
+  <rect x="40" y="96" width="340" height="250" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="210" y="130" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Віра в долю</text>
+  <text x="60" y="170" font-size="15" fill="#e8eef9">«Ми або підходимо, або ні»</text>
+  <text x="60" y="202" font-size="15" fill="#e8eef9">Фокус: оцінювати партнера</text>
+  <text x="60" y="234" font-size="15" fill="#e8eef9">Сварка = ознака, що</text>
+  <text x="60" y="266" font-size="15" fill="#e8eef9">ми не пара</text>
+  <text x="60" y="298" font-size="15" fill="#e8eef9">Більше спокуса піти</text>
+  <rect x="420" y="96" width="340" height="250" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="590" y="130" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Віра в зростання</text>
+  <text x="440" y="170" font-size="15" fill="#e8eef9">«Стосунки вибудовують»</text>
+  <text x="440" y="202" font-size="15" fill="#e8eef9">Фокус: плекати стосунки</text>
+  <text x="440" y="234" font-size="15" fill="#e8eef9">Сварка = завдання,</text>
+  <text x="440" y="266" font-size="15" fill="#e8eef9">яке розв'язують разом</text>
+  <text x="440" y="298" font-size="15" fill="#e8eef9">Зобов'язання падає менше</text>
+  <line x1="382" y1="221" x2="416" y2="221" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="40" y1="368" x2="760" y2="368" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">Після конфлікту зобов'язання знижується в усіх, але слабше —</text>
+  <text x="400" y="420" font-size="15" fill="#9fb0cc" text-anchor="middle">у тих, хто вірить у зростання (Knee et al., 2004).</text>
+</svg>

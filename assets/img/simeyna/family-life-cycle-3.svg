@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#e8eef9">Задоволеність стосунками і вік</text>
+  <text x="40" y="68" font-size="15" fill="#9fb0cc">схематично, за метааналізом 165 вибірок (Бюлер і колеги, 2021)</text>
+
+  <line x1="80" y1="100" x2="80" y2="380" stroke="#26395c" stroke-width="2"/>
+  <line x1="80" y1="380" x2="750" y2="380" stroke="#26395c" stroke-width="2"/>
+  <text x="70" y="96" font-size="15" fill="#9fb0cc">вище</text>
+  <text x="316" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">40</text>
+  <text x="80" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">20</text>
+  <text x="610" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">65</text>
+  <text x="735" y="404" font-size="15" fill="#9fb0cc" text-anchor="middle">76 років</text>
+  <line x1="316" y1="380" x2="316" y2="386" stroke="#9fb0cc" stroke-width="2"/>
+  <line x1="610" y1="380" x2="610" y2="386" stroke="#9fb0cc" stroke-width="2"/>
+
+  <path d="M80,150 C200,150 260,232 316,232 C400,232 520,160 610,155 L740,155" fill="none" stroke="#ffc98b" stroke-width="4"/>
+  <text x="500" y="136" font-size="15" fill="#ffc98b">порівняння людей різного віку</text>
+  <text x="316" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">мінімум близько 40</text>
+
+  <path d="M80,200 C160,252 240,286 316,302 C450,322 600,334 740,340" fill="none" stroke="#b9a4ff" stroke-width="4"/>
+  <text x="430" y="362" font-size="15" fill="#b9a4ff">ті самі пари з роками</text>
+
+  <text x="400" y="432" font-size="15" fill="#9fb0cc" text-anchor="middle">Це середні значення: траєкторії окремих пар дуже різні.</text>
+</svg>

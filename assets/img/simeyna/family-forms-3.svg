@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Родина на відстані</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">мама з дітьми за кордоном, тато вдома або на службі</text>
+  <rect x="300" y="110" width="250" height="160" rx="12" fill="#060b15" stroke="#9fb0cc" stroke-width="3"/>
+  <rect x="280" y="270" width="290" height="14" rx="6" fill="#9fb0cc" fill-opacity="0.6"/>
+  <circle cx="425" cy="160" r="24" fill="#8fb3ff" fill-opacity="0.85"/>
+  <rect x="395.0" y="188" width="60" height="62.400000000000006" rx="24" fill="#8fb3ff" fill-opacity="0.55"/>
+  <text x="425" y="258" font-size="15" fill="#e8eef9" text-anchor="middle">тато</text>
+  <circle cx="140" cy="180" r="26" fill="#ffc98b" fill-opacity="0.85"/>
+  <rect x="108.0" y="210" width="64" height="67.60000000000001" rx="26" fill="#ffc98b" fill-opacity="0.55"/>
+  <text x="140" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">мама</text>
+  <circle cx="220" cy="214" r="18" fill="#f5a3b8" fill-opacity="0.85"/>
+  <rect x="197.0" y="236" width="46" height="46.800000000000004" rx="18" fill="#f5a3b8" fill-opacity="0.55"/>
+  <text x="220" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">донька</text>
+  <circle cx="70" cy="222" r="16" fill="#7fd1c7" fill-opacity="0.85"/>
+  <rect x="50.0" y="242" width="40" height="41.6" rx="16" fill="#7fd1c7" fill-opacity="0.55"/>
+  <text x="70" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">син</text>
+  <rect x="590" y="100" width="170" height="230" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="675" y="136" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">щодня</text>
+  <text x="675" y="160" font-size="15" fill="#e8eef9" text-anchor="middle">о 21:00</text>
+  <text x="675" y="208" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">спільні</text>
+  <text x="675" y="232" font-size="15" fill="#e8eef9" text-anchor="middle">дрібні рішення</text>
+  <text x="675" y="280" font-size="15" font-weight="700" fill="#e8eef9" text-anchor="middle">підтримка</text>
+  <text x="675" y="304" font-size="15" fill="#e8eef9" text-anchor="middle">того, хто поруч</text>
+  <line x1="60" y1="356" x2="740" y2="356" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="388" font-size="15" fill="#9fb0cc" text-anchor="middle">Передбачуваний контакт допомагає дітям відчувати, що обоє батьків поруч.</text>
+</svg>

@@ -3,7 +3,7 @@
    each article lives in content/<section id>/<article id>.js. */
 window.PSY = window.PSY || {};
 /* Bump after editing articles so browsers reload them. */
-PSY.contentVersion = 12;
+PSY.contentVersion = 13;
 PSY.sections = [
   {
     id: "zagalna",
@@ -385,6 +385,64 @@ PSY.sections = [
           { id: "children-war", title: "Діти і війна", icon: "baby" },
           { id: "displaced", title: "Вимушене переселення", icon: "signpost" },
           { id: "info-war", title: "Інформаційна війна: пропаганда, фейки і як не піддатися", icon: "megaphone" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "simeyna",
+    title: "Сімейна психологія",
+    icon: "home",
+    tagline: "Сім'я як система, пошук пари і довгі стосунки, сварки і розлучення, батьки і діти, дорослі діти, покоління і різні сім'ї.",
+    groups: [
+      {
+        id: "sm-osnovy",
+        title: "Сім'я як система",
+        icon: "home",
+        about: "Що таке сім'я і як вона влаштована: зв'язки між людьми, етапи життя сім'ї, ролі, правила і межі.",
+        articles: [
+          { id: "family-intro", title: "Що таке сім'я і сімейна психологія", icon: "home" },
+          { id: "family-life-cycle", title: "Життєвий цикл сім'ї", icon: "refresh" },
+          { id: "family-roles", title: "Ролі, правила і межі в сім'ї", icon: "grid" }
+        ]
+      },
+      {
+        id: "sm-para",
+        title: "Пара: пошук і стосунки",
+        icon: "heart",
+        about: "Як люди знаходять пару, як зрозуміти, що це твоя людина, як зберегти кохання, сваритися без руйнування, пережити ревнощі, зраду і розставання.",
+        articles: [
+          { id: "finding-partner", title: "Як знайти свою пару", icon: "search" },
+          { id: "right-partner", title: "Як зрозуміти, що це твоя людина", icon: "target" },
+          { id: "love-couple", title: "Кохання в довгих стосунках", icon: "heart" },
+          { id: "couple-conflict", title: "Сварки і спілкування в парі", icon: "chat" },
+          { id: "jealousy-infidelity", title: "Ревнощі, довіра і зрада", icon: "lock" },
+          { id: "divorce", title: "Розставання і розлучення", icon: "signpost" }
+        ]
+      },
+      {
+        id: "sm-batky",
+        title: "Батьки і діти",
+        icon: "baby",
+        about: "Як стати батьками, стилі виховання, розмови з дитиною про емоції й правила, брати і сестри, батьки і підлітки.",
+        articles: [
+          { id: "becoming-parents", title: "Стати батьками", icon: "baby" },
+          { id: "parenting-styles", title: "Стилі виховання", icon: "scales" },
+          { id: "talking-to-children", title: "Як говорити з дитиною: емоції, правила, покарання", icon: "smile" },
+          { id: "siblings", title: "Брати і сестри", icon: "people" },
+          { id: "teens-parents", title: "Батьки і підлітки", icon: "kite" }
+        ]
+      },
+      {
+        id: "sm-pokolinnya",
+        title: "Покоління і різні сім'ї",
+        icon: "tree",
+        about: "Дорослі діти і старіючі батьки, бабусі й дідусі, що передається між поколіннями, змішані, прийомні й однобатьківські сім'ї, сімейна і парна терапія.",
+        articles: [
+          { id: "adult-children", title: "Дорослі діти і їхні батьки", icon: "user" },
+          { id: "generations", title: "Бабусі, дідусі і зв'язок поколінь", icon: "tree" },
+          { id: "family-forms", title: "Різні сім'ї: змішані, прийомні, з одним із батьків", icon: "layers" },
+          { id: "family-therapy", title: "Сімейна і парна терапія: коли і як допомагає", icon: "hands" }
         ]
       }
     ]

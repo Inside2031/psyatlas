@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Задоволеність стосунками з роками</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">схема за дослідженням Досса і колег (2009), без точного масштабу</text>
+
+  <line x1="80" y1="100" x2="80" y2="320" stroke="#26395c" stroke-width="2"/>
+  <line x1="80" y1="320" x2="540" y2="320" stroke="#26395c" stroke-width="2"/>
+  <text x="70" y="110" font-size="15" fill="#9fb0cc" text-anchor="end">вище</text>
+  <text x="70" y="320" font-size="15" fill="#9fb0cc" text-anchor="end">нижче</text>
+  <text x="310" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle">роки шлюбу</text>
+
+  <line x1="250" y1="96" x2="250" y2="320" stroke="#ffc98b" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="258" y="114" font-size="15" fill="#ffc98b">народження дитини</text>
+
+  <path d="M90,140 C150,146 200,152 248,158 L262,200 C330,208 420,216 530,226" fill="none" stroke="#f5a3b8" stroke-width="4"/>
+  <path d="M90,140 C200,158 330,182 530,206" fill="none" stroke="#7fd1c7" stroke-width="4" stroke-dasharray="10 6"/>
+
+  <rect x="572" y="100" width="190" height="92" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="590" y="130" font-size="17" font-weight="700" fill="#e8eef9">Стали батьками</text>
+  <text x="590" y="156" font-size="15" fill="#e8eef9">раптовий спад</text>
+  <text x="590" y="178" font-size="15" fill="#e8eef9">після пологів</text>
+
+  <rect x="572" y="210" width="190" height="92" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="590" y="240" font-size="17" font-weight="700" fill="#e8eef9">Без дітей</text>
+  <text x="590" y="266" font-size="15" fill="#e8eef9">поступове</text>
+  <text x="590" y="288" font-size="15" fill="#e8eef9">зниження</text>
+
+  <rect x="40" y="366" width="720" height="54" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="390" font-size="15" fill="#e8eef9">Метааналіз 37 досліджень (2009): спад малий — близько −0,23 у чоловіків</text>
+  <text x="60" y="410" font-size="15" fill="#e8eef9">і −0,27 у жінок; у молодят без дітей за той самий час — подібний</text>
+</svg>

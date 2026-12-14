@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="dn" markerWidth="8" markerHeight="8" refX="4" refY="6" orient="auto"><path d="M0,0 L8,0 L4,8 z" fill="#7fd1c7"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Як розвертається потік допомоги</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">між батьками і дорослими дітьми упродовж життя</text>
+
+  <rect x="40" y="96" width="340" height="230" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="210" y="126" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Батьки 40–65, діти 18–35</text>
+  <rect x="70" y="142" width="280" height="40" rx="10" fill="#8fb3ff" fill-opacity="0.35"/>
+  <text x="210" y="168" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Батьки</text>
+  <path d="M190,188 L190,222 L176,222 L210,250 L244,222 L230,222 L230,188 z" fill="#7fd1c7" fill-opacity="0.7"/>
+  <rect x="70" y="256" width="280" height="40" rx="10" fill="#ffc98b" fill-opacity="0.35"/>
+  <text x="210" y="282" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Дорослі діти</text>
+  <text x="56" y="316" font-size="15" fill="#e8eef9">гроші, поради, онуки, житло</text>
+
+  <rect x="420" y="96" width="340" height="230" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="590" y="126" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Батьки 75+, діти 45–60</text>
+  <rect x="450" y="142" width="280" height="40" rx="10" fill="#8fb3ff" fill-opacity="0.35"/>
+  <text x="590" y="168" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Старі батьки</text>
+  <path d="M570,250 L570,216 L556,216 L590,188 L624,216 L610,216 L610,250 z" fill="#f5a3b8" fill-opacity="0.7"/>
+  <rect x="450" y="256" width="280" height="40" rx="10" fill="#ffc98b" fill-opacity="0.35"/>
+  <text x="590" y="282" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Дорослі діти</text>
+  <text x="436" y="316" font-size="15" fill="#e8eef9">догляд, лікарі, побут, документи</text>
+
+  <rect x="40" y="344" width="720" height="56" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="368" font-size="15" fill="#e8eef9" text-anchor="middle">Доглядальники частіше мають депресію і стрес, особливо при деменції;</text>
+  <text x="400" y="390" font-size="15" fill="#e8eef9" text-anchor="middle">допомагають перепочинок і поділ обов'язків між братами і сестрами</text>
+</svg>

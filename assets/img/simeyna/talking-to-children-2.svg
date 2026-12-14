@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Похвала і невдача</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">досліди Мюллер і Двек (1998) з учнями п'ятого класу</text>
+
+  <rect x="40" y="96" width="345" height="270" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="212" y="130" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Похвала особистості</text>
+  <text x="212" y="162" font-size="17" fill="#f5a3b8" text-anchor="middle">«Ти, мабуть, дуже розумний»</text>
+  <text x="60" y="200" font-size="15" fill="#e8eef9">Після складного завдання:</text>
+  <text x="60" y="230" font-size="15" fill="#e8eef9">• швидше здаються</text>
+  <text x="60" y="256" font-size="15" fill="#e8eef9">• менше задоволення</text>
+  <text x="60" y="282" font-size="15" fill="#e8eef9">• «у мене немає здібностей»</text>
+  <text x="60" y="308" font-size="15" fill="#e8eef9">• гірші наступні результати</text>
+  <text x="60" y="334" font-size="15" fill="#e8eef9">• «розум не змінюється»</text>
+
+  <rect x="415" y="96" width="345" height="270" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="587" y="130" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">Похвала процесу</text>
+  <text x="587" y="162" font-size="17" fill="#7fd1c7" text-anchor="middle">«Ти, мабуть, добре старався»</text>
+  <text x="435" y="200" font-size="15" fill="#e8eef9">Після складного завдання:</text>
+  <text x="435" y="230" font-size="15" fill="#e8eef9">• довше пробують</text>
+  <text x="435" y="256" font-size="15" fill="#e8eef9">• більше задоволення</text>
+  <text x="435" y="282" font-size="15" fill="#e8eef9">• «треба інша стратегія»</text>
+  <text x="435" y="308" font-size="15" fill="#e8eef9">• кращі наступні результати</text>
+  <text x="435" y="334" font-size="15" fill="#e8eef9">• «розум можна розвинути»</text>
+
+  <text x="400" y="400" font-size="15" fill="#9fb0cc" text-anchor="middle">Найпрактичніше — конкретна похвала: назвати, що саме дитина зробила добре.</text>
+</svg>

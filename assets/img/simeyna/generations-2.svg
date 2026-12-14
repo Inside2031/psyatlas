@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="460" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Що передається між поколіннями</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">суцільні стрілки — добрі докази; пунктир — гіпотеза</text>
+  <rect x="40" y="96" width="196" height="60" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="138" y="133" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Бабусі й дідусі</text>
+  <rect x="302" y="96" width="196" height="60" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="400" y="133" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Батьки</text>
+  <rect x="564" y="96" width="196" height="60" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="662" y="133" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Онуки</text>
+  <line x1="238" y1="126" x2="296" y2="126" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <line x1="500" y1="126" x2="558" y2="126" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="40" y="184" width="720" height="44" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="60" y="212" font-size="16" font-weight="700" fill="#e8eef9">Приклад і спільне життя</text>
+  <text x="300" y="212" font-size="15" fill="#e8eef9">звички, мова, ставлення до праці й грошей</text>
+  <rect x="40" y="238" width="720" height="44" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="60" y="266" font-size="16" font-weight="700" fill="#e8eef9">Розповіді й цінності</text>
+  <text x="300" y="266" font-size="15" fill="#e8eef9">сімейні історії, традиції, таємниці</text>
+  <rect x="40" y="292" width="720" height="44" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="60" y="320" font-size="16" font-weight="700" fill="#e8eef9">Стиль виховання</text>
+  <text x="300" y="320" font-size="15" fill="#e8eef9">як карають, хвалять, утішають</text>
+  <rect x="40" y="346" width="720" height="44" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="60" y="374" font-size="16" font-weight="700" fill="#e8eef9">Прихильність</text>
+  <text x="300" y="374" font-size="15" fill="#e8eef9">передача помірна: r ≈ 0,31 (95 вибірок)</text>
+  <rect x="40" y="400" width="720" height="44" rx="12" fill="none" stroke="#9fb0cc" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="60" y="428" font-size="16" font-weight="700" fill="#e8eef9">Епігенетика в людей</text>
+  <text x="300" y="428" font-size="15" fill="#9fb0cc">передача травми не доведена</text>
+</svg>

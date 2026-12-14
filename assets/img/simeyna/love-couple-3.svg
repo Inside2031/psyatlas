@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">«Мова кохання» чи збалансований раціон</text>
+  <text x="40" y="72" font-size="15" fill="#9fb0cc">як дослідники пропонують думати про прояви кохання</text>
+  <rect x="40" y="96" width="300" height="250" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="190" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Одна «мова»</text>
+  <circle cx="190" cy="214" r="56" fill="#f5a3b8" fill-opacity="0.25" stroke="#f5a3b8" stroke-width="2"/>
+  <text x="190" y="210" font-size="15" fill="#e8eef9" text-anchor="middle">головна</text>
+  <text x="190" y="230" font-size="15" fill="#e8eef9" text-anchor="middle">мова</text>
+  <text x="190" y="302" font-size="15" fill="#e8eef9" text-anchor="middle">Інше нібито «не чути»</text>
+  <text x="190" y="326" font-size="15" font-weight="700" fill="#f5a3b8" text-anchor="middle">Наукою не підтверджено</text>
+  <rect x="380" y="96" width="380" height="250" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="570" y="128" font-size="19" font-weight="700" fill="#e8eef9" text-anchor="middle">Збалансований раціон</text>
+  <circle cx="410" cy="157" r="6" fill="#7fd1c7"/>
+  <text x="426" y="162" font-size="15" fill="#e8eef9">час разом</text>
+  <circle cx="410" cy="183" r="6" fill="#7fd1c7"/>
+  <text x="426" y="188" font-size="15" fill="#e8eef9">вдячність, добрі слова</text>
+  <circle cx="410" cy="209" r="6" fill="#7fd1c7"/>
+  <text x="426" y="214" font-size="15" fill="#e8eef9">ніжність, дотики</text>
+  <circle cx="410" cy="235" r="6" fill="#7fd1c7"/>
+  <text x="426" y="240" font-size="15" fill="#e8eef9">допомога ділом</text>
+  <circle cx="410" cy="261" r="6" fill="#7fd1c7"/>
+  <text x="426" y="266" font-size="15" fill="#e8eef9">знаки особливої уваги</text>
+  <circle cx="410" cy="287" r="6" fill="#7fd1c7"/>
+  <text x="426" y="292" font-size="15" fill="#e8eef9">підтримка цілей партнера</text>
+  <text x="570" y="326" font-size="15" font-weight="700" fill="#7fd1c7" text-anchor="middle">Потрібне все, у різних пропорціях</text>
+  <line x1="40" y1="368" x2="760" y2="368" stroke="#26395c" stroke-width="2"/>
+  <text x="400" y="398" font-size="15" fill="#9fb0cc" text-anchor="middle">За Impett, Park, Muise (2024): пари зі «збігом мов» не щасливіші за інших.</text>
+</svg>
