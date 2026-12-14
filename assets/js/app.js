@@ -113,7 +113,9 @@ window.PSY = window.PSY || {};
   PSY.toast = toast;
 
   /* ================= navigation sidebar ================= */
-  var expandedChapters = new Set();
+  // chapters (sections) the reader opened in the sidebar are remembered like the topic groups
+  var expandedChapters = new Set(Object.keys(PSY.settings.get("navChapters", {})));
+  var lastNavActive = null;
   function renderNav(route) {
     var activeId = route.aid || null, activeSec = route.sec || (activeId && INDEX[activeId] && INDEX[activeId].section.id);
     var html = '<a class="nav-home' + (route.name === "home" ? " active" : "") + '" href="#/">' + PSY.icon("home") + 'Головна</a>';
@@ -151,17 +153,30 @@ window.PSY = window.PSY || {};
       html += '</div>';
     }
     var nav = $("#nav"), keep = nav.scrollTop;
+    nav.classList.add("fresh");                         // no fade-in of open lists on a plain re-render
     nav.innerHTML = html;
     nav.scrollTop = keep;
+    // a newly opened article: make its line visible in the sidebar (the list is long once a section is open)
+    var act = activeId && nav.querySelector("li a.active");
+    if (act && activeId !== lastNavActive) {
+      var nr = nav.getBoundingClientRect(), ar = act.getBoundingClientRect();
+      if (ar.top < nr.top + 8 || ar.bottom > nr.bottom - 24) nav.scrollTop += ar.top - nr.top - nr.height / 2 + ar.height / 2;
+    }
+    lastNavActive = activeId;
+  }
+  function saveChapters() {
+    var m = {}; expandedChapters.forEach(function (id) { m[id] = 1; }); PSY.settings.set("navChapters", m);
   }
   // remember which topic groups the reader opened or closed in the sidebar
   $("#nav").addEventListener("click", function (e) {
+    this.classList.remove("fresh");                     // lists the reader opens from now on fade in
     var chapter = e.target.closest(".chapter > button");
     if (chapter) {
       var topics = chapter.nextElementSibling;
       topics.hidden = !topics.hidden;
       if (topics.hidden) expandedChapters.delete(chapter.dataset.chapter);
       else expandedChapters.add(chapter.dataset.chapter);
+      saveChapters();
       chapter.setAttribute("aria-expanded", String(!topics.hidden));
       return;
     }

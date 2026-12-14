@@ -98,9 +98,15 @@ html[data-theme] .pill-btn { background: var(--panel-2); border-color: var(--lin
 @media (min-width: 901px) {
   .view { padding-inline: clamp(32px,4vw,70px); }
   .topbar { padding-inline: 4vw; gap: 8px; }
+  .search { width: clamp(190px,21vw,290px); }
   [data-route=home] .crumbs { display: none; }
   [data-route=home] .search { margin-right: auto; width: min(32vw,420px); }
   [data-route=home] .search-results { left: 0; right: auto; }
+}
+/* 901–1199 px: no room for the trail next to the search and buttons; the sidebar already shows where you are */
+@media (min-width: 901px) and (max-width: 1199px) {
+  .crumbs { display: none; }
+  .search { margin-right: auto; }
 }
 /* Cover */
 [data-route=home] .view { container-type: inline-size; padding-top: 0; }
@@ -190,6 +196,7 @@ html[data-theme] .pill-btn { background: var(--panel-2); border-color: var(--lin
 }
 @media (prefers-reduced-motion:no-preference) {
   .cover-copy,.chapter-topics,.nav-group[open] ul { animation: rise .4s ease-out both; }
+  .nav.fresh :is(.chapter-topics,.nav-group[open] ul) { animation: none; }
   .cover img { animation: unfold .85s cubic-bezier(.2,.7,.2,1) both; }
   .cover-actions .ico { transition: transform .3s; }
   .cover-actions .primary-btn:hover .ico { transform: translateX(4px); }
