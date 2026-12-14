@@ -216,10 +216,11 @@ window.PSY = window.PSY || {};
   }
 
   /* home: started paths with today's article, or an invitation */
-  function homeBlock() {
+  function homeBlock(activeOnly) {
     var active = PATHS.map(function (p) { return { p: p, s: state(p) }; }).filter(function (x) { return x.s.started && !x.s.finished; })
       .sort(function (a, b) { return (b.s.st.t || 0) - (a.s.st.t || 0); }).slice(0, 2);
     if (!active.length) {
+      if (activeOnly) return '';
       return '<a class="tests-home st-home" href="#/paths">' + tile("compass", "blue", "lg") +
         '<div><h3>Маршрути навчання</h3><p>' + PATHS.length + ' готових добірок: «Основи психології за 2 тижні», «Перед іспитом з вікової психології», «Для батьків» та інші. По одній статті на день, з відмітками «пройдено».</p></div>' +
         '<span class="primary-btn">Обрати маршрут' + PSY.icon("arrowRight") + '</span></a>';

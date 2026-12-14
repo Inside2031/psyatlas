@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 430">
+<defs>
+ <linearGradient id="lilac" x2=".28" y2="1">
+  <stop stop-color="#e6d9ff"/><stop offset=".42" stop-color="#af9be8"/><stop offset="1" stop-color="#544681"/>
+ </linearGradient>
+ <linearGradient id="night" x2=".4" y2="1">
+  <stop stop-color="#332d59"/><stop offset=".56" stop-color="#7567b1"/><stop offset=".86" stop-color="#ffb693"/>
+ </linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffebbc"/><stop offset="1" stop-color="#ff9067"/></linearGradient>
+ <filter id="grain"><feTurbulence baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="profile" d="M92 379Q187 326 130 251C48 146 135 36 246 43Q354 47 367 156C369 173 359 177 367 191L395 232Q401 243 385 246L369 249Q365 251 370 262Q372 269 358 273Q373 282 363 287Q356 291 358 300C369 338 320 316 300 325Q273 332 299 379Z"/>
+ <clipPath id="mask"><use href="#profile"/></clipPath>
+ <path id="star" d="M0 -18Q1 -1 14 0Q1 1 0 18Q-1 1 -14 0Q-1 -1 0 -18"/>
+ <path id="tree" d="M0 0Q-12 -6 0 -68Q12 -6 0 0"/>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .spark{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-in-out infinite alternate}
+ .drift{animation:drift 7s ease-in-out infinite alternate}
+ .ring{animation:turn 90s linear infinite}
+}
+@keyframes pulse{to{scale:.6;opacity:.5}}
+@keyframes drift{to{transform:translateY(-11px)}}
+@keyframes turn{to{stroke-dashoffset:360}}
+</style>
+<g fill="none" stroke="#ab98d8">
+ <circle class="ring" cx="249" cy="214" r="198" stroke-dasharray="2 6" opacity=".7"/>
+ <ellipse cx="249" cy="214" rx="240" ry="62" transform="rotate(-25 249 214)" opacity=".7"/>
+ <path d="M49 379H409M88 389H342" opacity=".6"/>
+</g>
+<circle class="drift" cx="375" cy="107" r="49" fill="url(#sun)"/>
+<g clip-path="url(#mask)">
+ <use href="#profile" fill="url(#lilac)"/>
+ <use href="#profile" transform="translate(-32 9)" fill="#8774c4"/>
+ <use href="#profile" transform="translate(-65 19)" fill="url(#night)"/>
+ <circle cx="210" cy="187" r="55" fill="url(#sun)"/>
+ <path fill="#9781c5" d="M60 167Q140 178 203 226Q227 237 267 212T325 222L301 380H60"/>
+ <path fill="#615292" d="M82 242Q138 192 205 247T317 255L280 390H80"/>
+ <path fill="#42396d" d="M92 282Q146 293 215 253T309 248L270 390H90"/>
+ <path fill="#252041" d="M90 251Q196 268 250 317L275 390H90"/>
+ <g fill="#282247"><use href="#tree" x="152" y="278"/><use href="#tree" transform="translate(168 279) scale(.67)"/><use href="#tree" transform="translate(260 250) scale(.52)"/></g>
+ <path fill="#ffd7b5" d="M226 243Q284 252 226 279C123 329 279 321 242 380H150C233 346 111 327 216 277Q279 251 226 243"/>
+ <g fill="#fff3dd"><use href="#star" x="244" y="114" class="spark"/><use href="#star" transform="translate(153 126) scale(.52)"/><circle cx="195" cy="91" r="2"/><circle cx="284" cy="153" r="2"/><circle cx="136" cy="157" r="1.5"/></g>
+ <path d="M70 35H405V390H70Z" filter="url(#grain)" opacity=".34" style="mix-blend-mode:overlay"/>
+</g>
+<path d="M33 319C44 344 150 318 275 270S479 163 466 115" stroke="#eddfff" stroke-width="1.4" fill="none"/>
+<g fill="#ffb78d"><circle cx="94" cy="319" r="7"/><use href="#star" x="80" y="99"/><use href="#star" x="416" y="300" class="spark"/></g>
+<g fill="#beacf4"><use href="#star" transform="translate(439 274) scale(.5)"/><circle cx="44" cy="195" r="3"/><circle cx="340" cy="38" r="4"/></g>
+</svg>

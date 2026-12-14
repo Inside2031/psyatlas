@@ -11,14 +11,15 @@
 <link rel="preload" href="assets/fonts/literata-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css?v=1">
 <link rel="stylesheet" href="assets/css/style.css?v=37">
+<link rel="stylesheet" href="assets/css/atlas.css?v=1" media="screen">
 <script src="assets/js/boot.js?v=1"></script>
 </head>
 <body>
 <div class="app" id="app">
   <aside class="sidebar" id="sidebar" aria-label="Розділи">
     <a class="brand" href="#/">
-      <span class="brand-mark" data-icon="logo"></span>
-      <span class="brand-text"><b>Психоатлас</b><small>психологія простими словами</small></span>
+      <svg class="atlas-logo" viewBox="0 0 42 42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(0 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(30 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(60 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(90 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(120 21 21)"/><ellipse cx="21" cy="21" rx="8" ry="19" transform="rotate(150 21 21)"/></svg>
+      <span class="brand-text"><b>Психоатлас</b></span>
     </a>
     <nav class="nav" id="nav"></nav>
     <div class="sidebar-foot">
@@ -54,13 +55,13 @@
       <div class="crumbs" id="crumbs"></div>
       <div class="search">
         <span data-icon="search"></span>
-        <input id="searchInput" type="search" placeholder="Пошук статей і термінів…" autocomplete="off">
+        <input id="searchInput" aria-label="Пошук статей і термінів" type="search" placeholder="Пошук статей і термінів…" autocomplete="off">
         <div class="search-results" id="searchResults" hidden></div>
       </div>
       <button class="acc-btn" id="accountBtn" hidden></button>
       <button class="icon-btn" id="themeBtn" aria-label="Денна тема" title="Денна тема"></button>
       <button class="icon-btn" id="settingsBtn" aria-label="Налаштування читання" title="Налаштування читання"><span data-icon="type"></span></button>
-      <button class="pill-btn" id="summaryBtn" title="Відкрити вижимку виділеного">
+      <button class="pill-btn" id="summaryBtn" aria-label="Відкрити вижимку" title="Відкрити вижимку виділеного">
         <span data-icon="highlighter"></span><span class="hide-sm">Вижимка</span><span class="badge" id="summaryCount">0</span>
       </button>
       <button class="icon-btn" id="focusBtn" aria-label="Режим читання: лише текст" title="Режим читання: лише текст"></button>
@@ -126,9 +127,9 @@
 <script src="content/applied.js?v=5"></script>
 <script src="assets/js/applied.js?v=1"></script>
 <script src="assets/js/cards.js?v=3"></script>
-<script src="assets/js/study.js?v=1"></script>
+<script src="assets/js/study.js?v=2"></script>
 <script src="assets/js/demos.js?v=1"></script>
 <script src="assets/js/account.js?v=8"></script>
-<script src="assets/js/app.js?v=33"></script>
+<script src="assets/js/app.js?v=34"></script>
 </body>
 </html>
