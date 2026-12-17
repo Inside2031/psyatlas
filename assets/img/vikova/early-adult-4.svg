@@ -23,12 +23,12 @@
     <text x="740" y="256">35</text>
   </g>
 
-  <!-- above: brain at 25 -->
+  <!-- above: brain development during early adulthood -->
   <line x1="340" y1="180" x2="340" y2="222" stroke="#7fd1c7" stroke-width="2"/>
   <circle cx="340" cy="230" r="8" fill="#7fd1c7"/>
   <rect x="200" y="108" width="240" height="72" rx="14" fill="#0d172a" stroke="#7fd1c7" stroke-width="2"/>
-  <text x="320" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#7fd1c7">≈25 років</text>
-  <text x="320" y="161" text-anchor="middle" font-size="15" fill="#e8eef9">префронтальна кора дозріла</text>
+  <text x="320" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#7fd1c7">У двадцяті роки</text>
+  <text x="320" y="161" text-anchor="middle" font-size="15" fill="#e8eef9">мозок і далі змінюється</text>
 
   <!-- above: first marriage 28 / 30 -->
   <line x1="460" y1="180" x2="460" y2="222" stroke="#ffc98b" stroke-width="2"/>

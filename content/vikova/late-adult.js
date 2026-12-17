@@ -5,7 +5,7 @@ PSY.article({
   readMinutes: 17,
   body: `
 <h2>Хто такі «літні»</h2>
-<p>Люди живуть дедалі довше. За сто років середня очікувана тривалість життя у світі зросла з 34,1 року (1913) до 71 року сьогодні<sup class="src" data-s="2"></sup>. У США вона становить близько 79 років, і жінки живуть у середньому на шість років довше за чоловіків<sup class="src" data-s="2"></sup>. Тривалість життя залежить і від достатку: найзаможніші американці живуть більш ніж на 14 років довше, ніж найбідніші<sup class="src" data-s="2"></sup>.</p>
+<p>Люди живуть дедалі довше. У 2024 році очікувана тривалість життя при народженні у світі становила 73,3 року за оцінкою ООН<sup class="src" data-s="13"></sup>. У США в тому ж році вона становила 79,0 року; різниця між жінками та чоловіками становила 4,9 року<sup class="src" data-s="14"></sup>. Тривалість життя залежить і від достатку: найзаможніші американці живуть більш ніж на 14 років довше, ніж найбідніші<sup class="src" data-s="2"></sup>.</p>
 <p>Пізня дорослість може тривати 30 і більше років, тому всіх людей після 65 не можна описувати однаково. Дослідники ділять цей період на кілька груп<sup class="src" data-s="1"></sup>:</p>
 <table>
 <thead><tr><th>Група</th><th>Вік</th><th>Типові риси</th></tr></thead>
@@ -176,7 +176,9 @@ PSY.article({
     { title: "What Is Mild Cognitive Impairment?", publisher: "National Institute on Aging (NIH)", year: 2021, url: "https://www.nia.nih.gov/health/memory-loss-and-forgetfulness/what-mild-cognitive-impairment" },
     { title: "15.5 Successful Physical and Cognitive Aging in Late Adulthood (Lifespan Development)", publisher: "OpenStax", year: 2024, url: "https://openstax.org/books/lifespan-development/pages/15-5-successful-physical-and-cognitive-aging-in-late-adulthood" },
     { title: "16.1 The Meaning of Aging in Late Adulthood (Lifespan Development)", publisher: "OpenStax", year: 2024, url: "https://openstax.org/books/lifespan-development/pages/16-1-the-meaning-of-aging-in-late-adulthood" },
-    { title: "Carstensen L. L. et al. Emotional Experience Improves With Age: Evidence Based on Over 10 Years of Experience Sampling. Psychology and Aging", publisher: "PMC (NCBI)", year: 2011, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3332527/" }
+    { title: "Carstensen L. L. et al. Emotional Experience Improves With Age: Evidence Based on Over 10 Years of Experience Sampling. Psychology and Aging", publisher: "PMC (NCBI)", year: 2011, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3332527/" },
+    { title: "World Population Prospects 2024: Summary of Results — United Nations", url: "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf#page=24" },
+    { title: "Mortality in the United States, 2024 — CDC/NCHS", url: "https://www.cdc.gov/nchs/data/databriefs/db548.pdf#page=2" }
   ],
   quiz: [
     { q: "Які вікові межі групи «молодих літніх»?", options: ["60–69", "65–74", "75–84", "85–99"], answer: 1, explain: "«Молоді літні» — 65–74 роки, «старі літні» — 75–84, «найстаріші» — 85–99." },

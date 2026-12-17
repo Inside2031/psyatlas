@@ -6,7 +6,7 @@ PSY.article({
   body: `
 <h2>Третина життя уві сні</h2>
 <p>Людина спить приблизно третину життя. Якщо середня тривалість життя становить 73–79 років, то на сон припадає близько 25 років<sup class="src" data-s="2"></sup>. Сон потрібен для виживання так само, як їжа і вода: без нього мозок не може утворювати і підтримувати зв'язки, що дають змогу вчитися і запам'ятовувати<sup class="src" data-s="5"></sup>.</p>
-<p>Тварини сплять дуже по-різному. Деякі риби й земноводні не сплять зовсім, жирафи сплять дуже мало без помітної шкоди, а щури гинуть після двох тижнів позбавлення сну<sup class="src" data-s="2"></sup>. Сон — це не просто відпочинок: це особливий стан із низькою фізичною активністю і зниженим сприйманням довкілля, що відрізняється від спокійного неспання<sup class="src" data-s="1"></sup>. Під час сну мозок і тіло залишаються дивовижно активними<sup class="src" data-s="5"></sup>.</p>
+<p>Тварини сплять дуже по-різному. Ознаки сну залежать від виду: наприклад, у риб даніо дослідники зафіксували щонайменше два різні типи мозкової активності під час сну<sup class="src" data-s="11"></sup>. Сон — це не просто відпочинок: це особливий стан із низькою фізичною активністю і зниженим сприйманням довкілля, що відрізняється від спокійного неспання<sup class="src" data-s="1"></sup>. Під час сну мозок і тіло залишаються дивовижно активними<sup class="src" data-s="5"></sup>.</p>
 <p>Попри все це, учені досі не мають однієї відповіді на питання, навіщо ми спимо. Сон впливає майже на всі тканини і системи організму — від мозку, серця й легень до обміну речовин, імунітету і настрою<sup class="src" data-s="5"></sup>. Тож почнімо з того, що відомо напевно: як організм вирішує, коли спати.</p>
 
 <h2>Внутрішній годинник: циркадний ритм</h2>
@@ -193,7 +193,8 @@ PSY.article({
     { title: "About Sleep", publisher: "Centers for Disease Control and Prevention (CDC)", year: 2024, url: "https://www.cdc.gov/sleep/about/index.html" },
     { title: "Sleep Deprivation and Deficiency: How Sleep Affects Your Health", publisher: "NIH, National Heart, Lung, and Blood Institute (NHLBI)", url: "https://www.nhlbi.nih.gov/health/sleep-deprivation/health-effects" },
     { title: "Insomnia: Treatment", publisher: "NIH, National Heart, Lung, and Blood Institute (NHLBI)", url: "https://www.nhlbi.nih.gov/health/insomnia/treatment" },
-    { title: "Narcolepsy", publisher: "NIH, National Institute of Neurological Disorders and Stroke (NINDS)", url: "https://www.ninds.nih.gov/health-information/disorders/narcolepsy" }
+    { title: "Narcolepsy", publisher: "NIH, National Institute of Neurological Disorders and Stroke (NINDS)", url: "https://www.ninds.nih.gov/health-information/disorders/narcolepsy" },
+    { title: "Leung L. C. et al. Neural signatures of sleep in zebrafish", publisher: "Nature", year: 2019, url: "https://doi.org/10.1038/s41586-019-1336-7" }
   ],
   quiz: [
     { q: "Де розташований головний біологічний годинник мозку?", options: ["У мозочку", "У гіпокампі", "У супрахіазматичному ядрі гіпоталамуса", "У зоровій корі"], answer: 2, explain: "Супрахіазматичне ядро гіпоталамуса отримує сигнали про світло від сітківки і задає циркадний ритм." },

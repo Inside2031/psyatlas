@@ -20,6 +20,6 @@
 <text x="470" y="244" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">правда: ≈6× довше</text>
 <text x="590" y="276" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="700">у шість разів повільніше</text>
 <rect x="40" y="322" width="720" height="56" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
-<text x="400" y="356" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">Поширюють передусім люди: боти прискорювали правду і фейки однаково.</text>
+<text x="400" y="356" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">У цій вибірці боти однаково пришвидшували правдиві й неправдиві новини.</text>
 </g>
 </svg>

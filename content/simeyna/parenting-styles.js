@@ -78,7 +78,7 @@ PSY.article({
 <li>3–4 роки — не більше 1 години на день, і що менше, то краще;</li>
 <li>коли дитина сидить, ВООЗ заохочує читати і розповідати історії разом із дорослим<sup class="src" data-s="9"></sup>.</li>
 </ul>
-<p>Ці рекомендації стосуються сидячого екранного часу, а не відеодзвінка бабусі чи татові на фронті. Про смартфони й соцмережі у підлітків детальніше — у статті «Батьки і підлітки».</p>
+<p>Рекомендації ВООЗ стосуються сидячого екранного часу. Окремо Американська академія педіатрії робить виняток для відеодзвінків із підтримкою дорослого у своїх рекомендаціях щодо медіа для наймолодших дітей<sup class="src" data-s="13"></sup>. Про смартфони й соцмережі у підлітків детальніше — у статті «Батьки і підлітки».</p>
 
 <h2>Програми для батьків: що доведено</h2>
 <p>Якщо стиль виховання впливає на дітей, чи можна його змінити? Так — і для цього є <dfn data-t="parent-training">програми навчання батьків</dfn> з добрими доказами. Найвідоміші з них:</p>
@@ -158,7 +158,8 @@ PSY.article({
     { title: "To grow up healthy, children need to sit less and play more", publisher: "World Health Organization", year: 2019, url: "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more" },
     { title: "The Triple P-Positive Parenting Program: a systematic review and meta-analysis of a multi-level system of parenting support (Sanders et al.)", publisher: "Clinical Psychology Review / PubMed", year: 2014, url: "https://pubmed.ncbi.nlm.nih.gov/24842549/" },
     { title: "Effectiveness of the Incredible Years parent training to modify disruptive and prosocial child behavior: a meta-analytic review (Menting, Orobio de Castro & Matthys)", publisher: "Clinical Psychology Review / PubMed", year: 2013, url: "https://pubmed.ncbi.nlm.nih.gov/23994367/" },
-    { title: "Behavioral outcomes of Parent-Child Interaction Therapy and Triple P-Positive Parenting Program: a review and meta-analysis (Thomas & Zimmer-Gembeck)", publisher: "Journal of Abnormal Child Psychology / PubMed", year: 2007, url: "https://pubmed.ncbi.nlm.nih.gov/17333363/" }
+    { title: "Behavioral outcomes of Parent-Child Interaction Therapy and Triple P-Positive Parenting Program: a review and meta-analysis (Thomas & Zimmer-Gembeck)", publisher: "Journal of Abnormal Child Psychology / PubMed", year: 2007, url: "https://pubmed.ncbi.nlm.nih.gov/17333363/" },
+    { title: "Discussing Screen Time With Parents", publisher: "American Academy of Pediatrics", url: "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/discussing-screen-time-with-parents/" }
   ],
   quiz: [
     { q: "Хто в 1996 році запропонував чітко розрізняти психологічний і поведінковий контроль?", options: ["Браян Барбер", "Діана Баумрінд", "Рут Чао", "Джей Белскі"], answer: 0, explain: "Браян Барбер описав психологічний контроль як окремий конструкт і показав, що він передбачає інші наслідки, ніж поведінковий." },

@@ -55,7 +55,7 @@ PSY.article({
 <li><dfn data-t="resistant-attachment">Амбівалентна, або опірна</dfn>. Дитина чіпляється за маму, мало досліджує, дуже засмучується під час розлуки, а при поверненні водночас тягнеться до мами і сердито відштовхує її<sup class="src" data-s="1"></sup><sup class="src" data-s="2"></sup>.</li>
 <li><dfn data-t="disorganized-attachment">Дезорганізована</dfn>. Її пізніше описали Мері Мейн і Джудіт Соломон: при поверненні дорослого дитина завмирає, поводиться суперечливо або налякано<sup class="src" data-s="2"></sup><sup class="src" data-s="5"></sup>. Цю категорію кодують у віці 12–20 місяців<sup class="src" data-s="5"></sup>.</li>
 </ul>
-<p>За класичними даними Ейнсворт і колег (1978) для США, надійний тип мали близько 65% дітей, уникаючий — близько 20%, амбівалентний — 10–15%, дезорганізований — 5–10%<sup class="src" data-s="8"></sup>.</p>
+<p>У класичній класифікації Ейнсворт і колег (1978) було три патерни: надійний, уникаючий і амбівалентний. Дезорганізовану категорію додали Мері Мейн і Джудіт Соломон у 1990 році<sup class="src" data-s="13"></sup>. Частки категорій залежать від вибірки та умов дослідження: результати окремої вибірки не є нормою для всіх дітей<sup class="src" data-s="5"></sup>.</p>
 <table>
 <thead><tr><th>Епізод</th><th>Надійна</th><th>Уникаюча</th><th>Амбівалентна</th><th>Дезорганізована</th></tr></thead>
 <tbody>
@@ -139,7 +139,7 @@ PSY.article({
 <li>Прихильність — еволюційно закладена система, яка тримає дитину поруч із дорослим заради захисту.</li>
 <li>Дорослий — безпечна база для досліджень і тиха гавань у стресі; з цього досвіду складаються внутрішні робочі моделі.</li>
 <li>Мавпи Гарлоу показали роль контактного комфорту, а не лише їжі.</li>
-<li>«Незнайома ситуація» виділяє надійний, уникаючий, амбівалентний і дезорганізований типи; надійний — найпоширеніший (у США близько 65%).</li>
+<li>Ейнсворт описала три патерни прихильності; дезорганізовану категорію пізніше додали Мейн і Соломон.</li>
 <li>Надійність пов'язана з чутливістю і матері, і батька, але зв'язок помірний (r ≈ 0,25); якісні ясла самі по собі не шкодять.</li>
 <li>Бухарестський проєкт: без постійного дорослого прихильність майже не формується, але сім'я допомагає — і що раніше, то краще.</li>
 <li>Прихильність помірно стабільна і змінюється з обставинами; її зв'язок із майбутнім реальний, але це ризик, а не доля.</li>
@@ -184,7 +184,8 @@ PSY.article({
     { title: "Maternal and paternal sensitivity: key determinants of child attachment security examined through meta-analysis (Madigan et al.)", publisher: "Psychological Bulletin / PubMed", year: 2024, url: "https://pubmed.ncbi.nlm.nih.gov/38709619/" },
     { title: "Meta-analytic evidence for stability in attachments from infancy to early adulthood (Pinquart, Feußner, Ahnert)", publisher: "Attachment & Human Development / PubMed", year: 2013, url: "https://pubmed.ncbi.nlm.nih.gov/23210665/" },
     { title: "7.10: Attachment in Young Adulthood (Lally & Valentine-French)", publisher: "LibreTexts / Pasadena City College", url: "https://socialsci.libretexts.org/Courses/Pasadena_City_College/Psych_24%3A_Lifespan_Developmental_Psychology/07%3A_Emerging_and_Early_Adulthood/7.10%3A_Attachment_in_Young_Adulthood" },
-    { title: "The effects of infant child care on infant-mother attachment security: results of the NICHD Study of Early Child Care", publisher: "Child Development / PubMed", year: 1997, url: "https://pubmed.ncbi.nlm.nih.gov/29106728/" }
+    { title: "The effects of infant child care on infant-mother attachment security: results of the NICHD Study of Early Child Care", publisher: "Child Development / PubMed", year: 1997, url: "https://pubmed.ncbi.nlm.nih.gov/29106728/" },
+    { title: "Attachment and autism spectrum conditions: Exploring Mary Main’s coding notes (Coughlan та ін.)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6726482/" }
   ],
   quiz: [
     { q: "Яку біологічну функцію, за Боулбі, виконує система прихильності?", options: ["Забезпечує дитину їжею", "Захищає дитину, тримаючи її поруч із дорослим", "Прискорює розвиток мовлення", "Вчить дитину самостійності якомога раніше"], answer: 1, explain: "Боулбі вважав прихильність еволюційною системою: мета — близькість до дорослого, функція — захист." },
