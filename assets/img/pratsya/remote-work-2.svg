@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 484" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="484" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Який графік змін легший</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">Тиждень з трьома видами змін: напрям і відпочинок між ними</text>
+<rect x="40" y="94" width="720" height="164" rx="14" fill="#7fd1c7" fill-opacity="0.07" stroke="#7fd1c7" stroke-width="1.5"/>
+<text x="60" y="124" font-size="17" fill="#7fd1c7" text-anchor="start" font-weight="700">Легший: рух уперед</text>
+<rect x="60" y="142" width="88" height="58" rx="10" fill="#ffc98b" fill-opacity="0.28" stroke="#ffc98b" stroke-width="1.5"/>
+<text x="104" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">пн</text>
+<text x="104" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ранок</text>
+<rect x="157" y="142" width="88" height="58" rx="10" fill="#ffc98b" fill-opacity="0.28" stroke="#ffc98b" stroke-width="1.5"/>
+<text x="201" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">вт</text>
+<text x="201" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ранок</text>
+<rect x="254" y="142" width="88" height="58" rx="10" fill="#8fb3ff" fill-opacity="0.28" stroke="#8fb3ff" stroke-width="1.5"/>
+<text x="298" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">ср</text>
+<text x="298" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Вечір</text>
+<rect x="351" y="142" width="88" height="58" rx="10" fill="#8fb3ff" fill-opacity="0.28" stroke="#8fb3ff" stroke-width="1.5"/>
+<text x="395" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">чт</text>
+<text x="395" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Вечір</text>
+<rect x="448" y="142" width="88" height="58" rx="10" fill="#b9a4ff" fill-opacity="0.28" stroke="#b9a4ff" stroke-width="1.5"/>
+<text x="492" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">пт</text>
+<text x="492" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ніч</text>
+<rect x="545" y="142" width="88" height="58" rx="10" fill="#b9a4ff" fill-opacity="0.28" stroke="#b9a4ff" stroke-width="1.5"/>
+<text x="589" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">сб</text>
+<text x="589" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ніч</text>
+<rect x="642" y="142" width="88" height="58" rx="10" fill="#7fd1c7" fill-opacity="0.28" stroke="#7fd1c7" stroke-width="1.5"/>
+<text x="686" y="166" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">нд</text>
+<text x="686" y="189" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Вихідний</text>
+<text x="60" y="234" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">Кожна наступна зміна пізніша. Між змінами щонайменше 11 годин.</text>
+<rect x="40" y="274" width="720" height="164" rx="14" fill="#f5a3b8" fill-opacity="0.07" stroke="#f5a3b8" stroke-width="1.5"/>
+<text x="60" y="304" font-size="17" fill="#f5a3b8" text-anchor="start" font-weight="700">Важчий: рух назад</text>
+<rect x="60" y="322" width="88" height="58" rx="10" fill="#b9a4ff" fill-opacity="0.28" stroke="#b9a4ff" stroke-width="1.5"/>
+<text x="104" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">пн</text>
+<text x="104" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ніч</text>
+<rect x="157" y="322" width="88" height="58" rx="10" fill="#b9a4ff" fill-opacity="0.28" stroke="#b9a4ff" stroke-width="1.5"/>
+<text x="201" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">вт</text>
+<text x="201" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ніч</text>
+<rect x="254" y="322" width="88" height="58" rx="10" fill="#8fb3ff" fill-opacity="0.28" stroke="#8fb3ff" stroke-width="1.5"/>
+<text x="298" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">ср</text>
+<text x="298" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Вечір</text>
+<rect x="351" y="322" width="88" height="58" rx="10" fill="#8fb3ff" fill-opacity="0.28" stroke="#8fb3ff" stroke-width="1.5"/>
+<text x="395" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">чт</text>
+<text x="395" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Вечір</text>
+<rect x="448" y="322" width="88" height="58" rx="10" fill="#ffc98b" fill-opacity="0.28" stroke="#ffc98b" stroke-width="1.5"/>
+<text x="492" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">пт</text>
+<text x="492" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ранок</text>
+<rect x="545" y="322" width="88" height="58" rx="10" fill="#ffc98b" fill-opacity="0.28" stroke="#ffc98b" stroke-width="1.5"/>
+<text x="589" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">сб</text>
+<text x="589" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Ранок</text>
+<rect x="642" y="322" width="88" height="58" rx="10" fill="#7fd1c7" fill-opacity="0.28" stroke="#7fd1c7" stroke-width="1.5"/>
+<text x="686" y="346" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">нд</text>
+<text x="686" y="369" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="600">Вихідний</text>
+<text x="60" y="414" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">Кожна наступна зміна раніша, тож на сон лишається мало часу.</text>
+<text x="40" y="460" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">Радять не більш як три ночі поспіль. Доказів поки небагато.</text>
+</svg>

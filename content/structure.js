@@ -3,7 +3,7 @@
    each article lives in content/<section id>/<article id>.js. */
 window.PSY = window.PSY || {};
 /* Bump after editing articles so browsers reload them. */
-PSY.contentVersion = 14;
+PSY.contentVersion = 15;
 PSY.sections = [
   {
     id: "zagalna",
@@ -443,6 +443,173 @@ PSY.sections = [
           { id: "generations", title: "Бабусі, дідусі і зв'язок поколінь", icon: "tree" },
           { id: "family-forms", title: "Різні сім'ї: змішані, прийомні, з одним із батьків", icon: "layers" },
           { id: "family-therapy", title: "Сімейна і парна терапія: коли і як допомагає", icon: "hands" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "seksolohiya",
+    title: "Сексологія",
+    icon: "heart",
+    tagline: "Сексуальність як частина здоров'я і стосунків: бажання, згода, розмови в парі, розвиток, орієнтація і гендер, труднощі, насильство і допомога.",
+    groups: [
+      {
+        id: "sx-osnovy",
+        title: "Основи",
+        icon: "compass",
+        about: "Що вивчає сексологія, як працюють бажання і збудження і як сексуальність змінюється протягом життя.",
+        articles: [
+          { id: "sexology-intro", title: "Що вивчає сексологія", icon: "compass" },
+          { id: "desire-arousal", title: "Бажання і збудження: як це працює", icon: "pulse" },
+          { id: "sexuality-lifespan", title: "Сексуальність протягом життя", icon: "timeline" }
+        ]
+      },
+      {
+        id: "sx-stosunky",
+        title: "Секс і стосунки",
+        icon: "heart",
+        about: "Згода, розмови про секс у парі, безпека і спокій щодо здоров'я.",
+        articles: [
+          { id: "consent", title: "Згода: що це і як вона працює", icon: "hands" },
+          { id: "sex-communication", title: "Як говорити про секс у парі", icon: "chat" },
+          { id: "sexual-health", title: "Сексуальне здоров'я: безпека, вибір, стосунки з лікарем", icon: "shield" }
+        ]
+      },
+      {
+        id: "sx-riznomanittya",
+        title: "Стать, гендер, орієнтація",
+        icon: "people",
+        about: "Чим справді відрізняються чоловіки й жінки, що відомо про орієнтацію та гендерну ідентичність.",
+        articles: [
+          { id: "sex-differences", title: "Чоловіки і жінки: відмінності та міфи", icon: "scales" },
+          { id: "sexual-orientation", title: "Сексуальна орієнтація", icon: "circles" },
+          { id: "gender-identity", title: "Стать, гендер і гендерна ідентичність", icon: "user" }
+        ]
+      },
+      {
+        id: "sx-trudnoshchi",
+        title: "Труднощі й допомога",
+        icon: "leaf",
+        about: "Сексуальні труднощі, порнографія і нав'язлива поведінка, сексуальне насильство та відновлення.",
+        articles: [
+          { id: "sexual-difficulties", title: "Сексуальні труднощі: що це і чи можна допомогти", icon: "leaf" },
+          { id: "porn-compulsivity", title: "Порнографія і сексуальна поведінка, що вийшла з-під контролю", icon: "eye" },
+          { id: "sexual-violence", title: "Сексуальне насильство: наслідки, підтримка, відновлення", icon: "shield" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "spilkuvannya",
+    title: "Психологія спілкування",
+    icon: "chat",
+    tagline: "Як слухати, говорити і розуміти одне одного: мова тіла, межі, критика, складні розмови, сором'язливість, дружба, самотність, маніпуляції, виступи й листування.",
+    groups: [
+      {
+        id: "cm-osnovy",
+        title: "Як влаштоване спілкування",
+        icon: "chat",
+        about: "З чого складається розмова, що означає слухати і що насправді говорить тіло.",
+        articles: [
+          { id: "comm-intro", title: "Як влаштоване спілкування", icon: "chat" },
+          { id: "listening", title: "Уміння слухати", icon: "bell" },
+          { id: "nonverbal", title: "Мова тіла: що правда, а що міф", icon: "hands" }
+        ]
+      },
+      {
+        id: "cm-navychky",
+        title: "Навички розмови",
+        icon: "pencil",
+        about: "Як казати «ні», давати й приймати критику та вести важкі розмови.",
+        articles: [
+          { id: "assertiveness", title: "Як казати «ні» і відстоювати себе", icon: "stop" },
+          { id: "criticism", title: "Критика, похвала і вибачення", icon: "note" },
+          { id: "difficult-talks", title: "Складні розмови", icon: "signpost" }
+        ]
+      },
+      {
+        id: "cm-lyudy",
+        title: "Ми та інші",
+        icon: "people",
+        about: "Сором'язливість, дружба в дорослому віці та самотність.",
+        articles: [
+          { id: "shyness", title: "Сором'язливість і страх спілкування", icon: "mask" },
+          { id: "friendship", title: "Дружба: як знайти і зберегти друзів", icon: "people" },
+          { id: "loneliness", title: "Самотність", icon: "moon" }
+        ]
+      },
+      {
+        id: "cm-sytuatsiyi",
+        title: "Особливі ситуації",
+        icon: "megaphone",
+        about: "Маніпуляції, публічні виступи та спілкування в месенджерах.",
+        articles: [
+          { id: "manipulation", title: "Маніпуляції: як помітити й відповісти", icon: "puzzle" },
+          { id: "public-speaking", title: "Публічний виступ і хвилювання", icon: "megaphone" },
+          { id: "online-talk", title: "Спілкування онлайн", icon: "type" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "pratsya",
+    title: "Психологія праці",
+    icon: "briefcase",
+    tagline: "Вибір професії, пошук роботи, мотивація і прокрастинація, команда й керівник, конфлікти та цькування, вигорання, баланс і зміни в кар'єрі.",
+    groups: [
+      {
+        id: "wk-vybir",
+        title: "Вибір і початок",
+        icon: "signpost",
+        about: "Що вивчає психологія праці, як обирати професію і як працюють співбесіди.",
+        articles: [
+          { id: "work-intro", title: "Що вивчає психологія праці", icon: "briefcase" },
+          { id: "career-choice", title: "Як обрати професію", icon: "signpost" },
+          { id: "job-search", title: "Пошук роботи і співбесіда", icon: "search" }
+        ]
+      },
+      {
+        id: "wk-motyvatsiya",
+        title: "Мотивація і продуктивність",
+        icon: "bolt",
+        about: "Чому робота захоплює або виснажує, звідки береться прокрастинація і як берегти увагу.",
+        articles: [
+          { id: "work-motivation", title: "Мотивація і задоволення роботою", icon: "spark" },
+          { id: "procrastination", title: "Прокрастинація", icon: "hourglass" },
+          { id: "productivity", title: "Час, увага і продуктивність", icon: "focus" }
+        ]
+      },
+      {
+        id: "wk-komanda",
+        title: "Люди на роботі",
+        icon: "people",
+        about: "Команда, керівник, конфлікти і цькування.",
+        articles: [
+          { id: "teamwork", title: "Як працює команда", icon: "puzzle" },
+          { id: "leadership", title: "Керівництво: яким буває хороший керівник", icon: "compass" },
+          { id: "workplace-conflict", title: "Конфлікти, важкий керівник і цькування на роботі", icon: "scales" }
+        ]
+      },
+      {
+        id: "wk-zdorovya",
+        title: "Здоров'я і баланс",
+        icon: "leaf",
+        about: "Вигорання на роботі, межі між роботою і життям, дистанційна та змінна праця.",
+        articles: [
+          { id: "job-burnout", title: "Вигорання на роботі", icon: "drop" },
+          { id: "work-life-balance", title: "Робота і життя: як не жити лише роботою", icon: "scales" },
+          { id: "remote-work", title: "Дистанційна робота і позмінний графік", icon: "home" }
+        ]
+      },
+      {
+        id: "wk-zminy",
+        title: "Зміни і рівні можливості",
+        icon: "refresh",
+        about: "Зміна професії, упередження на роботі та повернення до праці після перерви, служби чи хвороби.",
+        articles: [
+          { id: "career-change", title: "Зміна професії і кар'єрні переходи", icon: "refresh" },
+          { id: "fair-workplace", title: "Рівні можливості й упередження на роботі", icon: "scales" },
+          { id: "return-to-work", title: "Повернення до роботи: після служби, хвороби, народження дитини", icon: "kite" }
         ]
       }
     ]

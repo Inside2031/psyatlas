@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker><marker id="as" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="2" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Порадити, допомогти чи послухати?</text>
+<rect x="200" y="76" width="400" height="64" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400" y="114.3" font-size="20" font-weight="700" fill="#e8eef9" text-anchor="middle">«Що тобі зараз потрібно?»</text>
+<rect x="40" y="196" width="220" height="84" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="150" y="232" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Сильні почуття</text>
+<text x="150" y="255.2" font-size="16" fill="#e8eef9" text-anchor="middle">«Дай виговоритися»</text>
+<line x1="150" y1="284" x2="150" y2="312" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="290" y="196" width="220" height="84" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="400" y="232" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Тривога</text>
+<text x="400" y="255.2" font-size="16" fill="#e8eef9" text-anchor="middle">«Що мені робити?»</text>
+<line x1="400" y1="284" x2="400" y2="312" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="540" y="196" width="220" height="84" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="650" y="232" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Втрата</text>
+<text x="650" y="255.2" font-size="16" fill="#e8eef9" text-anchor="middle">«Цього не повернути»</text>
+<line x1="650" y1="284" x2="650" y2="312" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="260" y1="144" x2="170" y2="190" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="400" y1="144" x2="400" y2="190" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="540" y1="144" x2="630" y2="190" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="40" y="316" width="220" height="76" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="150" y="348" font-size="16" fill="#e8eef9" text-anchor="middle">слухати, визнати</text>
+<text x="150" y="371.2" font-size="16" fill="#e8eef9" text-anchor="middle">почуття, не поспішати</text>
+<rect x="290" y="316" width="220" height="76" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="400" y="348" font-size="16" fill="#e8eef9" text-anchor="middle">разом шукати</text>
+<text x="400" y="371.2" font-size="16" fill="#e8eef9" text-anchor="middle">конкретні кроки</text>
+<rect x="540" y="316" width="220" height="76" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="650" y="348" font-size="16" fill="#e8eef9" text-anchor="middle">бути поруч,</text>
+<text x="650" y="371.2" font-size="16" fill="#e8eef9" text-anchor="middle">допомогти в побуті</text>
+<text x="400" y="426" font-size="15" fill="#9fb0cc" text-anchor="middle">Це підказка, а не правило: найточніше скаже сама людина.</text>
+</svg>

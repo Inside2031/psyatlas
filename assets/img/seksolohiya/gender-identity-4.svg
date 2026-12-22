@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="420" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Допомога підліткам: спільне і спірне</text>
+  <rect x="40" y="76" width="350" height="300" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="114" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">З чим згодні</text>
+  <text x="58" y="160" font-size="16" fill="#e8eef9">• до статевого дозрівання — без ліків</text>
+  <text x="58" y="204" font-size="16" fill="#e8eef9">• повага і захист від цькувань</text>
+  <text x="58" y="248" font-size="16" fill="#e8eef9">• ретельна оцінка фахівців</text>
+  <text x="58" y="292" font-size="16" fill="#e8eef9">• увага до психічного здоров'я</text>
+  <text x="58" y="336" font-size="16" fill="#e8eef9">• потрібні кращі дослідження</text>
+  <rect x="410" y="76" width="350" height="300" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="585" y="114" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">Про що сперечаються</text>
+  <text x="428" y="160" font-size="16" fill="#e8eef9">• блокатори поза дослідженнями</text>
+  <text x="428" y="204" font-size="16" fill="#e8eef9">• з якого віку гормони</text>
+  <text x="428" y="248" font-size="16" fill="#e8eef9">• що робити за слабких доказів</text>
+  <text x="428" y="292" font-size="16" fill="#e8eef9">• ціна затримки лікування</text>
+  <text x="428" y="336" font-size="16" fill="#e8eef9">• роль раннього соціального переходу</text>
+</svg>

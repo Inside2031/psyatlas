@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="430" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Коли яка допомога діє</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc" text-anchor="start">Звернутися варто будь-коли</text>
+<text x="40" y="126" font-size="16" fill="#e8eef9" text-anchor="start">Безпека, лікар</text>
+<rect x="250" y="100" width="50" height="40" rx="10" fill="#8fb3ff" fill-opacity="0.35"/>
+<text x="314" y="126" font-size="15" fill="#e8eef9" text-anchor="start">одразу</text>
+<text x="40" y="182" font-size="16" fill="#e8eef9" text-anchor="start">Профілактика ВІЛ</text>
+<rect x="250" y="156" width="140" height="40" rx="10" fill="#f5a3b8" fill-opacity="0.35"/>
+<text x="404" y="182" font-size="15" fill="#e8eef9" text-anchor="start">до 72 годин</text>
+<text x="40" y="238" font-size="16" fill="#e8eef9" text-anchor="start">Екстрена контрацепція</text>
+<rect x="250" y="212" width="220" height="40" rx="10" fill="#ffc98b" fill-opacity="0.35"/>
+<text x="484" y="238" font-size="15" fill="#e8eef9" text-anchor="start">до 5 днів</text>
+<text x="40" y="294" font-size="16" fill="#e8eef9" text-anchor="start">Збирання доказів</text>
+<rect x="250" y="268" width="270" height="40" rx="10" fill="#b9a4ff" fill-opacity="0.35"/>
+<text x="534" y="294" font-size="15" fill="#e8eef9" text-anchor="start">що раніше, то краще</text>
+<text x="40" y="350" font-size="16" fill="#e8eef9" text-anchor="start">Підтримка, терапія</text>
+<rect x="250" y="324" width="510" height="40" rx="10" fill="#7fd1c7" fill-opacity="0.35"/>
+<text x="266" y="350" font-size="15" fill="#e8eef9" text-anchor="start">будь-коли: через день, рік або двадцять років</text>
+<line x1="250" y1="390" x2="756" y2="390" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="250" y="414" font-size="15" fill="#9fb0cc" text-anchor="start">напад</text>
+<text x="756" y="414" font-size="15" fill="#9fb0cc" text-anchor="end">час</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9" text-anchor="start">Популярні ідеї про команди</text>
+<text x="40" y="72" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">що показують дослідження</text>
+<rect x="40" y="92" width="720" height="46" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="58" y="121" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="start">Розбір після роботи</text>
+<text x="322" y="121" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="start">приблизно +25 % до результату</text>
+<text x="582" y="121" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">порівняння з контролем</text>
+<rect x="40" y="147" width="720" height="46" rx="12" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="58" y="176" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="start">Спільне розуміння справи</text>
+<text x="322" y="176" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="start">сильний зв'язок</text>
+<text x="582" y="176" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">65 досліджень</text>
+<rect x="40" y="202" width="720" height="46" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="58" y="231" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="start">Психологічна безпека</text>
+<text x="322" y="231" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="start">стійкий зв'язок</text>
+<text x="582" y="231" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">багато опитувань</text>
+<rect x="40" y="257" width="720" height="46" rx="12" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="58" y="286" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="start">Тимбілдинг про цілі й ролі</text>
+<text x="322" y="286" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="start">помірний ефект</text>
+<text x="582" y="286" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">60 кореляцій</text>
+<rect x="40" y="312" width="720" height="46" rx="12" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="58" y="341" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="start">Ролі Белбіна</text>
+<text x="322" y="341" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="start">змішані докази</text>
+<text x="582" y="341" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">43 дослідження</text>
+<rect x="40" y="367" width="720" height="46" rx="12" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="58" y="396" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="start">Різноманітність сама собою</text>
+<text x="322" y="396" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="start">дуже малий зв'язок</text>
+<text x="582" y="396" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="start">615 звітів</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fb0cc"/></marker></defs><rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="400" y="38.0" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Одне число — кілька причин</text>
+<ellipse cx="400" cy="215" rx="118" ry="80" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400" y="212.0" font-size="32" font-weight="800" fill="#e8eef9" text-anchor="middle">18,6 %</text>
+<text x="400" y="240.0" font-size="16" font-weight="400" fill="#9fb0cc" text-anchor="middle">середній розрив</text>
+<rect x="25" y="75" width="220" height="96" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="135.0" y="106.5" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Різні галузі</text>
+<text x="135.0" y="132.6" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">«жіночі» часто</text>
+<text x="135.0" y="152.1" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">оплачують гірше</text>
+<line x1="248" y1="130" x2="300" y2="168" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="555" y="75" width="220" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="665.0" y="117.9" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Менше керівних</text>
+<text x="665.0" y="140.0" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">посад у жінок</text>
+<line x1="552" y1="130" x2="500" y2="168" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="25" y="265" width="220" height="96" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="135.0" y="296.4" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Діти й догляд</text>
+<text x="135.0" y="322.6" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">перерви, неповний</text>
+<text x="135.0" y="342.1" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">робочий день</text>
+<line x1="248" y1="300" x2="300" y2="262" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="555" y="265" width="220" height="96" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="665.0" y="296.4" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Нерівна платня</text>
+<text x="665.0" y="322.6" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">за однакову роботу</text>
+<text x="665.0" y="342.1" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">теж трапляється</text>
+<line x1="552" y1="300" x2="500" y2="262" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="380" width="560" height="48" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400.0" y="410.6" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">Україна, стратегія 2023 року: мета — 13,6 % до 2030 року</text>
+</svg>

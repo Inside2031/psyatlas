@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="460" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Як змінюється стан протягом року</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc" text-anchor="start">Частка людей з ознаками ПТСР після нападу; 22 вибірки, 2106 людей</text>
+<line x1="120" y1="380" x2="740" y2="380" stroke="#26395c" stroke-width="2"/>
+<text x="108" y="385" font-size="15" fill="#9fb0cc" text-anchor="end">0 %</text>
+<line x1="120" y1="312.5" x2="740" y2="312.5" stroke="#26395c" stroke-width="2"/>
+<text x="108" y="317.5" font-size="15" fill="#9fb0cc" text-anchor="end">25 %</text>
+<line x1="120" y1="245" x2="740" y2="245" stroke="#26395c" stroke-width="2"/>
+<text x="108" y="250" font-size="15" fill="#9fb0cc" text-anchor="end">50 %</text>
+<line x1="120" y1="177.5" x2="740" y2="177.5" stroke="#26395c" stroke-width="2"/>
+<text x="108" y="182.5" font-size="15" fill="#9fb0cc" text-anchor="end">75 %</text>
+<line x1="120" y1="110" x2="740" y2="110" stroke="#26395c" stroke-width="2"/>
+<text x="108" y="115" font-size="15" fill="#9fb0cc" text-anchor="end">100 %</text>
+<rect x="230" y="177.5" width="120" height="202.5" rx="6" fill="#f5a3b8" fill-opacity="0.8"/>
+<text x="290" y="165.5" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">≈75 %</text>
+<text x="290" y="406" font-size="16" fill="#e8eef9" text-anchor="middle">через місяць</text>
+<rect x="520" y="269.3" width="120" height="110.7" rx="6" fill="#7fd1c7" fill-opacity="0.8"/>
+<text x="580" y="257.3" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">≈41 %</text>
+<text x="580" y="406" font-size="16" fill="#e8eef9" text-anchor="middle">через рік</text>
+<path d="M366,196 Q440,216 508,262" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="545" y="140" font-size="15" fill="#9fb0cc" text-anchor="middle">Найшвидше стає краще</text>
+<text x="545" y="162" font-size="15" fill="#9fb0cc" text-anchor="middle">у перші три місяці</text>
+<text x="400" y="440" font-size="15" fill="#9fb0cc" text-anchor="middle">Якщо за місяць не легшає, варто звернутися до фахівця</text>
+</svg>

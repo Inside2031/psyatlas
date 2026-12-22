@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="400" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9" text-anchor="start">Навчання керівників, яке працює</text>
+<rect x="40" y="90" width="164" height="130" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="122.0" y="137" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Потреба</text>
+<text x="122.0" y="161" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">чого саме</text>
+<text x="122.0" y="185" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">мені бракує?</text>
+<line x1="206" y1="155" x2="222" y2="155" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="224" y="90" width="164" height="130" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="306.0" y="137" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Практика</text>
+<text x="306.0" y="161" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">спробувати</text>
+<text x="306.0" y="185" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">у своїй роботі</text>
+<line x1="390" y1="155" x2="406" y2="155" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="408" y="90" width="164" height="130" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="490.0" y="137" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Відгук</text>
+<text x="490.0" y="161" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">спитати команду,</text>
+<text x="490.0" y="185" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">що змінилося</text>
+<line x1="574" y1="155" x2="590" y2="155" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="592" y="90" width="164" height="130" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="674.0" y="137" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">4. Повторення</text>
+<text x="674.0" y="161" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">через тиждень,</text>
+<text x="674.0" y="185" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">а не «колись»</text>
+<path d="M674 226 C674 270 122 270 122 228" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="400" y="284" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">наступна навичка</text>
+<rect x="140" y="310" width="520" height="56" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="400.0" y="344" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">Одна натхненна лекція без практики — замало</text>
+</svg>

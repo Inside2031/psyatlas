@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="400" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Як учені дізнавалися про сексуальність</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">від судових справ до опитувань за випадковим відбором</text>
+<line x1="60" y1="230" x2="740" y2="230" stroke="#26395c" stroke-width="4"/>
+<line x1="102" y1="230" x2="102" y2="204" stroke="#f5a3b8" stroke-width="2"/>
+<circle cx="102" cy="230" r="9" fill="#f5a3b8"/>
+<rect x="24" y="112" width="164" height="92" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="106" y="140" font-size="17" fill="#f5a3b8" text-anchor="middle" font-weight="700">1886</text>
+<text x="106" y="165" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="600">Краффт-Ебінг</text>
+<text x="106" y="188" font-size="15" fill="#9fb0cc" text-anchor="middle">випадки із судів</text>
+<line x1="251" y1="230" x2="251" y2="268" stroke="#ffc98b" stroke-width="2"/>
+<circle cx="251" cy="230" r="9" fill="#ffc98b"/>
+<rect x="165" y="268" width="172" height="92" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="251" y="296" font-size="17" fill="#ffc98b" text-anchor="middle" font-weight="700">1919</text>
+<text x="251" y="321" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="600">Гіршфельд</text>
+<text x="251" y="344" font-size="15" fill="#9fb0cc" text-anchor="middle">інститут у Берліні</text>
+<line x1="400" y1="230" x2="400" y2="204" stroke="#b9a4ff" stroke-width="2"/>
+<circle cx="400" cy="230" r="9" fill="#b9a4ff"/>
+<rect x="314" y="112" width="172" height="92" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400" y="140" font-size="17" fill="#b9a4ff" text-anchor="middle" font-weight="700">1948–1953</text>
+<text x="400" y="165" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="600">Кінсі</text>
+<text x="400" y="188" font-size="15" fill="#9fb0cc" text-anchor="middle">18 000 інтерв'ю</text>
+<line x1="549" y1="230" x2="549" y2="268" stroke="#8fb3ff" stroke-width="2"/>
+<circle cx="549" cy="230" r="9" fill="#8fb3ff"/>
+<rect x="463" y="268" width="172" height="92" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="549" y="296" font-size="17" fill="#8fb3ff" text-anchor="middle" font-weight="700">1966</text>
+<text x="549" y="321" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="600">Мастерс, Джонсон</text>
+<text x="549" y="344" font-size="15" fill="#9fb0cc" text-anchor="middle">лабораторія</text>
+<line x1="698" y1="230" x2="698" y2="204" stroke="#7fd1c7" stroke-width="2"/>
+<circle cx="698" cy="230" r="9" fill="#7fd1c7"/>
+<rect x="612" y="112" width="172" height="92" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="698" y="140" font-size="17" fill="#7fd1c7" text-anchor="middle" font-weight="700">з 1990 року</text>
+<text x="698" y="165" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="600">Natsal</text>
+<text x="698" y="188" font-size="15" fill="#9fb0cc" text-anchor="middle">випадкова вибірка</text>
+</svg>

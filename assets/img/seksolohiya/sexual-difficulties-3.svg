@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="480" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Коло тривоги виконання</text>
+<rect x="280" y="76" width="240" height="64" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="400" y="106" font-size="15" fill="#e8eef9" text-anchor="middle">Одного разу не вийшло</text>
+<text x="400" y="130" font-size="15" fill="#e8eef9" text-anchor="middle">(утома, алкоголь, стрес)</text>
+<rect x="540" y="186" width="230" height="64" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="655" y="216" font-size="15" fill="#e8eef9" text-anchor="middle">Страх: «а якщо</text>
+<text x="655" y="240" font-size="15" fill="#e8eef9" text-anchor="middle">знову не вийде?»</text>
+<rect x="280" y="296" width="240" height="64" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400" y="326" font-size="15" fill="#e8eef9" text-anchor="middle">Стеження за собою:</text>
+<text x="400" y="350" font-size="15" fill="#e8eef9" text-anchor="middle">«роль глядача»</text>
+<rect x="30" y="186" width="230" height="64" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="145" y="216" font-size="15" fill="#e8eef9" text-anchor="middle">Менше приємних відчуттів,</text>
+<text x="145" y="240" font-size="15" fill="#e8eef9" text-anchor="middle">слабша реакція тіла</text>
+<path d="M522,108 Q640,116 652,180" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M655,252 Q640,322 526,328" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M278,328 Q160,322 146,256" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M145,184 Q160,116 274,108" fill="none" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="400" y="212" font-size="16" fill="#9fb0cc" text-anchor="middle">Чим більше контролю,</text>
+<text x="400" y="236" font-size="16" fill="#9fb0cc" text-anchor="middle">тим менше відчуттів</text>
+<rect x="40" y="386" width="720" height="72" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="400" y="416" font-size="15" fill="#e8eef9" text-anchor="middle">Де розірвати коло: зняти вимогу результату · поговорити з партнером</text>
+<text x="400" y="440" font-size="15" fill="#e8eef9" text-anchor="middle">перевірити здоров’я · звернутися до психотерапевта</text>
+</svg>

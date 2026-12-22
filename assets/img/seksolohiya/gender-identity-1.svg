@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Чотири різні запитання</text>
+  <rect x="40" y="74" width="350" height="134" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <text x="215" y="112" font-size="21" fill="#e8eef9" text-anchor="middle" font-weight="700">Стать</text>
+  <text x="215" y="146" font-size="17" fill="#e8eef9" text-anchor="middle">Які біологічні ознаки?</text>
+  <text x="215" y="178" font-size="15" fill="#9fb0cc" text-anchor="middle">хромосоми, гормони, будова тіла</text>
+  <rect x="410" y="74" width="350" height="134" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+  <text x="585" y="112" font-size="21" fill="#e8eef9" text-anchor="middle" font-weight="700">Ідентичність</text>
+  <text x="585" y="146" font-size="17" fill="#e8eef9" text-anchor="middle">Ким я себе відчуваю?</text>
+  <text x="585" y="178" font-size="15" fill="#9fb0cc" text-anchor="middle">чоловік, жінка, хтось інший</text>
+  <rect x="40" y="224" width="350" height="134" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="262" font-size="21" fill="#e8eef9" text-anchor="middle" font-weight="700">Вираження</text>
+  <text x="215" y="296" font-size="17" fill="#e8eef9" text-anchor="middle">Як я виглядаю і поводжуся?</text>
+  <text x="215" y="328" font-size="15" fill="#9fb0cc" text-anchor="middle">одяг, зачіска, голос, манери</text>
+  <rect x="410" y="224" width="350" height="134" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="585" y="262" font-size="21" fill="#e8eef9" text-anchor="middle" font-weight="700">Орієнтація</text>
+  <text x="585" y="296" font-size="17" fill="#e8eef9" text-anchor="middle">Хто мене приваблює?</text>
+  <text x="585" y="328" font-size="15" fill="#9fb0cc" text-anchor="middle">потяг, закоханість, стосунки</text>
+  <text x="400" y="402" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">Одне не визначає іншого</text>
+</svg>

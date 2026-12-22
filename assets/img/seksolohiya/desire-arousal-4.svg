@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">З чим пов'язана відсутність інтересу до сексу</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">у скільки разів вищі шанси; Велика Британія, 2010–2012</text>
+<text x="40" y="135" font-size="15" fill="#e8eef9">Немає емоційної близькості</text>
+<rect x="270" y="104" width="317.9" height="22" rx="5" fill="#8fb3ff" fill-opacity="0.75"/>
+<text x="595.9" y="121" font-size="15" fill="#e8eef9" font-weight="600">3,7</text>
+<rect x="270" y="130" width="408" height="22" rx="5" fill="#f5a3b8" fill-opacity="0.75"/>
+<text x="686" y="147" font-size="15" fill="#e8eef9" font-weight="600">4,8</text>
+<text x="40" y="209" font-size="15" fill="#e8eef9">Гірше здоров'я</text>
+<rect x="270" y="178" width="279.65" height="22" rx="5" fill="#8fb3ff" fill-opacity="0.75"/>
+<text x="557.65" y="195" font-size="15" fill="#e8eef9" font-weight="600">3,3</text>
+<rect x="270" y="204" width="164.05" height="22" rx="5" fill="#f5a3b8" fill-opacity="0.75"/>
+<text x="442.05" y="221" font-size="15" fill="#e8eef9" font-weight="600">1,9</text>
+<text x="40" y="283" font-size="15" fill="#e8eef9">Ознаки депресії</text>
+<rect x="270" y="252" width="250.75" height="22" rx="5" fill="#8fb3ff" fill-opacity="0.75"/>
+<text x="528.75" y="269" font-size="15" fill="#e8eef9" font-weight="600">3,0</text>
+<rect x="270" y="278" width="237.15" height="22" rx="5" fill="#f5a3b8" fill-opacity="0.75"/>
+<text x="515.15" y="295" font-size="15" fill="#e8eef9" font-weight="600">2,8</text>
+<text x="40" y="357" font-size="15" fill="#e8eef9">Важко говорити про секс</text>
+<rect x="270" y="326" width="130.05" height="22" rx="5" fill="#8fb3ff" fill-opacity="0.75"/>
+<text x="408.05" y="343" font-size="15" fill="#e8eef9" font-weight="600">1,5</text>
+<rect x="270" y="352" width="175.1" height="22" rx="5" fill="#f5a3b8" fill-opacity="0.75"/>
+<text x="453.1" y="369" font-size="15" fill="#e8eef9" font-weight="600">2,1</text>
+<line x1="355" y1="96" x2="355" y2="392" stroke="#ffc98b" stroke-width="1.5"/>
+<text x="355" y="412" font-size="15" fill="#ffc98b" text-anchor="middle">1 — без різниці</text>
+<rect x="520" y="400" width="16" height="16" rx="4" fill="#8fb3ff"/>
+<text x="544" y="413" font-size="15" fill="#e8eef9">чоловіки</text>
+<rect x="640" y="400" width="16" height="16" rx="4" fill="#f5a3b8"/>
+<text x="664" y="413" font-size="15" fill="#e8eef9">жінки</text>
+</svg>

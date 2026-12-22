@@ -267,21 +267,20 @@ window.PSY = window.PSY || {};
   }
   function mapHeight(narrow) {
     var n = Math.max.apply(null, sideLists().map(function (l) { return l.length; }));
-    return Math.max(narrow ? 1000 : 900, Math.round(n * (narrow ? 34 : 24) / (narrow ? 0.92 : 0.84)));
+    return Math.max(narrow ? 1000 : 900, Math.round(n * (narrow ? 34 : 25) / 0.92));
   }
   var LAYOUT = {};
   function layout(W, H) {
     var key = W + "x" + H;
     if (LAYOUT[key]) return LAYOUT[key];
     var sides = sideLists();
-    var narrow = W < H * 0.9 && W < 700, cx = W / 2, cy = H / 2 + 14, Rx = W * (narrow ? 0.075 : 0.2), Ry = H * 0.46, pos = {}, heads = [], secs = [];
+    var narrow = W < H * 0.9 && W < 700, cx = W / 2, cy = H / 2, Rx = W * (narrow ? 0.05 : 0.2), Ry = H / 2 - 40, pos = {}, heads = [], secs = [];
     sides.forEach(function (list, si) {
-      var dir = si ? 1 : -1, n = list.length, span = narrow ? 1.4 : 1.25;                 // radians above and below the middle
+      var dir = si ? 1 : -1, n = list.length, span = 1.25;                 // the arc in radians above and below the middle
       list.forEach(function (it, i) {
-        var t = -span + (n === 1 ? span : i / (n - 1) * span * 2);
         var f = n === 1 ? 0 : i / (n - 1) * 2 - 1;                      // -1 at the top, 1 at the bottom
-        var x = narrow ? cx + dir * Rx * (1 + 0.6 * (1 - Math.abs(f))) : cx + dir * Math.cos(t) * Rx,
-          y = narrow ? cy + f * Ry : cy + Math.sin(t) * Ry;
+        var x = narrow ? cx + dir * Rx * (1 + 0.3 * (1 - Math.abs(f))) : cx + dir * Math.sqrt(1 - Math.pow(f * Math.sin(span), 2)) * Rx,
+          y = cy + f * Ry;                                              // even rows, so labels never overlap
         if (it.sec) secs.push({ s: it.sec, x: x + dir * 2, y: y + 6, ox: dir });
         else if (it.head) heads.push({ g: it.head, x: x + dir * 2, y: y + 4, ox: dir });
         else pos[it.a] = { x: x, y: y, ox: dir, oy: 0 };
@@ -354,7 +353,7 @@ window.PSY = window.PSY || {};
     var lines = "";
     Object.keys(md.pair).forEach(function (k) {
       var ab = k.split("|"), n = md.pair[k].length;
-      lines += '<path class="cm-l" data-a="' + ab[0] + '" data-b="' + ab[1] + '" d="' + curve(pos[ab[0]], pos[ab[1]], L.cx, L.cy) + '" stroke-width="' + Math.min(6, 0.8 + n * 0.8).toFixed(1) + '"/>';
+      lines += '<path class="cm-l' + (n < 2 ? ' weak' : '') + '" data-a="' + ab[0] + '" data-b="' + ab[1] + '" d="' + curve(pos[ab[0]], pos[ab[1]], L.cx, L.cy) + '" stroke-width="' + Math.min(6, 0.8 + n * 0.8).toFixed(1) + '"/>';
     });
     if (mState.people) Object.keys(md.ppair).forEach(function (k) {
       var ab = k.split("|"); if (md.pair[k]) return;

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="13" markerHeight="13" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="400" y="42" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">Маршрут складної розмови</text>
+<rect x="25" y="285" width="142" height="92" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="96" y="315" font-size="17" fill="#8fb3ff" text-anchor="middle" font-weight="700">Підготовка</text>
+<text x="96" y="339" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">мета, факт, час</text>
+<rect x="177" y="233" width="142" height="92" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="248" y="263" font-size="17" fill="#b9a4ff" text-anchor="middle" font-weight="700">Початок</text>
+<text x="248" y="287" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">тема, намір,</text>
+<text x="248" y="307" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">запитання</text>
+<rect x="329" y="181" width="142" height="92" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="400" y="211" font-size="17" fill="#7fd1c7" text-anchor="middle" font-weight="700">Слухання</text>
+<text x="400" y="235" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">розпитати,</text>
+<text x="400" y="255" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">переказати</text>
+<rect x="481" y="129" width="142" height="92" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="552" y="159" font-size="17" fill="#ffc98b" text-anchor="middle" font-weight="700">Рішення</text>
+<text x="552" y="183" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">інтереси,</text>
+<text x="552" y="203" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">варіанти</text>
+<rect x="633" y="77" width="142" height="92" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="704" y="107" font-size="17" fill="#f5a3b8" text-anchor="middle" font-weight="700">Домовленість</text>
+<text x="704" y="131" font-size="15" fill="#e8eef9" text-anchor="middle" font-weight="400">хто, що і коли</text>
+<rect x="25" y="80" width="300" height="96" rx="14" fill="#9fb0cc" fill-opacity="0.1" stroke="#9fb0cc" stroke-width="2"/>
+<text x="175" y="110" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">Пауза</text>
+<text x="175" y="134" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">можлива на будь-якому кроці:</text>
+<text x="175" y="154" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">назвіть, коли повернетеся</text>
+<line x1="25" y1="405" x2="770" y2="405" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="400" y="429" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">час</text>
+</svg>

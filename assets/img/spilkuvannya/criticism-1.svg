@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="13" markerHeight="13" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<text x="400" y="42" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">Одна помилка — дві фрази</text>
+<rect x="270" y="65" width="260" height="52" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="400" y="97" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="600">У звіті немає двох таблиць</text>
+<line x1="330" y1="117" x2="215" y2="147" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="470" y1="117" x2="585" y2="147" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="40" y="150" width="330" height="245" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="205" y="182" font-size="20" fill="#f5a3b8" text-anchor="middle" font-weight="700">Про людину</text>
+<text x="205" y="212" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="400">«Ти безвідповідальний»</text>
+<line x1="205" y1="247" x2="205" y2="267" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="205" y="291" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="400">«Я поганий» або «сам такий»</text>
+<line x1="205" y1="306" x2="205" y2="336" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="205" y="364" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">Захист, сором, сварка</text>
+<rect x="430" y="150" width="330" height="245" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="595" y="182" font-size="20" fill="#7fd1c7" text-anchor="middle" font-weight="700">Про вчинок</text>
+<text x="595" y="212" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="400">«Бракує двох таблиць. Додай до</text>
+<text x="595" y="235" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="400">обіду»</text>
+<line x1="595" y1="247" x2="595" y2="267" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="595" y="291" font-size="17" fill="#e8eef9" text-anchor="middle" font-weight="400">«Ясно, що треба зробити»</text>
+<line x1="595" y1="306" x2="595" y2="336" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="595" y="364" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">Помилку виправлено</text>
+</svg>

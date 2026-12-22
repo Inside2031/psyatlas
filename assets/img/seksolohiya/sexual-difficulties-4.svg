@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="440" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">До кого звернутися спочатку</text>
+<text x="40" y="84" font-size="15" fill="#9fb0cc" text-anchor="start">Що турбує</text>
+<text x="500" y="84" font-size="15" fill="#9fb0cc" text-anchor="start">Перший крок</text>
+<rect x="40" y="98" width="400" height="50" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="240" y="128" font-size="15" fill="#e8eef9" text-anchor="middle">Не знаю, з чого почати; є хвороби або ліки</text>
+<line x1="444" y1="123" x2="490" y2="123" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="498" y="98" width="262" height="50" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="629" y="128" font-size="15" fill="#e8eef9" text-anchor="middle">Сімейний лікар</text>
+<rect x="40" y="162" width="400" height="50" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="240" y="192" font-size="15" fill="#e8eef9" text-anchor="middle">Біль, спазм, кровотеча, сухість</text>
+<line x1="444" y1="187" x2="490" y2="187" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="498" y="162" width="262" height="50" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="629" y="192" font-size="15" fill="#e8eef9" text-anchor="middle">Гінеколог або уролог</text>
+<rect x="40" y="226" width="400" height="50" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="240" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">Стійкі проблеми з ерекцією</text>
+<line x1="444" y1="251" x2="490" y2="251" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="498" y="226" width="262" height="50" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="629" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">Сімейний лікар, уролог</text>
+<rect x="40" y="290" width="400" height="50" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="240" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">Тривога, сором, пережита травма</text>
+<line x1="444" y1="315" x2="490" y2="315" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="498" y="290" width="262" height="50" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="629" y="320" font-size="15" fill="#e8eef9" text-anchor="middle">Психотерапевт</text>
+<rect x="40" y="354" width="400" height="50" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="240" y="384" font-size="15" fill="#e8eef9" text-anchor="middle">Мовчання, різниця бажань у парі</text>
+<line x1="444" y1="379" x2="490" y2="379" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="498" y="354" width="262" height="50" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="629" y="384" font-size="15" fill="#e8eef9" text-anchor="middle">Сексолог, сімейний терапевт</text>
+</svg>

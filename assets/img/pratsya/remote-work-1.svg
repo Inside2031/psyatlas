@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Два домашні дні на тиждень</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">Рандомізований дослід Trip.com, 1612 працівників</text>
+<text x="220" y="118" font-size="16" fill="#e8eef9" text-anchor="middle" font-weight="700">Звільнилися за пів року</text>
+<rect x="100" y="168.4" width="100" height="201.6" rx="8" fill="#f5a3b8" fill-opacity="0.5" stroke="#f5a3b8" stroke-width="2"/>
+<text x="150" y="156.4" font-size="18" fill="#f5a3b8" text-anchor="middle" font-weight="700">7,2 %</text>
+<rect x="240" y="235.6" width="100" height="134.4" rx="8" fill="#7fd1c7" fill-opacity="0.5" stroke="#7fd1c7" stroke-width="2"/>
+<text x="290" y="223.6" font-size="18" fill="#7fd1c7" text-anchor="middle" font-weight="700">4,8 %</text>
+<line x1="70" y1="370" x2="370" y2="370" stroke="#26395c" stroke-width="2"/>
+<text x="150" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">щодня в офісі</text>
+<text x="290" y="394" font-size="15" fill="#9fb0cc" text-anchor="middle" font-weight="400">2 дні вдома</text>
+<rect x="420" y="110" width="340" height="76" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="436" y="138" font-size="17" fill="#7fd1c7" text-anchor="start" font-weight="700">Задоволення роботою</text>
+<text x="436" y="162" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">трохи вище: 8,2 проти 7,8 з 10</text>
+<rect x="420" y="202" width="340" height="76" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="436" y="230" font-size="17" fill="#8fb3ff" text-anchor="start" font-weight="700">Оцінки роботи за два роки</text>
+<text x="436" y="254" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">не відрізнялися</text>
+<rect x="420" y="294" width="340" height="76" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="436" y="322" font-size="17" fill="#b9a4ff" text-anchor="start" font-weight="700">Підвищення</text>
+<text x="436" y="346" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">різниці не виявили</text>
+<text x="40" y="428" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">Учасники — працівники з вищою освітою однієї китайської компанії.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker><marker id="as" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="2" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="480" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Щаблі розмови: порада — останньою</text>
+<rect x="40" y="72" width="570" height="54" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="60" y="105" font-size="17" font-weight="700" fill="#e8eef9">1. Прибрати зайве</text>
+<text x="330" y="105" font-size="16" fill="#e8eef9">телефон, екран, шум</text>
+<rect x="70" y="137" width="570" height="54" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="90" y="170" font-size="17" font-weight="700" fill="#e8eef9">2. Спитати</text>
+<text x="360" y="170" font-size="16" fill="#e8eef9">«Порадити чи послухати?»</text>
+<rect x="100" y="202" width="570" height="54" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="120" y="235" font-size="17" font-weight="700" fill="#e8eef9">3. Запитати далі</text>
+<text x="390" y="235" font-size="16" fill="#e8eef9">«А що було потім?»</text>
+<rect x="130" y="267" width="570" height="54" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="150" y="300" font-size="17" font-weight="700" fill="#e8eef9">4. Переказати</text>
+<text x="420" y="300" font-size="16" fill="#e8eef9">«Тобто тебе не спитали?»</text>
+<rect x="160" y="332" width="570" height="54" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="180" y="365" font-size="17" font-weight="700" fill="#e8eef9">5. Назвати почуття</text>
+<text x="450" y="365" font-size="16" fill="#e8eef9">«Схоже, це образило. Так?»</text>
+<rect x="190" y="397" width="570" height="54" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="210" y="430" font-size="17" font-weight="700" fill="#e8eef9">6. Порадити з дозволу</text>
+<text x="480" y="430" font-size="16" fill="#e8eef9">«Є думка. Хочеш почути?»</text>
+</svg>

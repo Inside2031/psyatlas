@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 435" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="435" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Сексуальна активність після 57 років</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">частка активних людей; США, дослідження опубліковане 2007 року</text>
+<line x1="90" y1="350" x2="750" y2="350" stroke="#26395c" stroke-width="1.5"/>
+<text x="78" y="355" font-size="15" fill="#9fb0cc" text-anchor="end">0 %</text>
+<line x1="90" y1="232.5" x2="750" y2="232.5" stroke="#26395c" stroke-width="1.5"/>
+<text x="78" y="237.5" font-size="15" fill="#9fb0cc" text-anchor="end">50 %</text>
+<line x1="90" y1="115" x2="750" y2="115" stroke="#26395c" stroke-width="1.5"/>
+<text x="78" y="120" font-size="15" fill="#9fb0cc" text-anchor="end">100 %</text>
+<rect x="135" y="178.45" width="130" height="171.55" rx="6" fill="#7fd1c7" fill-opacity="0.75"/>
+<text x="200" y="206.45" font-size="20" fill="#0a1222" text-anchor="middle" font-weight="700">73 %</text>
+<text x="200" y="378" font-size="16" fill="#e8eef9" text-anchor="middle">57–64 роки</text>
+<rect x="355" y="225.45" width="130" height="124.55" rx="6" fill="#7fd1c7" fill-opacity="0.75"/>
+<text x="420" y="253.45" font-size="20" fill="#0a1222" text-anchor="middle" font-weight="700">53 %</text>
+<text x="420" y="378" font-size="16" fill="#e8eef9" text-anchor="middle">65–74 роки</text>
+<rect x="575" y="288.9" width="130" height="61.1" rx="6" fill="#7fd1c7" fill-opacity="0.75"/>
+<text x="640" y="316.9" font-size="20" fill="#0a1222" text-anchor="middle" font-weight="700">26 %</text>
+<text x="640" y="378" font-size="16" fill="#e8eef9" text-anchor="middle">75–85 років</text>
+<text x="400" y="412" font-size="15" fill="#9fb0cc" text-anchor="middle">Гірше здоров'я пов'язане з меншою активністю в цьому віці.</text>
+</svg>

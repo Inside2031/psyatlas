@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="13" markerHeight="13" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="430" rx="20" fill="url(#bg)"/>
+<text x="400" y="42" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">Продовжити, зупинитися чи піти?</text>
+<rect x="40" y="70" width="90" height="335" rx="30" fill="#9fb0cc" fill-opacity="0.08" stroke="#9fb0cc" stroke-width="2"/>
+<circle cx="85" cy="123" r="33" fill="#7fd1c7" fill-opacity=".55" stroke="#7fd1c7" stroke-width="2"/>
+<rect x="155" y="70" width="605" height="106" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="178" y="102" font-size="20" fill="#7fd1c7" text-anchor="start" font-weight="700">Говоримо далі</text>
+<text x="178" y="130" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">Обоє чують одне одного, навіть якщо незгодні</text>
+<text x="178" y="158" font-size="17" fill="#9fb0cc" text-anchor="start" font-weight="400">→ Розпитуйте, шукайте рішення</text>
+<circle cx="85" cy="237" r="33" fill="#ffc98b" fill-opacity=".55" stroke="#ffc98b" stroke-width="2"/>
+<rect x="155" y="184" width="605" height="106" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="178" y="216" font-size="20" fill="#ffc98b" text-anchor="start" font-weight="700">Перерва</text>
+<text x="178" y="244" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">Розмова йде по колу, хтось кричить або вже не чує</text>
+<text x="178" y="272" font-size="17" fill="#9fb0cc" text-anchor="start" font-weight="400">→ Скажіть, де будете і коли повернетеся</text>
+<circle cx="85" cy="351" r="33" fill="#f5a3b8" fill-opacity=".55" stroke="#f5a3b8" stroke-width="2"/>
+<rect x="155" y="298" width="605" height="106" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="178" y="330" font-size="20" fill="#f5a3b8" text-anchor="start" font-weight="700">Кінець розмови</text>
+<text x="178" y="358" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">Погрози, кинуті речі, людина не випускає з кімнати</text>
+<text x="178" y="386" font-size="17" fill="#9fb0cc" text-anchor="start" font-weight="400">→ У безпечне місце; телефон 102 або 112</text>
+</svg>

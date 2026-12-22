@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 455" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" viewBox="0 0 10 10" markerWidth="13" markerHeight="13" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="455" rx="20" fill="url(#bg)"/>
+<text x="400" y="42" font-size="22" fill="#e8eef9" text-anchor="middle" font-weight="700">Шість складників вибачення</text>
+<text x="40" y="78" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">важливіше</text>
+<rect x="40" y="90" width="720" height="46" rx="10" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="58" y="120" font-size="18" fill="#7fd1c7" text-anchor="start" font-weight="700">Відповідальність</text>
+<text x="258" y="120" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">«Це моя провина»</text>
+<rect x="40" y="146" width="630" height="46" rx="10" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="58" y="176" font-size="18" fill="#8fb3ff" text-anchor="start" font-weight="700">Виправлення</text>
+<text x="258" y="176" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">«Я все відшкодую»</text>
+<rect x="40" y="202" width="540" height="46" rx="10" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="58" y="232" font-size="18" fill="#b9a4ff" text-anchor="start" font-weight="700">Жаль</text>
+<text x="258" y="232" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">«Мені дуже прикро»</text>
+<rect x="40" y="258" width="540" height="46" rx="10" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="58" y="288" font-size="18" fill="#b9a4ff" text-anchor="start" font-weight="700">Пояснення</text>
+<text x="258" y="288" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">«Я переплутав дати»</text>
+<rect x="40" y="314" width="540" height="46" rx="10" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="58" y="344" font-size="18" fill="#b9a4ff" text-anchor="start" font-weight="700">Обіцянка змінитися</text>
+<text x="258" y="344" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">«Надалі перевірятиму»</text>
+<rect x="40" y="370" width="450" height="46" rx="10" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="58" y="400" font-size="18" fill="#ffc98b" text-anchor="start" font-weight="700">Прохання пробачити</text>
+<text x="258" y="400" font-size="17" fill="#e8eef9" text-anchor="start" font-weight="400">«Пробач мені»</text>
+<text x="40" y="442" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">менш важливо</text>
+</svg>

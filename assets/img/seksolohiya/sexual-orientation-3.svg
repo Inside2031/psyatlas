@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="430" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Що відомо і чого ще не знають</text>
+  <rect x="40" y="76" width="350" height="310" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <text x="215" y="114" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">Відомо досить добре</text>
+  <text x="60" y="156" font-size="16" fill="#e8eef9">• генів багато, вплив кожного малий</text>
+  <text x="60" y="194" font-size="16" fill="#e8eef9">• за ДНК орієнтації не вгадати</text>
+  <text x="60" y="232" font-size="16" fill="#e8eef9">• свій потяг майже не вибирають</text>
+  <text x="60" y="270" font-size="16" fill="#e8eef9">• виховання її не створює</text>
+  <text x="60" y="308" font-size="16" fill="#e8eef9">• це не розлад</text>
+  <text x="60" y="346" font-size="16" fill="#e8eef9">• спроби «змінити» шкодять</text>
+  <rect x="410" y="76" width="350" height="310" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="585" y="114" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">Ще досліджують</text>
+  <text x="430" y="156" font-size="16" fill="#e8eef9">• роль розвитку до народження</text>
+  <text x="430" y="194" font-size="16" fill="#e8eef9">• чи справжній ефект старших</text>
+  <text x="442" y="232" font-size="16" fill="#e8eef9">братів і наскільки він великий</text>
+  <text x="430" y="270" font-size="16" fill="#e8eef9">• чому в чоловіків і жінок гени</text>
+  <text x="442" y="308" font-size="16" fill="#e8eef9">впливають не однаково</text>
+  <text x="430" y="346" font-size="16" fill="#e8eef9">• як гени взаємодіють із культурою</text>
+</svg>

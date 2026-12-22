@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fb0cc"/></marker></defs><rect width="800" height="480" rx="20" fill="url(#bg)"/>
+<text x="400" y="38.0" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Повернення тримається на двох</text>
+<rect x="135" y="64" width="153" height="84" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="211.5" y="99.2" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">До виходу</text>
+<text x="211.5" y="125.3" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">підготуватися</text>
+<rect x="135" y="182" width="153" height="90" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="211.5" y="223.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">сказати,</text>
+<text x="211.5" y="244.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">що потрібно</text>
+<rect x="135" y="292" width="153" height="90" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="211.5" y="333.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">підготувати</text>
+<text x="211.5" y="354.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">місце, доступи</text>
+<line x1="289" y1="106" x2="296" y2="106" stroke="#9fb0cc" stroke-width="2"/>
+<rect x="298" y="64" width="153" height="84" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="374.5" y="99.2" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Дні 1–30</text>
+<text x="374.5" y="125.3" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">освоїтися</text>
+<rect x="298" y="182" width="153" height="90" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="374.5" y="223.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">знайомі</text>
+<text x="374.5" y="244.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">справи, ритм</text>
+<rect x="298" y="292" width="153" height="90" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="374.5" y="333.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">розмова</text>
+<text x="374.5" y="354.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">щотижня</text>
+<line x1="452" y1="106" x2="459" y2="106" stroke="#9fb0cc" stroke-width="2"/>
+<rect x="461" y="64" width="153" height="84" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="537.5" y="99.2" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Дні 31–60</text>
+<text x="537.5" y="125.3" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">набирати обсяг</text>
+<rect x="461" y="182" width="153" height="90" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="537.5" y="223.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">нові справи</text>
+<text x="537.5" y="244.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">по одній</text>
+<rect x="461" y="292" width="153" height="90" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="537.5" y="333.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">прибрати</text>
+<text x="537.5" y="354.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">зайве</text>
+<line x1="615" y1="106" x2="622" y2="106" stroke="#9fb0cc" stroke-width="2"/>
+<rect x="624" y="64" width="153" height="84" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="700.5" y="99.2" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Дні 61–90</text>
+<text x="700.5" y="125.3" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">домовитися</text>
+<rect x="624" y="182" width="153" height="90" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="700.5" y="223.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">назвати, що</text>
+<text x="700.5" y="244.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">лишити</text>
+<rect x="624" y="292" width="153" height="90" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="700.5" y="333.2" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">закріпити</text>
+<text x="700.5" y="354.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">зміни</text>
+<text x="70" y="232.0" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Працівник</text>
+<text x="70" y="342.0" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">Керівник</text>
+<line x1="760" y1="412" x2="140" y2="412" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 6"/>
+<text x="400" y="446.0" font-size="17" font-weight="600" fill="#e8eef9" text-anchor="middle">Крок назад — частина плану, а не провал</text>
+</svg>

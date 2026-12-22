@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker><marker id="as" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="2" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Скільки простору нам треба</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">зони за Голлом (США), масштаб умовний</text>
+<rect x="40" y="100" width="130" height="96" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="105" y="142" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Інтимна</text>
+<text x="105" y="165.2" font-size="16" fill="#e8eef9" text-anchor="middle">до 45 см</text>
+<rect x="178" y="100" width="150" height="96" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="253" y="142" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Особиста</text>
+<text x="253" y="165.2" font-size="16" fill="#e8eef9" text-anchor="middle">45 см – 1,2 м</text>
+<rect x="336" y="100" width="210" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="441" y="142" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Соціальна</text>
+<text x="441" y="165.2" font-size="16" fill="#e8eef9" text-anchor="middle">1,2 – 3,7 м</text>
+<rect x="554" y="100" width="206" height="96" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="657" y="142" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Публічна</text>
+<text x="657" y="165.2" font-size="16" fill="#e8eef9" text-anchor="middle">понад 3,7 м</text>
+<text x="40" y="240" font-size="17" font-weight="700" fill="#e8eef9">Комфортна відстань від незнайомця (опитування у 42 країнах)</text>
+<text x="40" y="287" font-size="16" fill="#e8eef9">Румунія</text>
+<rect x="150" y="262" width="504" height="36" rx="9" fill="#b9a4ff" fill-opacity="0.7"/>
+<text x="666" y="287" font-size="16" font-weight="700" fill="#e8eef9">≈ 140 см</text>
+<text x="40" y="337" font-size="16" fill="#e8eef9">Англія</text>
+<rect x="150" y="312" width="360" height="36" rx="9" fill="#8fb3ff" fill-opacity="0.7"/>
+<text x="522" y="337" font-size="16" font-weight="700" fill="#e8eef9">≈ 100 см</text>
+<text x="40" y="387" font-size="16" fill="#e8eef9">Аргентина</text>
+<rect x="150" y="362" width="288" height="36" rx="9" fill="#7fd1c7" fill-opacity="0.7"/>
+<text x="450" y="387" font-size="16" font-weight="700" fill="#e8eef9">≈ 80 см</text>
+<text x="400" y="432" font-size="15" fill="#9fb0cc" text-anchor="middle">Це відповіді на малюнку, а не вимірювання в житті.</text>
+</svg>

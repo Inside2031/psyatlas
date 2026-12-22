@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker>
+  </defs>
+  <rect width="800" height="450" rx="20" fill="url(#bg)"/>
+  <text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">Три складники орієнтації</text>
+  <circle cx="400" cy="190" r="118" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+  <circle cx="290" cy="320" r="118" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+  <circle cx="510" cy="320" r="118" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+  <text x="400" y="150" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">Потяг</text>
+  <text x="400" y="176" font-size="15" fill="#9fb0cc" text-anchor="middle">до кого тягне</text>
+  <text x="255" y="350" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">Поведінка</text>
+  <text x="255" y="376" font-size="15" fill="#9fb0cc" text-anchor="middle">з ким стосунки</text>
+  <text x="546" y="350" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">Ідентичність</text>
+  <text x="546" y="376" font-size="15" fill="#9fb0cc" text-anchor="middle">як себе називаю</text>
+  <text x="645" y="140" font-size="16" fill="#e8eef9" text-anchor="middle">Збігаються</text>
+  <text x="645" y="162" font-size="16" fill="#e8eef9" text-anchor="middle">часто,</text>
+  <text x="645" y="184" font-size="16" fill="#e8eef9" text-anchor="middle">але не завжди</text>
+</svg>

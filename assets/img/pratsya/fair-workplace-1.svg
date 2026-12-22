@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fb0cc"/></marker></defs><rect width="800" height="470" rx="20" fill="url(#bg)"/>
+<text x="400" y="38.0" font-size="22" font-weight="700" fill="#e8eef9" text-anchor="middle">Експеримент із вигаданими резюме</text>
+<rect x="30" y="66" width="200" height="86" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="130.0" y="92.5" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Ім&#x27;я А</text>
+<text x="130.0" y="118.6" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">той самий досвід</text>
+<text x="130.0" y="138.1" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">та сама освіта</text>
+<rect x="30" y="166" width="200" height="86" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="130.0" y="192.4" font-size="17" font-weight="700" fill="#e8eef9" text-anchor="middle">Ім&#x27;я Б</text>
+<text x="130.0" y="218.5" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">той самий досвід</text>
+<text x="130.0" y="238.0" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">та сама освіта</text>
+<rect x="310" y="96" width="180" height="126" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="400.0" y="131.1" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Ті самі</text>
+<text x="400.0" y="154.5" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">вакансії</text>
+<text x="400.0" y="181.9" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">роботодавці не</text>
+<text x="400.0" y="201.4" font-size="15" font-weight="400" fill="#9fb0cc" text-anchor="middle">знають про дослід</text>
+<rect x="570" y="96" width="200" height="126" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="670.0" y="141.5" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Порівняння</text>
+<text x="670.0" y="168.9" font-size="16" font-weight="400" fill="#9fb0cc" text-anchor="middle">кого частіше</text>
+<text x="670.0" y="189.7" font-size="16" font-weight="400" fill="#9fb0cc" text-anchor="middle">запрошують?</text>
+<line x1="232" y1="109" x2="306" y2="140" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<line x1="232" y1="209" x2="306" y2="180" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<line x1="492" y1="159" x2="566" y2="159" stroke="#9fb0cc" stroke-width="2" marker-end="url(#a)"/>
+<text x="400" y="292.0" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Що вийшло у США: 28 досліджень, відповіді роботодавців</text>
+<text x="255" y="340.0" font-size="16" font-weight="400" fill="#9fb0cc" text-anchor="end">афроамериканські кандидати</text>
+<text x="255" y="388.0" font-size="16" font-weight="400" fill="#9fb0cc" text-anchor="end">білі кандидати</text>
+<rect x="270" y="320" width="300" height="30" rx="6" fill="#ffc98b" fill-opacity="0.55"/><rect x="270" y="368" width="408" height="30" rx="6" fill="#8fb3ff" fill-opacity="0.65"/>
+<text x="420" y="341.0" font-size="16" font-weight="400" fill="#e8eef9" text-anchor="middle">100</text>
+<text x="474" y="389.0" font-size="16" font-weight="700" fill="#e8eef9" text-anchor="middle">136</text>
+<text x="400" y="436.0" font-size="16" font-weight="400" fill="#9fb0cc" text-anchor="middle">на кожні 100 відповідей одним — 136 іншим за тієї самої кваліфікації</text>
+</svg>

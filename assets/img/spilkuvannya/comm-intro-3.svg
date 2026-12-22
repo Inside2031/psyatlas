@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker><marker id="as" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="2" refY="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="450" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#e8eef9">Чому нас розуміють гірше, ніж здається</text>
+<rect x="40" y="76" width="340" height="170" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="210" y="120.2" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">У голові мовця</text>
+<text x="210" y="143.4" font-size="16" fill="#e8eef9" text-anchor="middle">хто такі «наші»</text>
+<text x="210" y="166.6" font-size="16" fill="#e8eef9" text-anchor="middle">де це і коли</text>
+<text x="210" y="189.8" font-size="16" fill="#e8eef9" text-anchor="middle">що було минулого разу</text>
+<text x="210" y="213" font-size="16" fill="#e8eef9" text-anchor="middle">як сильно це хвилює</text>
+<rect x="420" y="76" width="340" height="170" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="590" y="143.4" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Що чує слухач</text>
+<text x="590" y="166.6" font-size="16" fill="#e8eef9" text-anchor="middle">«Відвези нашим,</text>
+<text x="590" y="189.8" font-size="16" fill="#e8eef9" text-anchor="middle">як минулого разу»</text>
+<line x1="384" y1="161" x2="416" y2="161" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<text x="400" y="284" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">Розрив закривають три прості кроки</text>
+<rect x="40" y="306" width="226" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="153" y="348" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">1. Додати</text>
+<text x="153" y="371.2" font-size="16" fill="#e8eef9" text-anchor="middle">ім'я, місце, час</text>
+<rect x="287" y="306" width="226" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="400" y="348" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">2. Переказати</text>
+<text x="400" y="371.2" font-size="16" fill="#e8eef9" text-anchor="middle">«Тобто їду на Садову?»</text>
+<rect x="534" y="306" width="226" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="647" y="348" font-size="18" font-weight="700" fill="#e8eef9" text-anchor="middle">3. Уточнити</text>
+<text x="647" y="371.2" font-size="16" fill="#e8eef9" text-anchor="middle">«До котрої години?»</text>
+<text x="400" y="432" font-size="15" fill="#9fb0cc" text-anchor="middle">Перепитувати — нормально: у розмовах це трапляється раз на 1,4 хвилини.</text>
+</svg>

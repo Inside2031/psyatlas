@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Трудність і розлад — не одне й те саме</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc" text-anchor="start">Британія, 2010–2012; люди 16–74 років, які мали секс протягом року</text>
+<rect x="110" y="139" width="90" height="191" rx="6" fill="#8fb3ff" fill-opacity="0.8"/>
+<text x="155" y="129" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">38,2 %</text>
+<rect x="240" y="309" width="90" height="21" rx="6" fill="#ffc98b" fill-opacity="0.8"/>
+<text x="285" y="299" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">4,2 %</text>
+<text x="220" y="358" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">Чоловіки</text>
+<rect x="460" y="216" width="90" height="114" rx="6" fill="#8fb3ff" fill-opacity="0.8"/>
+<text x="505" y="206" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">22,8 %</text>
+<rect x="590" y="312" width="90" height="18" rx="6" fill="#ffc98b" fill-opacity="0.8"/>
+<text x="635" y="302" font-size="20" fill="#e8eef9" text-anchor="middle" font-weight="700">3,6 %</text>
+<text x="570" y="358" font-size="18" fill="#e8eef9" text-anchor="middle" font-weight="700">Жінки</text>
+<line x1="60" y1="330" x2="740" y2="330" stroke="#26395c" stroke-width="2"/>
+<rect x="60" y="380" width="18" height="18" rx="4" fill="#8fb3ff" fill-opacity="0.8"/>
+<text x="86" y="395" font-size="15" fill="#e8eef9" text-anchor="start">є хоча б одна трудність</text>
+<rect x="330" y="380" width="18" height="18" rx="4" fill="#ffc98b" fill-opacity="0.8"/>
+<text x="356" y="395" font-size="15" fill="#e8eef9" text-anchor="start">пів року + дуже часто + помітний дистрес</text>
+</svg>

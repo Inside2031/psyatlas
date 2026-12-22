@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient>
+<marker id="ar" markerWidth="11" markerHeight="11" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="420" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" font-weight="700">План підготовки до виступу</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc">більше контролю — менше страху</text>
+<rect x="22" y="130" width="138" height="160" rx="14" fill="#8fb3ff" fill-opacity="0.18" stroke="#8fb3ff" stroke-width="2"/>
+<text x="91.0" y="175" font-size="17" fill="#e8eef9" font-weight="700" text-anchor="middle">За 2 тижні</text>
+<text x="91.0" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">одна головна</text>
+<text x="91.0" y="229" font-size="15" fill="#e8eef9" text-anchor="middle">думка і три</text>
+<text x="91.0" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">опори до неї</text>
+<line x1="161" y1="210" x2="173" y2="210" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="175" y="130" width="138" height="160" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="244.0" y="175" font-size="17" fill="#e8eef9" font-weight="700" text-anchor="middle">За тиждень</text>
+<text x="244.0" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">тричі вголос,</text>
+<text x="244.0" y="229" font-size="15" fill="#e8eef9" text-anchor="middle">раз — перед</text>
+<text x="244.0" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">людиною</text>
+<line x1="314" y1="210" x2="326" y2="210" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="328" y="130" width="138" height="160" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="397.0" y="175" font-size="17" fill="#e8eef9" font-weight="700" text-anchor="middle">За день</text>
+<text x="397.0" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">картка, екран,</text>
+<text x="397.0" y="229" font-size="15" fill="#e8eef9" text-anchor="middle">прогулянка</text>
+<text x="397.0" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">залом, сон</text>
+<line x1="467" y1="210" x2="479" y2="210" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="481" y="130" width="138" height="160" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="550.0" y="175" font-size="17" fill="#e8eef9" font-weight="700" text-anchor="middle">За хвилину</text>
+<text x="550.0" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">довгий видих,</text>
+<text x="550.0" y="229" font-size="15" fill="#e8eef9" text-anchor="middle">«я в тонусі»,</text>
+<text x="550.0" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">перше речення</text>
+<line x1="620" y1="210" x2="632" y2="210" stroke="#9fb0cc" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="634" y="130" width="138" height="160" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="703.0" y="175" font-size="17" fill="#e8eef9" font-weight="700" text-anchor="middle">Після</text>
+<text x="703.0" y="202" font-size="15" fill="#e8eef9" text-anchor="middle">три вдалі речі</text>
+<text x="703.0" y="229" font-size="15" fill="#e8eef9" text-anchor="middle">й одна, яку</text>
+<text x="703.0" y="256" font-size="15" fill="#e8eef9" text-anchor="middle">зміню</text>
+<line x1="40" y1="326" x2="760" y2="326" stroke="#26395c" stroke-width="2"/>
+<text x="400" y="360" font-size="17" fill="#e8eef9" font-weight="700" text-anchor="middle">Забули текст? Зупинка → ковток води → погляд у картку</text>
+<text x="400" y="388" font-size="15" fill="#9fb0cc" text-anchor="middle">або «Дозвольте повторю головне»</text>
+</svg>

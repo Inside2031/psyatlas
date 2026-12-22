@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" font-family="Manrope, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1222"/><stop offset="1" stop-color="#060b15"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0cc"/></marker></defs>
+<rect width="800" height="430" rx="20" fill="url(#bg)"/>
+<text x="40" y="46" font-size="24" fill="#e8eef9" text-anchor="start" font-weight="700">Вигорання чи депресія?</text>
+<text x="40" y="72" font-size="15" fill="#9fb0cc" text-anchor="start" font-weight="400">Ознаки, які трапляються частіше, а не тест для самодіагнозу</text>
+<rect x="40" y="96" width="226" height="196" rx="14" fill="#ffc98b" fill-opacity="0.18" stroke="#ffc98b" stroke-width="2"/>
+<text x="56" y="124" font-size="17" fill="#ffc98b" text-anchor="start" font-weight="700">Радше вигорання</text>
+<text x="56" y="148" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">важко саме на роботі;</text>
+<text x="56" y="169" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">у відпустці легшає;</text>
+<text x="56" y="190" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">друзі й хобі ще тішать;</text>
+<text x="56" y="211" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">злість на роботу</text>
+<rect x="287" y="96" width="226" height="196" rx="14" fill="#b9a4ff" fill-opacity="0.18" stroke="#b9a4ff" stroke-width="2"/>
+<text x="303" y="124" font-size="17" fill="#b9a4ff" text-anchor="start" font-weight="700">Буває в обох</text>
+<text x="303" y="148" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">постійна втома;</text>
+<text x="303" y="169" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">гірший сон;</text>
+<text x="303" y="190" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">важко зосередитися;</text>
+<text x="303" y="211" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">менше інтересу;</text>
+<text x="303" y="232" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">дратівливість</text>
+<rect x="534" y="96" width="226" height="196" rx="14" fill="#f5a3b8" fill-opacity="0.18" stroke="#f5a3b8" stroke-width="2"/>
+<text x="550" y="124" font-size="17" fill="#f5a3b8" text-anchor="start" font-weight="700">Радше депресія</text>
+<text x="550" y="148" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">не тішить нічого,</text>
+<text x="550" y="169" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">не лише робота;</text>
+<text x="550" y="190" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">вихідні не допомагають;</text>
+<text x="550" y="211" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">змінився апетит;</text>
+<text x="550" y="232" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">провина, безнадія;</text>
+<text x="550" y="253" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">думки про смерть</text>
+<rect x="40" y="312" width="720" height="96" rx="14" fill="#7fd1c7" fill-opacity="0.18" stroke="#7fd1c7" stroke-width="2"/>
+<text x="60" y="342" font-size="17" fill="#7fd1c7" text-anchor="start" font-weight="700">Коли до лікаря</text>
+<text x="60" y="366" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">Радість зникла з усього життя або важкий стан триває понад два тижні.</text>
+<text x="60" y="390" font-size="15" fill="#e8eef9" text-anchor="start" font-weight="400">Думки заподіяти собі шкоду — не чекайте: 112 або 103.</text>
+</svg>
