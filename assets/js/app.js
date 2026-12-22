@@ -529,6 +529,21 @@ window.PSY = window.PSY || {};
     });
   }
 
+  /* The glossary lays out only the terms near the screen, so heights above are estimates: scroll again until the place stays put. */
+  var settleT = 0;
+  function settle(el, block) {
+    var n = 0, still = 0, bar = $(".gloss-tools"); cancelAnimationFrame(settleT);
+    if (bar) el.style.scrollMarginTop = ((parseFloat(getComputedStyle(bar).top) || 0) + bar.offsetHeight + 10) + "px";   // below the sticky letters
+    (function go() {
+      if (!el.isConnected || n++ > 40) return;
+      var was = window.scrollY;
+      el.scrollIntoView({ block: block, behavior: "instant" });
+      still = Math.abs(window.scrollY - was) < 1 ? still + 1 : 0;
+      if (still > 7) return;
+      settleT = requestAnimationFrame(go);          // real frames: term heights become known only when drawn
+    })();
+  }
+  ["wheel", "touchstart", "keydown"].forEach(function (n) { window.addEventListener(n, function () { cancelAnimationFrame(settleT); }, { passive: true }); });
   function pageGlossary(focus) {
     renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Словник термінів" }]);
     var list = Object.keys(PSY.glossary).map(function (k) { return PSY.glossary[k]; })
@@ -540,15 +555,16 @@ window.PSY = window.PSY || {};
       '<div class="gloss-tools"><div class="search inline">' + PSY.icon("search") + '<input id="glossFilter" type="search" placeholder="Знайти термін…"></div>' +
       '<div class="letters">' + letters.map(function (L) { return '<a href="#" data-letter="' + L + '">' + L + '</a>'; }).join("") + '</div></div>' +
       '<dl class="gloss" id="gloss">' + list.map(function (t) {
-        return '<div class="gloss-item" id="t-' + t.key + '" data-letter="' + firstLetter(t.term) + '" data-text="' + esc(lowA(t.term + " " + t.def)) + '">' +
+        return '<div class="gloss-item" id="t-' + t.key + '" data-letter="' + firstLetter(t.term) + '">' +
           '<dt>' + esc(t.term) + '</dt><dd><p>' + esc(t.def) + '</p>' + (function (x) { return x ? '<p class="gloss-ex"><b>Приклад:</b> ' + esc(x) + '</p>' : ''; })(firstExample(t)) + '<div class="uses">' + t.uses.map(function (e) {
-            return '<a class="chip" href="#/a/' + e.section.id + '/' + e.meta.id + '">' + PSY.icon(e.meta.icon) + esc(e.meta.title) + '</a>';
+            return '<a class="chip" href="#/a/' + e.section.id + '/' + e.meta.id + '">' + esc(e.meta.title) + '</a>';
           }).join("") + '</div></dd></div>';
       }).join("") + '</dl><p class="sr-none" id="glossNone" hidden>Нічого не знайдено. Спробуйте інше слово.</p>';
-    var gf = $("#glossFilter");
+    var gf = $("#glossFilter"), items = $$(".gloss-item"), texts = null;          // same order as list
     gf.addEventListener("input", function () {
       var v = lowA(this.value.trim()), shown = 0;
-      $$(".gloss-item").forEach(function (it) { it.hidden = !!v && it.getAttribute("data-text").indexOf(v) < 0; if (!it.hidden) shown++; });
+      if (!texts) texts = list.map(function (t) { return lowA(t.term + " " + t.def); });
+      items.forEach(function (it, i) { var h = !!v && texts[i].indexOf(v) < 0; if (it.hidden !== h) it.hidden = h; if (!h) shown++; });
       $("#glossNone").hidden = shown > 0;
     });
     $$(".letters a").forEach(function (a) {
@@ -557,12 +573,12 @@ window.PSY = window.PSY || {};
         var sel = '.gloss-item[data-letter="' + a.getAttribute("data-letter") + '"]';
         var el = $(sel + ":not([hidden])");
         if (!el && gf.value) { gf.value = ""; gf.dispatchEvent(new Event("input")); el = $(sel); }  // the letter was filtered out: show the whole list again
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (el) settle(el, "start");
       });
     });
     if (focus) {
       var el = document.getElementById("t-" + focus);
-      if (el) { setTimeout(function () { el.scrollIntoView({ block: "center" }); el.classList.add("focus"); }, 30); }
+      if (el) { settle(el, "center"); el.classList.add("focus"); }
     }
   }
 
@@ -639,9 +655,14 @@ window.PSY = window.PSY || {};
   }
   var currentRoute = null, currentHash = null, lastArticle = null, skipRestore = false;
   var pagePos = (function () { try { return JSON.parse(sessionStorage.getItem("psy.pagePos")) || {}; } catch (e) { return {}; } })();
+  var glossPos = null;
   function savePagePos() {
     if (!currentRoute || currentRoute.name === "article" || currentRoute.name === "quiz") return;
     pagePos[currentHash] = Math.round(window.scrollY);
+    if (currentRoute.name === "glossary") {                      // the first term under the search bar, not pixels
+      var it = $$(".gloss-item").find(function (x) { return !x.hidden && x.getBoundingClientRect().bottom > $(".gloss-tools").getBoundingClientRect().bottom + 20; });
+      glossPos = it && window.scrollY > 0 ? it.id : null;
+    }
     try { sessionStorage.setItem("psy.pagePos", JSON.stringify(pagePos)); } catch (e) { }
   }
   function route() {
@@ -727,7 +748,8 @@ window.PSY = window.PSY || {};
       var back = prev && prev.name !== "article" && lastArticle && lastArticle.aid === r.aid;
       restorePos(r.aid, !back);
     } else if (r.name !== "article" && r.name !== "quiz" && !(r.name === "glossary" && r.t) && pagePos[currentHash]) {
-      var y = pagePos[currentHash];
+      var y = pagePos[currentHash], gi = r.name === "glossary" && glossPos && document.getElementById(glossPos);
+      if (gi) { settle(gi, "start"); skipRestore = false; onScroll(); return; }
       window.scrollTo({ top: y, behavior: "instant" });
       var h0 = currentHash;
       setTimeout(function () { if (currentHash === h0 && Math.abs(window.scrollY - y) > 2) window.scrollTo({ top: y, behavior: "instant" }); }, 0);
