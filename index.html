@@ -9,10 +9,12 @@
 <meta name="description" content="Вивчайте психологію простими словами: статті з перевіреними джерелами, маркери, вижимка, словник термінів і тести.">
 <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/literata-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fira-xcond-900-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css?v=1">
 <link rel="stylesheet" href="assets/css/style.css?v=46">
 <link rel="stylesheet" href="assets/css/atlas.css?v=3" media="screen">
-<script src="assets/js/boot.js?v=1"></script>
+<link rel="stylesheet" href="assets/css/shelf.css?v=1">
+<script src="assets/js/boot.js?v=2"></script>
 </head>
 <body>
 <div class="app" id="app">
@@ -51,8 +53,11 @@
 
   <div class="main">
     <header class="topbar">
-      <button class="icon-btn only-mobile" id="menuBtn" aria-label="Меню"><span data-icon="menu"></span></button>
-      <div class="crumbs" id="crumbs"></div>
+      <a class="top-brand" href="#/">Психоатлас</a>
+      <nav class="top-nav" aria-label="Головне меню">
+        <button id="menuBtn" aria-label="Розділи й меню"><i data-icon="menu"></i><span>Розділи</span></button>
+        <a href="#/tests">Тести</a><a href="#/games">Ігри</a><a href="#/people">Учені</a><a href="#/glossary">Словник</a>
+      </nav>
       <div class="search">
         <span data-icon="search"></span>
         <input id="searchInput" aria-label="Пошук статей і термінів" type="search" placeholder="Пошук статей і термінів…" autocomplete="off">
@@ -67,6 +72,7 @@
       <button class="icon-btn" id="focusBtn" aria-label="Режим читання: лише текст" title="Режим читання: лише текст"></button>
       <div class="progress-line" id="readProgress"></div>
     </header>
+    <div class="crumbs" id="crumbs"></div>
 
     <main class="view" id="view" tabindex="-1"></main>
     <footer class="foot">
@@ -126,10 +132,11 @@
 <script src="assets/js/visual.js?v=6"></script>
 <script src="content/applied.js?v=6"></script>
 <script src="assets/js/applied.js?v=1"></script>
-<script src="assets/js/cards.js?v=3"></script>
+<script src="assets/js/cards.js?v=4"></script>
 <script src="assets/js/study.js?v=2"></script>
 <script src="assets/js/demos.js?v=1"></script>
 <script src="assets/js/account.js?v=8"></script>
-<script src="assets/js/app.js?v=42"></script>
+<script src="assets/js/shelf.js?v=1"></script>
+<script src="assets/js/app.js?v=43"></script>
 </body>
 </html>

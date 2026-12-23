@@ -200,6 +200,7 @@ window.PSY = window.PSY || {};
   })();
   function sideMark() {
     var h = (location.hash || "#/").split("?")[0];
+    $$(".top-nav a").forEach(function (a) { a.classList.toggle("active", h.indexOf(a.getAttribute("href")) === 0 || (a.getAttribute("href") === "#/people" && h.indexOf("#/person/") === 0) || (a.getAttribute("href") === "#/games" && h.indexOf("#/game/") === 0)); });
     document.querySelectorAll(".sidebar-foot .side-link").forEach(function (a) {
       var t = a.getAttribute("href"), on = h === t || h.indexOf(t + "/") === 0 ||
         (t === "#/people" && h.indexOf("#/person/") === 0) || (t === "#/demos" && h.indexOf("#/demo/") === 0) || (t === "#/games" && h.indexOf("#/game/") === 0) || (t === "#/paths" && h.indexOf("#/path/") === 0);
@@ -222,90 +223,47 @@ window.PSY = window.PSY || {};
     return { articles: a, quiz: q, terms: Object.keys(PSY.glossary).length };
   }
 
-  function pageHome() {
+  function pageHome(openBook) {
     renderCrumbs([{ t: "Головна" }]);
     var st = stats(), last = PSY.progress.last(), first = ORDER[0];
     var lm = /^#\/a\/([a-z0-9-]+)\/([a-z0-9-]+)$/.exec(last || ""), lastEntry = lm && INDEX[lm[2]];
     if (lastEntry) last = "#/a/" + lastEntry.section.id + "/" + lastEntry.meta.id;
     var target = lastEntry ? last : "#/a/" + first.section.id + "/" + first.meta.id;
-    var html = '<section class="cover"><div class="cover-copy">' +
-      '<div class="kicker">Навчальний атлас</div>' +
-      '<h1>Психологія <em>простими словами</em></h1>' +
-      '<p>Як ми мислимо, що відчуваємо й чому діємо саме так? Досліджуйте психологію на прикладах із життя.</p>' +
-      '<div class="cover-actions"><a class="primary-btn" href="' + target + '">' +
-      (lastEntry ? 'Продовжити читання' : 'Почати з основ') + PSY.icon("arrowRight") + '</a>' +
-      '<a href="#/about">' + PSY.icon("info") + 'Як користуватися</a></div>' +
-      (lastEntry ? '<small class="resume">' + esc(lastEntry.meta.title) + '</small>' : '') +
-      '</div><img src="assets/img/mind.svg" width="500" height="430" alt=""></section>' +
-      '<div class="numbers">' +
-      '<span><b>' + st.articles + '</b> ' + words(st.articles, "стаття", "статті", "статей") + '</span>' +
-      '<a href="#/glossary"><b>' + st.terms + '</b> ' + words(st.terms, "термін", "терміни", "термінів") + ' у словнику</a>' +
-      '<a href="#/tests"><b>' + st.quiz + '</b> ' + words(st.quiz, "тестове питання", "тестові питання", "тестових питань") + '</a></div>' +
-      '<h2 class="section-h">Швидкий старт</h2><div class="shortcuts">' +
-      shortcut('paths', 'Маршрути навчання', 'Добірки статей на кожен день', 0) +
-      shortcut('tests', 'Тести', 'Перевірте, що запам’ятали', 1) +
-      shortcut('games', 'Ігри', 'Тренуйте увагу й пам’ять', 2) + '</div>';
+    // the shelf with the books; a click takes a book off the shelf, the next one opens it (assets/js/shelf.js)
+    var html = '<div class="hm-top"><h1><span>Психологія</span><span>простими словами</span></h1><div>' +
+      '<p>' + PSY.sections.filter(function (x) { return !x.soon; }).length + ' книжок, ' + st.articles + ' ' + words(st.articles, "стаття", "статті", "статей") + '. Натисніть на корінець, щоб узяти книжку, і ще раз, щоб її відкрити.</p>' +
+      '<div class="hm-act"><a class="primary-btn" href="' + target + '">' + (lastEntry ? 'Продовжити читання' : 'Почати з основ') + '</a><a class="hm-link" href="#/about">Як користуватися</a></div></div></div>' +
+      '<section class="shelf" id="shelf" aria-label="Книжкова полиця: розділи"></section>';
 
-    if (PSY.Study) html += PSY.Study.homeBlock(true);
+    // what to do now: go on reading, repeat, one situation a day
+    var due = PSY.Cards && PSY.Cards.today ? PSY.Cards.today() : 0, now = [];
+    var next = lastEntry && PSY.progress.isRead(lastEntry.meta.id) ? ORDER[lastEntry.i + 1] || lastEntry : lastEntry || first;
+    var a0 = art(next.meta.id);
+    now.push([next.meta.title, next.section.title + (a0 ? ', ' + a0.readMinutes + ' хв читання' : '') + '.', "#/a/" + next.section.id + "/" + next.meta.id,
+      !lastEntry ? "Почати читати" : next !== lastEntry ? "Наступна стаття" : "Читати далі"]);
+    now.push(due ? [due + ' ' + words(due, "картка", "картки", "карток") + ' на сьогодні', 'Терміни й питання, які вже час пригадати.', "#/cards/study", "Повторити"] :
+      ['Картки для повторення', 'Терміни повертаються саме тоді, коли починають забуватися.', "#/cards", "Відкрити картки"]);
+    var sits = PSY.situations || [];
+    if (sits.length) { var day = sits[Math.floor(Date.now() / 864e5) * 7 % sits.length]; now.push([day.title, day.q, "#/situations/run?a=" + day.aid, "Розібрати ситуацію"]); }
+    html += '<div class="hm-now">' + now.map(function (x) { return '<section><h2>' + esc(x[0]) + '</h2><p>' + esc(x[1]) + '</p><a class="hm-link" href="' + esc(x[2]) + '">' + x[3] + '</a></section>'; }).join("") + '</div>';
+    if (PSY.Study) { var sb = PSY.Study.homeBlock(true); if (sb) html += '<div class="hm-paths">' + sb + '</div>'; }
+
     var tAll = ORDER.filter(function (e) { return art(e.meta.id); }), tPassed = passedEntries(tAll).length;
-    var gDone = 0, gAll = 0;
-    PSY.sections.forEach(function (sec) { (sec.groups || []).forEach(function (g) { gAll++; if (PSY.progress.quiz("group:" + g.id)) gDone++; }); });
-    var exAll = PSY.sections.filter(function (x) { return !x.soon; }), exDone = exAll.filter(function (x) { return PSY.progress.quiz("exam:" + x.id); }).length;
-    if (PSY.Cards) html += '<h2 class="section-h">Повторення</h2>' + PSY.Cards.homeBlock();
-    html += '<h2 class="section-h">Тести</h2><a class="tests-home" href="#/tests">' + tile("quiz", "violet", "lg") +
-      '<div><h3>Усі тести в одному місці</h3><p>Тести до кожної статті, до кожної теми, підсумковий тест розділу і свій тест із кількох тем. Загальні тести беруть питання лише з того, що ви вже пройшли.</p>' +
-      '<div class="tests-stats"><span><b>' + tPassed + '</b> з ' + tAll.length + ' тестів статей</span><span><b>' + gDone + '</b> з ' + gAll + ' тестів тем</span><span><b>' + exDone + '</b> з ' + exAll.length + ' ' + words(exAll.length, "підсумкового", "підсумкових", "підсумкових") + '</span></div></div>' +
-      '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
-    if (PSY.Applied) html += '<h2 class="section-h">Застосувати знання</h2><div class="g-grid ap-home">' + PSY.Applied.homeCards(visCard) + '</div>';
-
     var gList = PSY.Games.list.filter(function (g) { return !g.hidden; });
-    var played = gList.filter(function (g) { return PSY.games.played(g.id); }).length;
-    var ptDone = PSY.PTests.list.filter(function (t) { return PSY.ptests.get(t.id); }).length;
-    html += '<h2 class="section-h">Психологічні тести</h2><a class="tests-home pt-home" href="#/ptests">' + tile("mask", "violet", "lg") +
-      '<div><h3>Пізнайте себе</h3><p>Науково перевірені опитувальники: «Велика п\'ятірка» рис особистості, тип темпераменту, самооцінка Розенберга, задоволеність життям — і тест логічного мислення.</p>' +
-      '<div class="tests-stats"><span><b>' + ptDone + '</b> з ' + PSY.PTests.list.length + ' пройдено</span></div></div>' +
-      '<span class="primary-btn">До тестів' + PSY.icon("arrowRight") + '</span></a>';
-
-    html += '<h2 class="section-h">Ігри</h2><a class="tests-home games-home" href="#/games">' + tile("gamepad", "rose", "lg") +
-      '<div><h3>Ігри для уваги й пам\'яті</h3><p>' + gList.length + ' коротких ігор на основі класичних психологічних завдань: реакція, ефект Струпа, таблиця Шульте, робоча пам\'ять та інші.</p>' +
-      '<div class="tests-stats"><span><b>' + played + '</b> з ' + gList.length + ' ігор зіграно</span></div></div>' +
-      '<span class="primary-btn">До ігор' + PSY.icon("arrowRight") + '</span></a>';
-
-    if (PSY.Visual && PSY.Demos && PSY.vis) {
-      html += '<h2 class="section-h">Наочно</h2><div class="g-grid vis-home">' +
-        visCard("#/timeline", "timeline", "blue", "Стрічка історії", PSY.vis.timeline.length + " подій — від давніх греків до наших днів: школи, відкриття, знамениті досліди.") +
-        visCard("#/people", "people", "violet", "Учені", PSY.vis.people.length + " карток: роки життя, головна ідея і статті, де про вченого йдеться.") +
-        visCard("#/map", "circles", "mint", "Карта понять", "Як статті пов'язані спільними термінами. Натисніть на статтю — побачите її зв'язки.") +
-        visCard("#/demos", "eye", "peach", "Демонстрації", PSY.Demos.list.length + " явищ сприйняття, уваги й пам'яті, які можна побачити на собі.") + '</div>';
+    function dir(title, items) {
+      return '<section><h2>' + title + '</h2><ul>' + items.filter(Boolean).map(function (x) { return '<li><a href="' + x[0] + '">' + x[1] + '<span>' + esc(x[2]) + '</span></a></li>'; }).join("") + '</ul></section>';
     }
-    html += '<h2 class="section-h">Розділи</h2><div class="sec-grid">';
-    PSY.sections.forEach(function (sec) {
-      if (sec.soon) {
-        html += '<div class="sec-card soon">' + tile(sec.icon, "slate", "lg") + '<div><h3>' + esc(sec.title) + '</h3><p>' + esc(sec.tagline) + '</p><span class="tag">Незабаром</span></div></div>';
-        return;
-      }
-      var ents = sectionEntries(sec.id), read = ents.filter(function (e) { return PSY.progress.isRead(e.meta.id); }).length;
-      html += '<a class="sec-card" href="#/s/' + sec.id + '">' + tile(sec.icon, "blue", "lg") + '<div><h3>' + esc(sec.title) + '</h3><p>' + esc(sec.tagline) + '</p>' +
-        '<div class="sec-meta">' + sec.groups.length + ' ' + words(sec.groups.length, "тема", "теми", "тем") + ' · ' + ents.length + ' ' + words(ents.length, "стаття", "статті", "статей") + '</div>' +
-        '<div class="meter"><span style="width:' + Math.round(read / ents.length * 100) + '%"></span></div><small class="muted">Прочитано ' + read + ' з ' + ents.length + '</small></div></a>';
-    });
-    html += '</div>';
+    html += '<div class="hm-dir">' +
+      dir("Перевірити себе", [["#/tests", "Тести до статей", tPassed + " з " + tAll.length], ["#/situations", "Ситуації з життя", String(sits.length)],
+        PSY.facts && ["#/myths", "Міфи і факти", String(PSY.facts.length)], ["#/ptests", "Психологічні тести", String(PSY.PTests.list.length)], ["#/games", "Ігри", String(gList.length)]]) +
+      dir("Побачити", [PSY.vis && ["#/timeline", "Стрічка історії", PSY.vis.timeline.length + " подій"], PSY.vis && ["#/people", "Учені", String(PSY.vis.people.length)],
+        ["#/map", "Карта понять", "зв'язки статей"], PSY.Demos && ["#/demos", "Демонстрації", String(PSY.Demos.list.length)]]) +
+      dir("Навчатися", [["#/paths", "Маршрути навчання", "стаття на день"], ["#/cards", "Повторення", due ? "сьогодні " + due : "картки"],
+        ["#/glossary", "Словник термінів", String(st.terms)], ["#/fav", "Обране", "ваші статті"], ["#/summary", "Моя вижимка", "ваші виділення"]]) + '</div>';
     view.innerHTML = html;
+    PSY.Shelf.mount($("#shelf"), openBook);
   }
 
-  function shortcut(route, title, description, variant) {
-    var lines = '';
-    for (var i = 0; i < 16; i++) {
-      if (variant === 0) lines += '<ellipse cx="50" cy="50" rx="44" ry="18" transform="rotate(' + i * 11.25 + ' 50 50)"/>';
-      if (variant === 1) lines += '<rect x="17" y="17" width="66" height="66" rx="6" transform="translate(50 50) rotate(' + i * 4 + ') scale(' + (1 - i * .052) + ') translate(-50 -50)"/>';
-      if (variant === 2) lines += '<ellipse cx="50" cy="29" rx="9" ry="24" transform="rotate(' + i * 22.5 + ' 50 50)"/>';
-    }
-    return '<a href="#/' + route + '"><svg viewBox="0 0 100 100" aria-hidden="true">' + lines + '</svg>' +
-      PSY.icon("arrowRight") + '<h3>' + title + '</h3><p>' + description + '</p></a>';
-  }
-  function visCard(href, icon, t, h, p) {
-    return '<a class="g-card" href="' + href + '"><div class="g-card-top">' + tile(icon, t) + '</div><h3>' + h + '</h3><p>' + esc(p) + '</p></a>';
-  }
   function pageSection(secId) {
     var sec = sectionById(secId);
     if (!sec || sec.soon) return pageNotFound();
@@ -596,6 +554,7 @@ window.PSY = window.PSY || {};
     renderCrumbs([{ t: "Головна", href: "#/" }, { t: "Як користуватися" }]);
     view.innerHTML = '<div class="page-head">' + tile("info", "blue", "lg") + '<div><h1>Як користуватися</h1><p>Коротко про можливості сайту і про те, звідки береться інформація.</p></div></div>' +
       '<div class="about">' +
+      aboutBlock("book", "blue", "Полиця", "<p>Кожен розділ — книжка на <a href=\"#/\">полиці</a>: що товща книжка, то більше в ній статей. Натисніть на корінець — книжка покаже обкладинку, натисніть ще раз — відкриється зміст, з якого можна перейти до будь-якої статті. Повернути книжку на місце можна кнопкою «Поставити на полицю», клавішею Esc або клацанням поруч. Червона закладка звисає з книжки, яку ви читали останньою.</p><p>Усі розділи, теми й інструменти є також у меню <b>«Розділи»</b> вгорі.</p>") +
       aboutBlock("highlighter", "peach", "Маркери і вижимка", "<p>Виділіть мишкою (або пальцем на телефоні) будь-який фрагмент статті — з'явиться панель кольорів. Наведіть на колір, щоб побачити його назву, і клацніть — фрагмент одразу потрапить у вижимку. Панель не зникає, тож колір можна одразу змінити. Кнопка <b>«Вижимка»</b> вгорі відкриває вижимку збоку.</p><p>Кольори — це категорії (Головне, Визначення, Приклад, Запам'ятати, Питання). Кнопка <b>+</b> на панелі відкриває вікно кольорів: там можна додати свій колір (з готової палітри або на колі кольорів), перейменувати чи видалити будь-який. Те саме вікно відкриває олівець біля кольору у вижимці. Клацніть по кольору у вижимці — залишаться лише фрагменти цього кольору. Щоб змінити колір або прибрати виділення, клацніть по ньому в тексті. Усе зберігається у вашому браузері.</p>") +
       aboutBlock("glossary", "mint", "Терміни", "<p>Психологічні терміни в тексті підкреслені пунктиром. Наведіть на них курсор (або торкніться на телефоні) — побачите загальне значення слова, а нижче приклад із цієї статті. Значення будь-якого іншого слова можна дізнатися, виділивши його: якщо слово є в нашому словнику, пояснення з'явиться одразу, якщо ні — натисніть «Що це?», і сайт пошукає його у Вікіпедії. Усі терміни зібрані у <a href=\"#/glossary\">словнику</a>.</p>") +
       aboutBlock("quiz", "violet", "Тести", "<p>Після кожної статті є тест на 15 питань. Після відповіді одразу видно, чи вона правильна, і чому. У кінці — розбір помилок. Є також тести з кожної теми, підсумковий тест розділу і «свій тест» з обраних статей — усі вони зібрані на сторінці <a href=\"#/tests\">«Тести»</a>. Загальні тести беруть питання лише зі статей, тест яких ви вже пройшли. Найкращі результати видно в меню.</p><p>Позначки в меню: <b style=\"color:var(--started)\">жовта галочка</b> — статтю почали читати, <b style=\"color:var(--ok)\">зелена</b> — дочитали до кінця, відсотки — тест пройдено (найкращий результат).</p>") +
@@ -627,6 +586,7 @@ window.PSY = window.PSY || {};
     var h = (location.hash || "#/").slice(1).split("?"), p = h[0].split("/").filter(Boolean), qs = {};
     (h[1] || "").split("&").forEach(function (kv) { var x = kv.split("="); if (x[0]) { try { qs[x[0]] = decodeURIComponent(x[1] || ""); } catch (e) { qs[x[0]] = ""; } } });
     if (!p.length) return { name: "home" };
+    if (p[0] === "b") return { name: "home", book: p[1] };
     if (p[0] === "s") return { name: "section", sec: p[1] };
     if (p[0] === "a") return { name: "article", sec: p[1], aid: p[2] };
     if (p[0] === "q" && p[2] === "g") return { name: "quiz", sec: p[1], group: p[3] };
@@ -668,21 +628,25 @@ window.PSY = window.PSY || {};
   function route() {
     savePagePos();
     var r = parseRoute(), prev = currentRoute;
-    currentHash = location.hash || "#/";
+    currentHash = r.book ? "#/" : location.hash || "#/";
     if (prev && prev.name === "article" && r.name !== "article" && INDEX[prev.aid]) lastArticle = { aid: prev.aid, hash: "#/a/" + INDEX[prev.aid].section.id + "/" + prev.aid };
     if (restoreCancel) { restoreCancel(); restoreCancel = null; restoring = false; }
     currentRoute = r;
+    if (PSY.Shelf) PSY.Shelf.stop();
     PSY.HL.detach(); hideTip(); if (PSY.Games) PSY.Games.stop(); if (PSY.PTests) PSY.PTests.stop(); if (PSY.Demos) PSY.Demos.stop(); if (PSY.Cards) PSY.Cards.stop(); if (PSY.Study) PSY.Study.stop(); if (PSY.Applied) PSY.Applied.stop();
     if (sBox) sBox.hidden = true;
     closeSidebar();
     document.body.dataset.route = r.name;
+    var secNow = r.aid ? (INDEX[r.aid] ? INDEX[r.aid].section.id : "") : r.sec && sectionById(r.sec) ? r.sec : "";
+    document.body.dataset.sec = secNow;
+    document.body.style.setProperty("--motif", secNow && PSY.Shelf.colors[secNow] ? "url(" + new URL("assets/img/shelf/m-" + secNow + ".svg", document.baseURI).href + ")" : "none");
     sideMark();
     try { renderRoute(r); } catch (err) { if (window.console) console.error(err); pageNotFound(); }
     finishRoute(r, prev);
   }
   function renderRoute(r) {
     switch (r.name) {
-      case "home": pageHome(); break;
+      case "home": pageHome(r.book); break;
       case "section": pageSection(r.sec); break;
       case "article": pageArticle(r.sec, r.aid); break;
       case "quiz": pageQuiz(r.sec, r.qid, r.group, r.ids, r.n); break;
@@ -1307,7 +1271,7 @@ window.PSY = window.PSY || {};
 
   /* day / night theme */
   function applyTheme() {
-    var light = PSY.settings.get("theme") === "light";
+    var light = PSY.settings.get("theme") !== "dark";
     document.documentElement.dataset.theme = light ? "light" : "dark";
     var b = $("#themeBtn");
     b.innerHTML = PSY.icon(light ? "moon" : "sun");
@@ -1315,7 +1279,7 @@ window.PSY = window.PSY || {};
     b.setAttribute("aria-label", b.title);
     $$("[data-theme-set]").forEach(function (x) { x.classList.toggle("on", x.getAttribute("data-theme-set") === (light ? "light" : "dark")); });
   }
-  $("#themeBtn").addEventListener("click", function () { PSY.settings.set("theme", PSY.settings.get("theme") === "light" ? "dark" : "light"); applyTheme(); });
+  $("#themeBtn").addEventListener("click", function () { PSY.settings.set("theme", PSY.settings.get("theme") === "dark" ? "light" : "dark"); applyTheme(); });
   $$("[data-theme-set]").forEach(function (b) {
     b.addEventListener("click", function () { PSY.settings.set("theme", b.getAttribute("data-theme-set")); applyTheme(); });
   });

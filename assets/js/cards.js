@@ -401,7 +401,7 @@ window.PSY = window.PSY || {};
       '<span class="primary-btn">' + (n ? 'Почати' : 'Відкрити') + PSY.icon("arrowRight") + '</span></a>';
   }
 
-  PSY.Cards = { renderHome: renderHome, renderStudy: renderStudy, stop: stop, articleBlock: articleBlock, homeBlock: homeBlock,
+  PSY.Cards = { today: function () { return live().length ? todayCount() : 0; }, renderHome: renderHome, renderStudy: renderStudy, stop: stop, articleBlock: articleBlock, homeBlock: homeBlock,
     addMistake: function (qid) { var ok = addMistake(qid); return ok; }, saveNow: save, badge: badge, addTerms: addTerms,
     _next: next, _plan: plan, _data: function () { return D; }, _today: today, _label: label };
 })();
