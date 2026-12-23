@@ -151,31 +151,40 @@ window.PSY = window.PSY || {};
   function preload(id) { if (BOOKS[id]) { var i = new Image(); i.src = IMG + "c-" + id + ".webp" + V; } }
 
   /* ---------- contents printed on the pages ---------- */
+  /* a finished test: green tick and the best result, as in the menu and on the tests page */
+  function passed(q, bare) {
+    var best = Math.round(+q.best) || 0;
+    return '<span class="pg-n done" title="Тест пройдено. Найкращий результат: ' + best + '%"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8"/><path d="M4.3 8.3l2.5 2.5 4.9-5.3"/></svg>' + (bare ? "" : '<span class="pg-w">тест </span>') + '<span class="pg-p">' + best + '%</span></span>';
+  }
   function headHtml(sec) {
-    var all = 0, read = 0;
-    sec.groups.forEach(function (g) { g.articles.forEach(function (m) { all++; if (PSY.progress.isRead(m.id)) read++; }); });
+    var all = 0, read = 0, tests = 0, exam = PSY.progress.quiz("exam:" + sec.id);
+    sec.groups.forEach(function (g) { g.articles.forEach(function (m) { all++; if (PSY.progress.isRead(m.id)) read++; if (PSY.progress.quiz(m.id)) tests++; }); });
+    var done = tests + " " + words(tests, "тест", "тести", "тестів");
+    var stat = read ? "Прочитано " + read + " з " + all + (tests ? ", пройдено " + done : "") + "." : tests ? "Пройдено " + done + " з " + all + "." : "";
     return '<h2 id="bookTitle">' + esc(sec.title) + '</h2><p class="pg-tag">' + esc(sec.tagline) + '</p>' +
-      '<p class="pg-links">' + (read ? 'Прочитано ' + read + ' з ' + all + '. ' : '') + '<a href="#/s/' + sec.id + '">Сторінка розділу</a> <a href="#/q/' + sec.id + '/_all">Підсумковий тест</a></p>';
+      (stat ? '<p class="pg-stat">' + stat + '</p>' : '') + '<p class="pg-links"><a href="#/s/' + sec.id + '">Сторінка розділу</a> <span class="pg-exam"><a href="#/q/' + sec.id + '/_all">Підсумковий тест</a>' + (exam ? passed(exam, true) : "") + '</span></p>';
   }
   function groupHtml(sec, g) {
     return '<section class="pg-g"><h3>' + esc(g.title) + '</h3><ul>' + g.articles.map(function (m) {
-      var a = PSY.articles && PSY.articles[m.id], r = PSY.progress.isRead(m.id), st = !r && PSY.progress.isStarted(m.id);
+      var a = PSY.articles && PSY.articles[m.id], r = PSY.progress.isRead(m.id), st = !r && PSY.progress.isStarted(m.id), q = PSY.progress.quiz(m.id);
       return '<li><a href="#/a/' + sec.id + '/' + m.id + '"><span class="pg-t">' + esc(m.title) + '</span><i></i>' +
-        '<span class="pg-n' + (r ? " read" : st ? " started" : "") + '">' + (r ? "прочитано" : st ? "читаю" : a ? a.readMinutes + " хв" : "готується") + '</span></a></li>';
+        (q ? passed(q) : '<span class="pg-n' + (r ? " read" : st ? " started" : "") + '">' + (r ? "прочитано" : st ? "читаю" : a ? a.readMinutes + " хв" : "готується") + '</span>') + '</a></li>';
     }).join("") + '</ul></section>';
   }
   function makePages(sec, w, h, single) {
     var m = el("pg pg-measure", "width:" + px(w) + ";height:" + px(h)), inner = el("pg-in"); m.appendChild(inner); document.body.appendChild(m);
     var gs = sec.groups.map(function (g) { return groupHtml(sec, g); }), res = null;
     function fits(html) { inner.innerHTML = html; return inner.scrollHeight <= inner.clientHeight + 1; }
-    if (single) { res = { fs: 15.5, left: "", right: headHtml(sec) + '<p class="pg-c">Зміст</p>' + gs.join("") }; }
-    for (var fs = 16.5; !res && fs >= 12.5; fs -= 0.5) {
-      m.style.fontSize = fs + "px";
+    if (single) { res = { fs: 15.5, tight: " tight", left: "", right: headHtml(sec) + '<p class="pg-c">Зміст</p>' + gs.join("") }; }
+    // small window: smaller letters, then marks without the word «тест», then denser lines; scrolling only after all that
+    for (var step = 0; !res && step < 27; step++) {
+      var fs = 16.5 - step % 9 * 0.5, tight = ["", " tight", " tight dense"][Math.floor(step / 9)];
+      m.style.fontSize = fs + "px"; m.className = "pg pg-measure" + tight;
       var left = headHtml(sec) + '<p class="pg-c">Зміст</p>', i = 0;
       while (i < gs.length - 1 && fits(left + gs[i])) left += gs[i++];
       if (i === 0) left = headHtml(sec);                                 // no room for a whole topic under the title: all contents go to the right
       var right = (i ? "" : '<p class="pg-c">Зміст</p>') + gs.slice(i).join("");
-      if (fits(right) || fs <= 12.5) res = { fs: fs, left: left, right: right };
+      if (fits(right) || step === 26) res = { fs: fs, left: left, right: right, tight: tight };
     }
     m.remove(); return res;
   }
@@ -201,7 +210,7 @@ window.PSY = window.PSY || {};
     book.classList.add("bs-book");
     book.insertBefore(el("bs-shadow", box(D, H) + "transform:translateZ(" + px(-T / 2 - 1) + ")"), book.firstChild);
     var PW = D - d.over - 3, PH = H - 2 * d.over, pages = makePages(sec, PW, PH, single), zR = T / 2 - d.brd;
-    function page(cls, html) { var p = el("pg " + cls, "width:" + px(PW) + ";height:" + px(PH) + ";top:" + px(-PH / 2) + ";font-size:" + pages.fs + "px"); p.appendChild(el("pg-in", "", html)); return p; }
+    function page(cls, html) { var p = el("pg " + cls + pages.tight, "width:" + px(PW) + ";height:" + px(PH) + ";top:" + px(-PH / 2) + ";font-size:" + pages.fs + "px"); p.appendChild(el("pg-in", "", html)); return p; }
     var right = page("pg-r", pages.right), left = page("pg-l", pages.left);
     right.style.left = px(-D / 2); right.style.transform = "translateZ(" + px(zR) + ")";
     left.style.left = px(-D / 2 - PW); left.style.transform = "translateZ(" + px(zR + 0.4) + ")"; left.style.visibility = "hidden";

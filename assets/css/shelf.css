@@ -237,6 +237,8 @@ html[data-theme] .bs-bar .ghost-btn { background: var(--panel); }
 .pg h2 { font: 900 3.1em/.94 var(--head); margin: 0 0 .28em; color: #17181c; }
 .pg-tag { margin: 0 0 .7em; font-size: 1em; line-height: 1.42; color: #4b463c; }
 .pg-links { margin: 0 0 .4em; font: 500 .88em/1.6 var(--font-ui); color: #5e584b; }
+.pg-stat { margin: 0 0 .15em; font: 600 .88em/1.5 var(--font-ui); color: #1b6b43; }
+.pg-exam { white-space: nowrap; }
 .pg-links a { color: #17181c; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; margin-right: .9em; white-space: nowrap; }
 .pg-c { margin: .6em 0 -.15em; font: 900 1.9em/1 var(--head); }
 .pg-r .pg-c:first-child { margin-top: 0; } .pg-r .pg-g:first-child h3 { margin-top: .1em; }
@@ -245,6 +247,12 @@ html[data-theme] .bs-bar .ghost-btn { background: var(--panel); }
 .pg-g a { display: flex; align-items: baseline; gap: .4em; padding: .2em 0; color: #2a2721; }
 .pg-g i { flex: 1; min-width: 1em; border-bottom: 1.5px dotted #a2977f; transform: translateY(-.2em); }
 .pg-n { font: 500 .8em/1 var(--font-ui); color: #6a6252; white-space: nowrap; }
+.pg-n.done { color: #14603a; font-weight: 800; }
+.pg-n.done svg { width: 1.45em; height: 1.45em; vertical-align: -.075em; margin: -.3em .42em -.3em 0; } .pg-n.done circle { fill: #1f8a55; } .pg-n.done path { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.pg-g .pg-p { display: inline-block; min-width: 2.75em; text-align: right; font-variant-numeric: tabular-nums; }   /* ticks stand in one column */
+.pg.tight .pg-w { display: none; }
+.pg.dense .pg-in { padding-top: 6%; padding-bottom: 3.5%; } .pg.dense h2 { font-size: 2.3em; } .pg.dense .pg-c { font-size: 1.5em; margin-top: .4em; }
+.pg.dense .pg-g h3 { margin-top: .62em; margin-bottom: .1em; font-size: 1.3em; } .pg.dense .pg-g a { padding: .09em 0; line-height: 1.28; } .pg.dense .pg-tag { margin-bottom: .4em; line-height: 1.32; }
 .pg-n.read { color: #1b6b43; font-weight: 700; } .pg-n.started { color: #855900; font-weight: 700; }
 .pg-g a[href]:hover .pg-t, .pg-g a:focus-visible .pg-t { text-decoration: underline; text-underline-offset: 3px; color: #000; }
 .pg a:focus-visible { box-shadow: none; outline: 2px solid #2443d8; outline-offset: 1px; }
