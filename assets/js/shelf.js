@@ -5,7 +5,7 @@
 window.PSY = window.PSY || {};
 (function () {
   "use strict";
-  var IMG = "assets/img/shelf/", V = "?v=1";
+  var IMG = "assets/img/shelf/", V = "?v=1", VS = "?v=2";
   /* section id: height of the book, cloth, ink. A new section without a picture gets a plain cloth book with a printed title. */
   var BOOKS = {
     zagalna: [436, "#2443d8", "#ffffff"], vikova: [450, "#f2b32a", "#17181c"], socialna: [418, "#dd4128", "#ffffff"],
@@ -42,8 +42,10 @@ window.PSY = window.PSY || {};
       // whole pixels inside and a scale outside: otherwise the browser rounds every strip on its own and letters get seams
       sp.appendChild(el("bk-strip", "width:" + (cw + 2) + "px;height:950px;left:0;top:0;transform-origin:0 0;" +
         "transform:translate3d(" + px(P[i][0]) + "," + px(-H / 2) + "," + px(P[i][1]) + ") rotateY(" + (-Math.atan2(dz, ds) * 180 / Math.PI).toFixed(3) + "deg) scale3d(" + (len / cw).toFixed(5) + "," + (H / 950).toFixed(5) + ",1);" +
-        (b.own ? "background-image:url(" + IMG + "s-" + b.id + ".webp" + V + ");" : "") +
-        "background-size:400px 950px;background-position:" + -CUTS[i] + "px 0"));
+        (b.own ? "background-image:url(" + IMG + "s-" + b.id + ".webp" + VS + ");" : "") +
+        "background-size:400px 950px;background-position:" + -CUTS[i] + "px 0",
+        // the number of articles at the foot of the spine; the strip is stretched unevenly, the scale keeps the letters in shape
+        i === 2 ? '<span class="bk-cnt" style="transform:translateX(-50%) scaleX(' + ((H / 950) / (len / cw)).toFixed(4) + ')"><b>' + b.n + '</b>' + words(b.n, "стаття", "статті", "статей") + '</span>' : ""));
     }
     if (!b.own) sp.appendChild(el("bk-spine-t", "width:" + px(H) + ";height:" + px(T) + ";left:" + px(-H / 2) + ";top:" + px(-T / 2) + ";font-size:" + px(T * 0.42) + ";transform:translateZ(" + px(B + 1) + ") rotate(-90deg)", esc(b.sec.title)));
     root.appendChild(sp); root.spine = sp;
@@ -84,7 +86,7 @@ window.PSY = window.PSY || {};
       while (left.length && (r === rows - 1 || !row.length || got + left[0].t / 2 < want)) { got += left[0].t + 2; row.push(left.shift()); }
       rest -= got; parts.push(row);
     }
-    var last = lastSection();
+    var mark = bookmark();
     host.innerHTML = ""; host.style.setProperty("--k", k);
     parts.forEach(function (row) {
       var w = row.reduce(function (s, b) { return s + b.t * k + 1.5; }, 0), hMax = 450 * k, D = 312 * k, lip = 40 * k;
@@ -107,18 +109,44 @@ window.PSY = window.PSY || {};
         var bk = buildBook(b, D * b.h / 450, H, T, false);
         bk.style.transform = "translateZ(" + px(-D * b.h / 900) + ") rotateY(90deg)";
         in3.appendChild(bk); a.appendChild(in3);
-        if (last === b.id) {                                             // the ribbon of the book you are reading: lies on the board and hangs over its edge
-          a.appendChild(el("bk-ribbon lies", "height:" + px(lip + 1) + ";transform:translateZ(" + px(lip + 1) + ") rotateX(-90deg)"));
-          a.appendChild(el("bk-ribbon", "transform:translateZ(" + px(lip + 1) + ")"));
+        base.appendChild(a);
+        if (mark && mark.sec === b.id) {                                 // the bookmark: lies on the board, hangs over its edge and leads to the article
+          var mw = 17 * k, mx = x + T * 0.56, far = mx > w * 0.55, m = markLink(mark, "bk-mark");
+          m.style.cssText = "left:" + px(mx) + ";width:" + px(mw) + ";--z:" + px(lip + 1);
+          m.appendChild(el("bk-ribbon lies", "height:" + px(lip + 1)));
+          m.appendChild(el("bk-ribbon"));
+          var tag = el("bm-tag", (far ? "right" : "left") + ":" + px(mw + 9) + ";top:" + px(34 * k + 9) + ";max-width:" + px((far ? mx + (W - w) / 2 : W - (W - w) / 2 - mx - mw) - 14), esc(mark.title));
+          m.appendChild(tag); base.appendChild(m);
+          scene.style.height = px(hMax + 24 * k + Math.max(62 * k, 34 * k + 44)); scene.style.zIndex = 1;      // room for the tag, above the shadow of the next shelf
         }
-        base.appendChild(a); x += T + 1.5;
+        x += T + 1.5;
       });
       scene.appendChild(base); host.appendChild(scene);
     });
   }
-  function lastSection() {
-    var m = /^#\/a\/([a-z0-9-]+)\//.exec((PSY.progress && PSY.progress.last()) || "");
-    return m ? m[1] : null;
+  /* the article read last: {sec, title, href}; the bookmark stands in its book */
+  function bookmark() {
+    var m = /^#\/a\/[a-z0-9-]+\/([a-z0-9-]+)/.exec((PSY.progress && PSY.progress.last()) || ""), res = null;
+    if (m) live().forEach(function (s) { s.groups.forEach(function (g) { g.articles.forEach(function (x) { if (x.id === m[1]) res = { sec: s.id, title: x.title, href: "#/a/" + s.id + "/" + x.id }; }); }); });
+    return res;
+  }
+  function markLink(mark, cls) {
+    var a = document.createElement("a"); a.className = cls; a.href = mark.href; a.draggable = false;
+    a.setAttribute("aria-label", "Закладка. Відкрити статтю «" + mark.title + "»"); return a;
+  }
+  /* a satin ribbon with a slight wave and a cut end */
+  function ribbonSvg(w, len) {
+    var l = [], r = [], n = 40, amp = w * 0.17;
+    for (var i = 0; i <= n; i++) {
+      var y = len * i / n, x = 4 + amp + amp * Math.sin(i / n * 7.4 + 0.6);
+      l.push(x.toFixed(2) + " " + y.toFixed(1)); r.unshift((x + w).toFixed(2) + " " + y.toFixed(1));
+    }
+    var e = l[n].split(" "), d = "M" + l.join("L") + "L" + (+e[0] + w / 2).toFixed(2) + " " + (len - w * 0.62).toFixed(1) + "L" + r.join("L") + "Z", W = w + 2 * amp + 12;
+    return '<svg width="' + W.toFixed(1) + '" height="' + (len + 6).toFixed(1) + '" aria-hidden="true"><defs>' +
+      '<linearGradient id="bmA"><stop offset="0" stop-color="#8f1c10"/><stop offset=".22" stop-color="#c93020"/><stop offset=".5" stop-color="#e2513a"/><stop offset=".8" stop-color="#c02c1b"/><stop offset="1" stop-color="#8a1a0f"/></linearGradient>' +
+      '<linearGradient id="bmB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset=".05" stop-color="#000" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#000" stop-opacity=".1"/><stop offset=".74" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity=".1"/></linearGradient></defs>' +
+      '<path d="' + d + '" transform="translate(3.4 2.6)" fill="#2a1c08" opacity=".13"/><path d="' + d + '" transform="translate(1.6 1.2)" fill="#2a1c08" opacity=".24"/>' +
+      '<path d="' + d + '" fill="url(#bmA)"/><path d="' + d + '" fill="url(#bmB)"/></svg>';
   }
   function preload(id) { if (BOOKS[id]) { var i = new Image(); i.src = IMG + "c-" + id + ".webp" + V; } }
 
@@ -164,8 +192,8 @@ window.PSY = window.PSY || {};
     if (!sec || !src) return;
     var b = info(sec), vw = document.documentElement.clientWidth, vh = window.innerHeight, single = vw < 760;
     var D, H;
-    if (single) { D = Math.min(vw - 30, 460); H = Math.min(vh - 128, D / 0.62); D = Math.min(D, H * 0.78); }
-    else { H = Math.min(vh - 118, 700); D = H * ASPECT; if (D * 2 > vw - 70) { D = (vw - 70) / 2; H = D / ASPECT; } }
+    if (single) { D = Math.min(vw - 30, 460); H = Math.min(vh - 136, D / 0.62); D = Math.min(D, H * 0.78); }
+    else { H = Math.min(vh - 130, 700); D = H * ASPECT; if (D * 2 > vw - 70) { D = (vw - 70) / 2; H = D / ASPECT; } }
     D = Math.round(D); H = Math.round(H);
     var T = Math.max(22, H * b.t / b.h * 0.92);
     var stage = el("bs" + (single ? " single" : "")); stage.setAttribute("role", "dialog"); stage.setAttribute("aria-modal", "true"); stage.setAttribute("aria-label", sec.title);
@@ -180,6 +208,16 @@ window.PSY = window.PSY || {};
     // the board under the right-hand pages: seen as a cloth border once the cover is open
     var lip = el("bk-face bk-lip", "width:" + px(D + 5) + ";height:" + px(H) + ";left:" + px(-D / 2 - 5) + ";top:" + px(-H / 2) + ";transform:translateZ(" + px(zR - 7) + ")");
     book.appendChild(lip); book.appendChild(left); book.appendChild(right);
+    // the bookmark lies in the fold of the spread and hangs out below, so it can be pressed on the closed book too
+    var mark = bookmark(), bm = null;
+    if (mark && mark.sec === id) {
+      var bw = Math.max(12, Math.min(17, D * 0.034)), tail = Math.max(24, Math.min(54, (vh - (vh - 62) / 2 - 4 - H / 2) - 64));
+      bm = markLink(mark, "bm");
+      bm.style.cssText = "left:" + px(-D / 2 + PW * 0.014) + ";top:" + px(-PH / 2) + ";width:" + px(bw + 12) + ";height:" + px(PH + d.over + tail) + ";transform:translateZ(" + px(zR + 0.35) + ")";
+      bm.innerHTML = ribbonSvg(bw, PH + d.over + tail);
+      bm.appendChild(el("bm-tag", "left:" + px(bw + 20) + ";top:" + px(PH + d.over + 5) + ";max-width:" + px(D * 0.86 - bw - 20), esc(mark.title)));
+      book.appendChild(bm);
+    }
     // leaves that turn: each is a chain of narrow strips, so the paper really bends
     var leaves = [], sw = PW / BEND;
     for (var i = 0; i < LEAVES; i++) {
@@ -279,7 +317,7 @@ window.PSY = window.PSY || {};
     st.key = function (e) {
       if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); st.close(); return; }
       if (e.key !== "Tab") return;
-      var f = Array.prototype.filter.call(stage.querySelectorAll("a[href],button"), function (x) { return x.offsetParent !== null && getComputedStyle(x).visibility !== "hidden" && (x.closest(".bs-bar") || st.open); });
+      var f = Array.prototype.filter.call(stage.querySelectorAll("a[href],button"), function (x) { return x.offsetParent !== null && getComputedStyle(x).visibility !== "hidden" && (x === bm || x.closest(".bs-bar") || st.open); });
       var i = f.indexOf(document.activeElement); e.preventDefault(); e.stopPropagation();
       (f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length] || f[0]).focus({ preventScroll: true });
     };
@@ -287,7 +325,7 @@ window.PSY = window.PSY || {};
     stage.addEventListener("click", function (e) {
       var btn = e.target.closest("[data-bs]");
       if (btn) { btn.getAttribute("data-bs") === "open" ? st.toggle() : st.close(); return; }
-      if (e.target.closest(".pg a[href]")) return;                          // a topic: the link itself opens the article
+      if (e.target.closest(".pg a[href], .bm")) return;                     // a topic or the bookmark: the link itself opens the article
       if (e.target.closest(".bs-book")) { if (!st.open) st.toggle(); return; }
       if (e.target.closest(".bs-bar")) return;
       st.close();

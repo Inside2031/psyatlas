@@ -171,7 +171,7 @@ html[data-theme="dark"] :is(.tip, .popover, .marker-bar, .toast, .modal-card) { 
 .bk-in { position: absolute; left: 50%; top: 50%; transform-style: preserve-3d; transition: transform .38s cubic-bezier(.2, .8, .2, 1); }
 .bk:is(:hover, :focus-visible) .bk-in { transform: translateZ(calc(46px * var(--k, 1))); }
 .bk:focus-visible .bk-core { outline: 3px solid var(--accent); outline-offset: 3px; }
-.bk.away .bk-in, .bk.away .bk-ribbon { visibility: hidden; }
+.bk.away .bk-in, .bk.away + .bk-mark { visibility: hidden; }
 .bk.away .bk-in * { visibility: hidden !important; }
 .bk3 { position: absolute; transform-style: preserve-3d; }
 .bk3 > *, .bk-spine > *, .bk-cover > * { position: absolute; }
@@ -192,8 +192,22 @@ html[data-theme="dark"] :is(.tip, .popover, .marker-bar, .toast, .modal-card) { 
 .bk-edge { background: url(../img/shelf/edge.webp?v=1) 0 0 / 256px 110px; box-shadow: inset 0 5px 6px -4px rgba(40, 30, 10, .55), inset 0 -5px 6px -4px rgba(40, 30, 10, .55); }
 .bk-cap { border: 0 solid var(--cloth); }
 .bk-arc { position: absolute; background: var(--cloth); border-radius: 100% 0 0 100% / 50% 0 0 50%; box-shadow: inset 2px 0 3px rgba(255, 255, 255, .28), inset -5px 0 5px -2px rgba(0, 0, 0, .4); }
-.bk-ribbon { position: absolute; left: 56%; top: 100%; width: calc(13px * var(--k, 1)); height: calc(66px * var(--k, 1)); background: linear-gradient(90deg, #a92715, #dd4128 40%, #b92e1a); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 86%, 0 100%); pointer-events: none; }
-.bk-ribbon.lies { clip-path: none; margin-top: -1px; transform-origin: 0 0; filter: brightness(1.12); }
+.bk-cnt { position: absolute; left: 50%; bottom: 34px; width: max-content; text-align: center; color: var(--ink); font: 800 34px/1 var(--head); opacity: .93; transform-origin: 50% 100%; }
+.bk-cnt b { display: block; font-weight: 900; font-size: 70px; line-height: .86; }
+/* the bookmark of the book being read: a link to the article */
+.bk-mark { top: 0; height: 0; display: block; transform-style: preserve-3d; -webkit-tap-highlight-color: transparent; }
+.bk-mark > * { position: absolute; }
+.bk-mark::after { content: ""; position: absolute; left: -15px; right: -15px; top: 0; height: calc(74px * var(--k, 1)); transform: translateZ(var(--z)); }
+.bk-ribbon { left: 0; right: 0; top: 0; height: calc(70px * var(--k, 1)); transform: translateZ(var(--z)); background: linear-gradient(180deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 16%, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, .16)), linear-gradient(90deg, #8f1c10, #c93020 22%, #e2513a 50%, #c02c1b 80%, #8a1a0f); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 86%, 0 100%); transition: height .25s cubic-bezier(.2, .8, .2, 1); }
+.bk-ribbon.lies { clip-path: none; top: -1px; transform-origin: 0 0; transform: translateZ(var(--z)) rotateX(-90deg); filter: brightness(1.1); }
+.bk-mark:is(:hover, :focus-visible) .bk-ribbon:not(.lies) { height: calc(80px * var(--k, 1)); }
+.bm-tag { position: absolute; padding: 4px 9px 5px; border-radius: 2px; background: #fbf8f0; color: #17181c; font: 600 13px/1.25 var(--font-ui); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 1px 2px rgba(20, 24, 30, .28), 0 4px 10px -4px rgba(20, 24, 30, .3); }
+.bk-mark .bm-tag { transform: translateZ(var(--z)); }
+:is(.bk-mark, .bm):is(:hover, :focus-visible) .bm-tag { text-decoration: underline; text-underline-offset: 3px; }
+:is(.bk-mark, .bm):focus-visible { outline: none; box-shadow: none; }
+:is(.bk-mark, .bm):focus-visible .bm-tag { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bm { display: block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.bm svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
 
 /* ---------- the book in hand ---------- */
 .bs { position: fixed; inset: 0; z-index: 90; }
@@ -267,4 +281,4 @@ html[data-theme] .bs-bar .ghost-btn { background: var(--panel); }
   .acc-btn:not(.signed) { font-size: 0 !important; gap: 0; } .acc-btn:not(.signed) .ico { width: 19px; height: 19px; }
 }
 @media print { html[data-theme] .art-head { margin: 0; padding: 0; background: none; box-shadow: none; } .art-head::after { display: none; } .art-head * { color: #000 !important; } }
-@media (prefers-reduced-motion: reduce) { .bk-in, .sidebar { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .bk-in, .bk-ribbon, .sidebar { transition: none !important; } }
